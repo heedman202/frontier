@@ -74,14 +74,20 @@ const guessLab = s => { for (const [re, lab] of LAB_WORDS) if (re.test(s)) retur
 /* ---------- AI ---------- */
 async function askGemini(prompt) {
   const key = process.env.GEMINI_API_KEY; if (!key) return null;
-  const model = process.env.GEMINI_MODEL || "gemini-flash-latest";
-  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-    method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": key },
-    body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: "application/json", temperature: 0.2 } })
-  });
-  if (!r.ok) throw new Error("Gemini HTTP " + r.status + " " + (await r.text()).slice(0, 200));
-  const j = await r.json();
-  return j.candidates?.[0]?.content?.parts?.map(p => p.text).join("") || "";
+  const models = [...new Set([process.env.GEMINI_MODEL || "gemini-flash-latest", "gemini-flash-lite-latest"])];
+  let last;
+  for (const model of models) for (const wait of [0, 8000, 20000]) {
+    if (wait) await new Promise(r => setTimeout(r, wait));
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+      method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": key },
+      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: "application/json", temperature: 0.2 } })
+    });
+    if (r.ok) { const j = await r.json(); log("Gemini model:", model); return j.candidates?.[0]?.content?.parts?.map(p => p.text).join("") || ""; }
+    last = "Gemini HTTP " + r.status + " (" + model + ") " + (await r.text()).replace(/\s+/g, " ").slice(0, 160);
+    log(last);
+    if (![429, 500, 503].includes(r.status)) break;
+  }
+  throw new Error(last);
 }
 async function askGroq(prompt) {
   const key = process.env.GROQ_API_KEY; if (!key) return null;
