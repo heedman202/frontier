@@ -1,10 +1,14 @@
 {
  "asOf": "2026-12-16",
- "lastRefresh": "2026-12-16T21:30:26.041Z",
+ "lastRefresh": "2026-12-16T21:37:37.162Z",
  "log": [
   {
    "at": "2026-12-16T21:30:26.041Z",
    "summary": "16 updates: New score: Gemma 4 31B IT QAT 146.3; News: Muse arrives on Meta AI glasses in the US; News: Cognition acquires Zellic, its second cyber acquisition in as many months; News: Adobe will let Photoshop and Lightroom users turn off generative AI"
+  },
+  {
+   "at": "2026-12-16T21:37:37.162Z",
+   "summary": "15 updates: News: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1; News: Advancing frontier cyber defense with Gemini Titanium; News: Muse arrives on Meta AI glasses in the US; News: Cognition acquires Zellic, its second cyber acquisition in as many months"
   }
  ],
  "models": [
@@ -2442,13 +2446,23 @@
  "news": [
   {
    "date": "2026-12-16",
+   "title": "The best AI finished only 48% of tasks in a new factory-robot test",
+   "source": "Koodla",
+   "url": "https://koodla.co/en/feed/robodeploy-0-robot-ai-benchmark",
+   "summary": "Midcentury's RoboDeploy-0 put 20 models through industrial tasks on real robots. GPT-6.2 Astra did best; 11 of 12 robot-specific models finished nothing, and no model passed every task type.",
+   "tag": "Robotics",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "source": "Google DeepMind",
    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
    "summary": "",
    "tag": "Tools",
    "lab": "Google",
-   "impact": 2,
+   "impact": 1,
    "rough": true
   },
   {
@@ -2459,18 +2473,8 @@
    "summary": "",
    "tag": "Tools",
    "lab": "Google",
-   "impact": 2,
+   "impact": 1,
    "rough": true
-  },
-  {
-   "date": "2026-12-16",
-   "title": "The best AI finished only 48% of tasks in a new factory-robot test",
-   "source": "Koodla",
-   "url": "https://koodla.co/en/feed/robodeploy-0-robot-ai-benchmark",
-   "summary": "Midcentury's RoboDeploy-0 put 20 models through industrial tasks on real robots. GPT-6.2 Astra did best; 11 of 12 robot-specific models finished nothing, and no model passed every task type.",
-   "tag": "Robotics",
-   "lab": "",
-   "impact": 1
   },
   {
    "date": "2026-12-16",
@@ -2522,7 +2526,7 @@
    "source": "The Verge",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
    "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance.",
-   "tag": "Products",
+   "tag": "Tools",
    "lab": "OpenAI",
    "impact": 1,
    "rough": true
@@ -2641,7 +2645,7 @@
    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
    "tag": "Models",
    "lab": "OpenAI",
-   "impact": 2,
+   "impact": 1,
    "rough": true
   },
   {
@@ -2651,8 +2655,8 @@
    "url": "https://openai.com/index/the-judgement-bubble",
    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "tag": "Tools",
-   "lab": "OpenAI",
-   "impact": 2,
+   "lab": "",
+   "impact": 1,
    "rough": true
   },
   {
