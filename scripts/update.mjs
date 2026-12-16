@@ -152,6 +152,15 @@ try {
 const feeds = JSON.parse(await readFile(FEEDS, "utf8"));
 const seenUrl = new Set(S.news.map(n => n.url)), seenTitle = new Set(S.news.map(n => lc(n.title)));
 let cands = [];
+// With an AI key, redo stories that were added by the keyword rules.
+if (process.env.GEMINI_API_KEY || process.env.GROQ_API_KEY) {
+  const rough = S.news.filter(n => n.rough && n.date >= daysAgo(3));
+  if (rough.length) {
+    S.news = S.news.filter(n => !rough.includes(n));
+    for (const n of rough) { seenUrl.delete(n.url); seenTitle.delete(lc(n.title)); cands.push({ title: n.title, url: n.url, date: n.date, desc: n.summary, source: n.source, lab: "" }); }
+    log(`Redoing ${rough.length} stories with AI`);
+  }
+}
 await Promise.all(feeds.map(async f => {
   try {
     const items = parseFeed(await get(f.url)).filter(x => x.date >= daysAgo(3) && x.date <= TODAY);
@@ -187,7 +196,9 @@ Never invent facts, numbers or names.`;
     const title = clip(o.title || c.title, 160);
     if (seenTitle.has(lc(title)) || seenUrl.has(c.url)) continue;
     const lab = o.lab ? String(o.lab).trim() : "";
-    S.news.push({ date: c.date, title, source: c.source, url: c.url, summary: clip(o.summary || c.desc, 320), tag: TAGS.includes(o.tag) ? o.tag : "Research", lab, impact: [1, 2, 3].includes(o.impact) ? o.impact : 1 });
+    const item = { date: c.date, title, source: c.source, url: c.url, summary: clip(o.summary || c.desc, 320), tag: TAGS.includes(o.tag) ? o.tag : "Research", lab, impact: [1, 2, 3].includes(o.impact) ? o.impact : 1 };
+    if (!ai) item.rough = true;
+    S.news.push(item);
     seenUrl.add(c.url); seenTitle.add(lc(title)); changes.push("News: " + title);
     const r = o.release;
     if (r && r.model && !relSeen.has(lc(r.model)) && (c.title + " " + c.desc).toLowerCase().includes(lc(r.model).split(" ")[0])) {
