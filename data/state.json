@@ -1,7 +1,12 @@
 {
  "asOf": "2026-12-16",
- "lastRefresh": null,
- "log": [],
+ "lastRefresh": "2026-12-16T21:30:26.041Z",
+ "log": [
+  {
+   "at": "2026-12-16T21:30:26.041Z",
+   "summary": "16 updates: New score: Gemma 4 31B IT QAT 146.3; News: Muse arrives on Meta AI glasses in the US; News: Cognition acquires Zellic, its second cyber acquisition in as many months; News: Adobe will let Photoshop and Lightroom users turn off generative AI"
+  }
+ ],
  "models": [
   {
    "name": "Claude Opus 4.6",
@@ -25,7 +30,7 @@
    "name": "Claude Fable 5",
    "lab": "Anthropic",
    "date": "2026-06-09",
-   "eci": 163.8
+   "eci": 163.7
   },
   {
    "name": "Claude Opus 5",
@@ -37,13 +42,13 @@
    "name": "Claude Sonnet 5.5",
    "lab": "Anthropic",
    "date": "2026-09-28",
-   "eci": 165.9
+   "eci": 165.7
   },
   {
    "name": "Claude Fable 5.2",
    "lab": "Anthropic",
    "date": "2026-11-09",
-   "eci": 172.3,
+   "eci": 172.1,
    "priceIn": 8,
    "priceOut": 40
   },
@@ -69,13 +74,13 @@
    "name": "GPT-5.6 Sol",
    "lab": "OpenAI",
    "date": "2026-07-09",
-   "eci": 162.7
+   "eci": 162.8
   },
   {
    "name": "GPT-6 Sol",
    "lab": "OpenAI",
    "date": "2026-09-22",
-   "eci": 163.5
+   "eci": 163.3
   },
   {
    "name": "GPT-6 Luna",
@@ -96,7 +101,7 @@
    "name": "GPT-6.2 Sol",
    "lab": "OpenAI",
    "date": "2026-11-17",
-   "eci": 167.6,
+   "eci": 168.2,
    "priceIn": 2,
    "priceOut": 10
   },
@@ -116,13 +121,13 @@
    "name": "Gemini 4 Argon",
    "lab": "Google",
    "date": "2026-10-13",
-   "eci": 165.9
+   "eci": 166.1
   },
   {
    "name": "Gemini 4 Carbon",
    "lab": "Google",
    "date": "2026-11-10",
-   "eci": 168.3,
+   "eci": 168.6,
    "priceIn": 4,
    "priceOut": 20
   },
@@ -144,13 +149,13 @@
    "name": "Muse Spark 1.3",
    "lab": "Meta",
    "date": "2026-09-02",
-   "eci": 158.3
+   "eci": 158.2
   },
   {
    "name": "Muse Wonder",
    "lab": "Meta",
    "date": "2026-10-12",
-   "eci": 161.6
+   "eci": 161.3
   },
   {
    "name": "Muse Ember 1.1",
@@ -233,7 +238,7 @@
    "name": "GLM-5.4",
    "lab": "Z.ai",
    "date": "2026-11-23",
-   "eci": 156.8,
+   "eci": 156.7,
    "priceIn": 1.4,
    "priceOut": 4.4
   },
@@ -241,7 +246,7 @@
    "name": "Mistral Large 4",
    "lab": "Mistral",
    "date": "2026-11-05",
-   "eci": 154.5,
+   "eci": 154.9,
    "priceIn": 0.7,
    "priceOut": 2.1
   },
@@ -256,7 +261,7 @@
    "name": "Claude Fable 5.1",
    "lab": "Anthropic",
    "date": "2026-09-01",
-   "eci": 166.4
+   "eci": 166.1
   },
   {
    "name": "Claude Opus 5.5",
@@ -268,19 +273,19 @@
    "name": "GPT-6 Astra",
    "lab": "OpenAI",
    "date": "2026-09-03",
-   "eci": 168.4
+   "eci": 168.7
   },
   {
    "name": "GPT-6.1 Sol",
    "lab": "OpenAI",
    "date": "2026-09-29",
-   "eci": 168.0
+   "eci": 168
   },
   {
    "name": "Gemini 4 Hydrogen",
    "lab": "Google",
    "date": "2026-11-12",
-   "eci": 166.1,
+   "eci": 165.6,
    "priceIn": 1.5,
    "priceOut": 7.5
   },
@@ -294,7 +299,7 @@
    "name": "Grok 4.3 Beta",
    "lab": "xAI",
    "date": "2026-04-17",
-   "eci": 150.0
+   "eci": 150
   },
   {
    "name": "DeepSeek-V4-Flash",
@@ -321,9 +326,30 @@
    "name": "GPT-6.3 Astra",
    "lab": "OpenAI",
    "date": "2026-12-11",
-   "eci": 174.9,
+   "eci": 175.1,
    "priceIn": 8,
    "priceOut": 40
+  },
+  {
+   "name": "Tencent Hy4",
+   "lab": "Tencent",
+   "date": "2026-11-04",
+   "eci": 160.6,
+   "open": true
+  },
+  {
+   "name": "Mistral Large 4 Preview",
+   "lab": "Mistral",
+   "date": "2026-10-06",
+   "eci": 153,
+   "open": true
+  },
+  {
+   "name": "Beam 1.0",
+   "lab": "Reflection",
+   "date": "2026-10-05",
+   "eci": 151.2,
+   "open": true
   }
  ],
  "benchmarks": {
@@ -378,7 +404,7 @@
    {
     "model": "GPT-6 Astra",
     "lab": "OpenAI",
-    "score": 95.0
+    "score": 95
    },
    {
     "model": "Gemini 4 Carbon",
@@ -435,7 +461,7 @@
    {
     "model": "Claude Fable 5.2",
     "lab": "Anthropic",
-    "score": 96.0
+    "score": 96
    },
    {
     "model": "Claude Sonnet 5.5",
@@ -797,7 +823,7 @@
   {
    "name": "Claude 3.5 Sonnet",
    "date": "2024-06-20",
-   "eci": 130.0
+   "eci": 130
   },
   {
    "name": "o1-preview",
@@ -812,7 +838,7 @@
   {
    "name": "Claude 3.7 Sonnet",
    "date": "2025-02-24",
-   "eci": 141.0
+   "eci": 141
   },
   {
    "name": "o4-mini",
@@ -822,7 +848,7 @@
   {
    "name": "GPT-5",
    "date": "2025-08-07",
-   "eci": 150.0
+   "eci": 150
   },
   {
    "name": "GPT-5 Pro",
@@ -832,7 +858,7 @@
   {
    "name": "Gemini 3 Pro",
    "date": "2025-11-18",
-   "eci": 153.0
+   "eci": 153
   }
  ],
  "catalog": [
@@ -846,7 +872,7 @@
    "date": "2023-02-24",
    "lab": "Meta",
    "model": "LLaMA-65B",
-   "eci": 102.2,
+   "eci": 102,
    "open": true,
    "also": [
     "LLaMA-33B",
@@ -872,7 +898,7 @@
    "date": "2023-03-20",
    "lab": "Cerebras Systems",
    "model": "Cerebras-GPT-13B",
-   "eci": 51.5,
+   "eci": 50.6,
    "open": true
   },
   {
@@ -885,40 +911,40 @@
    "date": "2023-04-11",
    "lab": "Databricks",
    "model": "Dolly 2.0-12b",
-   "eci": 57.9,
+   "eci": 57.1,
    "open": true
   },
   {
    "date": "2023-04-12",
    "lab": "LMSYS",
    "model": "vicuna-13b-v1.1",
-   "eci": 77.6
+   "eci": 77.1
   },
   {
    "date": "2023-04-24",
    "lab": "TII",
    "model": "Falcon-7B",
-   "eci": 74.9,
+   "eci": 74.4,
    "open": true
   },
   {
    "date": "2023-05-04",
    "lab": "Together AI",
    "model": "RedPajama-INCITE-7B-Base",
-   "eci": 59.8
+   "eci": 59.2
   },
   {
    "date": "2023-05-05",
    "lab": "Databricks",
    "model": "MPT-7B",
-   "eci": 75.2,
+   "eci": 74.6,
    "open": true
   },
   {
    "date": "2023-05-17",
    "lab": "Google",
    "model": "PaLM 2-L",
-   "eci": 114.3,
+   "eci": 113.9,
    "also": [
     "PaLM 2-M",
     "PaLM 2-S"
@@ -928,14 +954,14 @@
    "date": "2023-05-25",
    "lab": "TII",
    "model": "Falcon-40B",
-   "eci": 91.8,
+   "eci": 91.6,
    "open": true
   },
   {
    "date": "2023-06-07",
    "lab": "OpenLM Research",
    "model": "open_llama_7b",
-   "eci": 66.2
+   "eci": 65.7
   },
   {
    "date": "2023-06-13",
@@ -950,27 +976,27 @@
    "date": "2023-06-22",
    "lab": "Databricks",
    "model": "MPT-30B",
-   "eci": 86.5,
+   "eci": 86.1,
    "open": true
   },
   {
    "date": "2023-06-24",
    "lab": "Z.ai",
    "model": "chatglm2-6b",
-   "eci": 75.4
+   "eci": 74.9
   },
   {
    "date": "2023-06-27",
    "lab": "Salesforce",
    "model": "XGen-7B",
-   "eci": 72.0,
+   "eci": 71.5,
    "open": true
   },
   {
    "date": "2023-07-05",
    "lab": "Shanghai AI Lab",
    "model": "internlm-7b",
-   "eci": 85.9
+   "eci": 85.5
   },
   {
    "date": "2023-07-11",
@@ -982,7 +1008,7 @@
    "date": "2023-07-18",
    "lab": "Meta",
    "model": "Llama 2-70B",
-   "eci": 106.2,
+   "eci": 106.1,
    "open": true,
    "also": [
     "Llama 2-13B",
@@ -995,7 +1021,7 @@
    "date": "2023-07-20",
    "lab": "Stability AI",
    "model": "Stable Beluga 2",
-   "eci": 109.8,
+   "eci": 109.9,
    "open": true
   },
   {
@@ -1015,55 +1041,55 @@
    "date": "2023-09-06",
    "lab": "Baichuan",
    "model": "Baichuan2-13B",
-   "eci": 92.9,
+   "eci": 92.5,
    "open": true
   },
   {
    "date": "2023-09-11",
    "lab": "Microsoft",
    "model": "Phi-1.5",
-   "eci": 70.2,
+   "eci": 69.7,
    "open": true
   },
   {
    "date": "2023-09-18",
    "lab": "Shanghai AI Lab",
    "model": "internlm-20b",
-   "eci": 99.6
+   "eci": 99.4
   },
   {
    "date": "2023-09-20",
    "lab": "Baichuan",
    "model": "Baichuan 2-7B",
-   "eci": 84.9,
+   "eci": 84.3,
    "open": true
   },
   {
    "date": "2023-09-24",
    "lab": "Alibaba",
    "model": "Qwen-14B",
-   "eci": 102.5,
+   "eci": 102.3,
    "open": true
   },
   {
    "date": "2023-09-27",
    "lab": "Mistral",
    "model": "Mistral 7B v0.1",
-   "eci": 103.4,
+   "eci": 103.3,
    "open": true
   },
   {
    "date": "2023-09-28",
    "lab": "Alibaba",
    "model": "Qwen-7B",
-   "eci": 90.2,
+   "eci": 89.9,
    "open": true
   },
   {
    "date": "2023-11-02",
    "lab": "DeepSeek",
    "model": "DeepSeek Coder 33B",
-   "eci": 77.9,
+   "eci": 77.5,
    "open": true,
    "also": [
     "DeepSeek Coder 6.7B"
@@ -1085,14 +1111,14 @@
    "date": "2023-11-22",
    "lab": "01.AI",
    "model": "Yi 6B",
-   "eci": 95.3,
+   "eci": 94.9,
    "open": true
   },
   {
    "date": "2023-11-30",
    "lab": "Alibaba",
    "model": "Qwen-1_8B",
-   "eci": 61.9
+   "eci": 61.2
   },
   {
    "date": "2023-12-06",
@@ -1112,7 +1138,7 @@
    "date": "2023-12-12",
    "lab": "Microsoft",
    "model": "Phi-2",
-   "eci": 97.2,
+   "eci": 96.8,
    "open": true
   },
   {
@@ -1128,7 +1154,7 @@
    "date": "2024-02-20",
    "lab": "Hugging Face",
    "model": "StarCoder 2 15B",
-   "eci": 97.1,
+   "eci": 96.6,
    "open": true,
    "also": [
     "StarCoder 2 7B"
@@ -1148,7 +1174,7 @@
    "date": "2024-02-22",
    "lab": "Hugging Face",
    "model": "StarCoder 2 3B",
-   "eci": 68.5,
+   "eci": 67.8,
    "open": true
   },
   {
@@ -1161,7 +1187,7 @@
    "date": "2024-02-26",
    "lab": "NVIDIA",
    "model": "Nemotron-4 15B",
-   "eci": 100.0
+   "eci": 99.8
   },
   {
    "date": "2024-02-29",
@@ -1177,25 +1203,25 @@
    "date": "2024-03-01",
    "lab": "01.AI",
    "model": "Yi-9B",
-   "eci": 102.9
+   "eci": 102.6
   },
   {
    "date": "2024-03-07",
    "lab": "Anthropic",
    "model": "Claude 3 Haiku",
-   "eci": 118.0
+   "eci": 118
   },
   {
    "date": "2024-04-09",
    "lab": "OpenAI",
    "model": "GPT-4 Turbo (Apr 2024)",
-   "eci": 126.0
+   "eci": 126
   },
   {
    "date": "2024-04-15",
    "lab": "Alibaba",
    "model": "CodeQwen1.5-7B",
-   "eci": 76.5
+   "eci": 76.1
   },
   {
    "date": "2024-04-17",
@@ -1236,7 +1262,7 @@
    "date": "2024-05-09",
    "lab": "TII",
    "model": "Falcon 2 11B",
-   "eci": 100.0,
+   "eci": 100,
    "open": true
   },
   {
@@ -1269,13 +1295,13 @@
    "date": "2024-06-13",
    "lab": "DeepSeek",
    "model": "DeepSeek-Coder-V2-Lite-Base",
-   "eci": 100.3
+   "eci": 100
   },
   {
    "date": "2024-06-20",
    "lab": "Anthropic",
    "model": "Claude 3.5 Sonnet",
-   "eci": 130.0,
+   "eci": 130,
    "note": "Took the top score at a mid-tier price."
   },
   {
@@ -1292,20 +1318,20 @@
    "date": "2024-07-18",
    "lab": "OpenAI",
    "model": "GPT-4o mini",
-   "eci": 124.0
+   "eci": 124
   },
   {
    "date": "2024-07-18",
    "lab": "Mistral",
    "model": "Mistral NeMo",
-   "eci": 114.0,
+   "eci": 114,
    "open": true
   },
   {
    "date": "2024-07-23",
    "lab": "Meta",
    "model": "Llama 3.1-405B",
-   "eci": 128.0,
+   "eci": 128,
    "open": true,
    "also": [
     "Llama 3.1-70B",
@@ -1339,7 +1365,7 @@
    "date": "2024-09-18",
    "lab": "Alibaba",
    "model": "Qwen2.5-Coder-32B",
-   "eci": 119.0,
+   "eci": 119,
    "open": true,
    "also": [
     "Qwen2.5-Coder-14B",
@@ -1369,7 +1395,7 @@
    "date": "2024-09-24",
    "lab": "Meta",
    "model": "Llama 3.2 90B",
-   "eci": 123.0,
+   "eci": 123,
    "open": true
   },
   {
@@ -1391,7 +1417,7 @@
    "date": "2024-11-29",
    "lab": "Prime Intellect",
    "model": "INTELLECT-1",
-   "eci": 84.6
+   "eci": 84.3
   },
   {
    "date": "2024-12-06",
@@ -1445,7 +1471,7 @@
    "date": "2025-01-25",
    "lab": "Alibaba",
    "model": "Qwen2.5-Max",
-   "eci": 131.2
+   "eci": 131.3
   },
   {
    "date": "2025-01-31",
@@ -1466,7 +1492,7 @@
    "date": "2025-02-24",
    "lab": "Anthropic",
    "model": "Claude 3.7 Sonnet",
-   "eci": 141.0
+   "eci": 141
   },
   {
    "date": "2025-02-27",
@@ -1499,7 +1525,7 @@
    "date": "2025-03-31",
    "lab": "Google",
    "model": "Gemini 2.5 Pro (Mar 2025)",
-   "eci": 144.0,
+   "eci": 144,
    "note": "Put Google at the top of the scores."
   },
   {
@@ -1561,7 +1587,7 @@
    "date": "2025-04-29",
    "lab": "Alibaba",
    "model": "Qwen3-32B",
-   "eci": 137.0,
+   "eci": 137,
    "open": true,
    "also": [
     "Qwen3-14B",
@@ -1627,7 +1653,7 @@
    "date": "2025-06-24",
    "lab": "xAI",
    "model": "Grok-3 mini",
-   "eci": 140.0
+   "eci": 140
   },
   {
    "date": "2025-07-09",
@@ -1639,7 +1665,7 @@
    "date": "2025-07-12",
    "lab": "Moonshot",
    "model": "Kimi K2 (Jul 2025)",
-   "eci": 141.3,
+   "eci": 141.2,
    "open": true
   },
   {
@@ -1656,7 +1682,7 @@
    "date": "2025-07-29",
    "lab": "Alibaba",
    "model": "Qwen3-30B-A3B-Instruct (Jul 2025)",
-   "eci": 135.0,
+   "eci": 135,
    "open": true
   },
   {
@@ -1686,7 +1712,7 @@
    "date": "2025-08-07",
    "lab": "OpenAI",
    "model": "GPT-5",
-   "eci": 150.0,
+   "eci": 150,
    "also": [
     "GPT-5 mini",
     "GPT-5 nano"
@@ -1716,7 +1742,7 @@
    "date": "2025-09-25",
    "lab": "Google",
    "model": "Gemini 2.5 Flash (Sep 2025)",
-   "eci": 142.0
+   "eci": 142
   },
   {
    "date": "2025-09-29",
@@ -1741,7 +1767,7 @@
    "date": "2025-10-15",
    "lab": "Anthropic",
    "model": "Claude Haiku 4.5",
-   "eci": 142.0
+   "eci": 142
   },
   {
    "date": "2025-11-06",
@@ -1773,7 +1799,7 @@
    "date": "2025-12-01",
    "lab": "DeepSeek",
    "model": "DeepSeek-V3.2",
-   "eci": 146.2,
+   "eci": 146.3,
    "open": true
   },
   {
@@ -1853,7 +1879,7 @@
    "date": "2026-02-19",
    "lab": "Google",
    "model": "Gemini 3.1 Pro",
-   "eci": 156.0
+   "eci": 156
   },
   {
    "date": "2026-02-24",
@@ -1869,7 +1895,7 @@
    "date": "2026-02-25",
    "lab": "Alibaba",
    "model": "Qwen 3.5 Flash (hosted 35B-A3B)",
-   "eci": 144.0
+   "eci": 144
   },
   {
    "date": "2026-03-03",
@@ -1905,7 +1931,7 @@
    "date": "2026-04-02",
    "lab": "Google",
    "model": "Gemma 4 31B IT",
-   "eci": 145.5,
+   "eci": 146.5,
    "open": true,
    "also": [
     "Gemma 4 26B A4B"
@@ -1941,7 +1967,7 @@
    "date": "2026-04-17",
    "lab": "xAI",
    "model": "Grok 4.3 Beta",
-   "eci": 150.0
+   "eci": 150
   },
   {
    "date": "2026-04-20",
@@ -1992,7 +2018,7 @@
    "date": "2026-04-28",
    "lab": "Mistral",
    "model": "Mistral Medium 3.5",
-   "eci": 140.2,
+   "eci": 140.3,
    "open": true
   },
   {
@@ -2024,13 +2050,20 @@
    "date": "2026-06-02",
    "lab": "Alibaba",
    "model": "Qwen3.7-Plus",
-   "eci": 148.0
+   "eci": 148
   },
   {
    "date": "2026-06-04",
    "lab": "NVIDIA",
    "model": "Nemotron 3 Ultra",
    "eci": 147.3,
+   "open": true
+  },
+  {
+   "date": "2026-06-05",
+   "lab": "Google",
+   "model": "Gemma 4 31B IT QAT",
+   "eci": 146.3,
    "open": true
   },
   {
@@ -2079,13 +2112,13 @@
    "date": "2026-07-09",
    "lab": "Meta",
    "model": "Muse Spark 1.1",
-   "eci": 154.7
+   "eci": 154.8
   },
   {
    "date": "2026-07-15",
    "lab": "Thinking Machines",
    "model": "Inkling-Small",
-   "eci": 150.8,
+   "eci": 150.7,
    "open": true,
    "also": [
     "Inkling"
@@ -2162,7 +2195,7 @@
    "date": "2026-08-14",
    "lab": "Alibaba",
    "model": "Qwen 3.8 27B",
-   "eci": 151.3,
+   "eci": 151.5,
    "open": true
   },
   {
@@ -2176,7 +2209,7 @@
    "date": "2026-09-01",
    "lab": "Anthropic",
    "model": "Claude Fable 5.1",
-   "eci": 166.3
+   "eci": 166.1
   },
   {
    "date": "2026-09-01",
@@ -2194,13 +2227,13 @@
    "date": "2026-09-02",
    "lab": "Meta",
    "model": "Muse Spark 1.3",
-   "eci": 158.3
+   "eci": 158.2
   },
   {
    "date": "2026-09-03",
    "lab": "OpenAI",
    "model": "GPT-6 Astra",
-   "eci": 168.3
+   "eci": 168.7
   },
   {
    "date": "2026-09-09",
@@ -2234,7 +2267,7 @@
    "date": "2026-09-28",
    "lab": "Anthropic",
    "model": "Claude Sonnet 5.5",
-   "eci": 165.8
+   "eci": 165.7
   },
   {
    "date": "2026-09-29",
@@ -2253,26 +2286,26 @@
    "date": "2026-10-06",
    "lab": "Mistral",
    "model": "Mistral Large 4 Preview",
-   "eci": 153.0,
+   "eci": 153,
    "open": true
   },
   {
    "date": "2026-10-07",
    "lab": "Anthropic",
    "model": "Claude Haiku 5.5",
-   "eci": 160.0
+   "eci": 160
   },
   {
    "date": "2026-10-12",
    "lab": "Meta",
    "model": "Muse Wonder",
-   "eci": 161.5
+   "eci": 161.3
   },
   {
    "date": "2026-10-13",
    "lab": "Google",
    "model": "Gemini 4 Argon",
-   "eci": 165.8
+   "eci": 166.1
   },
   {
    "date": "2026-10-15",
@@ -2299,7 +2332,7 @@
    "date": "2026-10-26",
    "lab": "OpenAI",
    "model": "GPT-6.1 Terra",
-   "eci": 166.7
+   "eci": 166.8
   },
   {
    "date": "2026-10-29",
@@ -2312,7 +2345,7 @@
    "date": "2026-11-04",
    "lab": "Tencent",
    "model": "Tencent Hy4",
-   "eci": 160.3,
+   "eci": 160.6,
    "open": true
   },
   {
@@ -2326,7 +2359,7 @@
    "date": "2026-11-09",
    "lab": "Anthropic",
    "model": "Claude Fable 5.2",
-   "eci": 172.3
+   "eci": 172.1
   },
   {
    "date": "2026-11-09",
@@ -2338,19 +2371,19 @@
    "date": "2026-11-10",
    "lab": "Google",
    "model": "Gemini 4 Carbon",
-   "eci": 168.3
+   "eci": 168.6
   },
   {
    "date": "2026-11-12",
    "lab": "Google",
    "model": "Gemini 4 Hydrogen",
-   "eci": 165.9
+   "eci": 165.6
   },
   {
    "date": "2026-11-16",
    "lab": "Alibaba",
    "model": "Qwen4-Max",
-   "eci": 159.7
+   "eci": 159.8
   },
   {
    "date": "2026-11-17",
@@ -2397,16 +2430,36 @@
    "date": "2026-12-08",
    "lab": "Meta",
    "model": "Muse Ember 1.1",
-   "eci": 160.2
+   "eci": 160.3
   },
   {
    "date": "2026-12-11",
    "lab": "OpenAI",
    "model": "GPT-6.3 Astra",
-   "eci": 174.9
+   "eci": 175.1
   }
  ],
  "news": [
+  {
+   "date": "2026-12-16",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "summary": "",
+   "tag": "Tools",
+   "lab": "Google",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "summary": "",
+   "tag": "Tools",
+   "lab": "Google",
+   "impact": 2
+  },
   {
    "date": "2026-12-16",
    "title": "The best AI finished only 48% of tasks in a new factory-robot test",
@@ -2415,6 +2468,116 @@
    "summary": "Midcentury's RoboDeploy-0 put 20 models through industrial tasks on real robots. GPT-6.2 Astra did best; 11 of 12 robot-specific models finished nothing, and no model passed every task type.",
    "tag": "Robotics",
    "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+   "tag": "Products",
+   "lab": "Meta",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+   "tag": "Products",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks.…",
+   "tag": "Tools",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance.",
+   "tag": "Products",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "AI shopping is glitchy, messy, and maybe great for business",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own…",
+   "tag": "Products",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+   "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+   "tag": "Tools",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+   "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating.",
+   "tag": "Models",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
+   "summary": "Blacklight Science used AI to identify more than 500 research papers that presented data from random number generators as actual measurements, including a Nature study by Nobel laureate David Baker. The startup estimates that more than one percent of all empirical studies are affected and that the…",
+   "tag": "Science",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+   "summary": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget.",
+   "tag": "Research",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+   "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point.",
+   "tag": "Models",
+   "lab": "Google",
    "impact": 1
   },
   {
@@ -2455,6 +2618,26 @@
    "summary": "Google says its agents raised AlphaFold 3's accuracy on hard protein targets and sped up 9 of the 10 most-cited open-source simulation programs, cutting run times by up to 54%.",
    "tag": "Science",
    "lab": "Google",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Dynamic Weird Machine Programming",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "tag": "Models",
+   "lab": "OpenAI",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-15",
+   "title": "The judgement bubble",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "tag": "Tools",
+   "lab": "OpenAI",
    "impact": 2
   },
   {
