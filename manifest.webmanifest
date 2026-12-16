@@ -1,0 +1,15 @@
+{
+  "name": "Frontier AI tracker",
+  "short_name": "Frontier",
+  "description": "Who leads the AI race, every model release, which AI to use, and the day's AI news. Updated automatically.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050507",
+  "theme_color": "#050507",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,2591 @@
+{
+ "asOf": "2026-12-16",
+ "lastRefresh": null,
+ "log": [],
+ "models": [
+  {
+   "name": "Claude Opus 4.6",
+   "lab": "Anthropic",
+   "date": "2026-02-05",
+   "eci": 156.2
+  },
+  {
+   "name": "Claude Opus 4.7",
+   "lab": "Anthropic",
+   "date": "2026-04-16",
+   "eci": 157.3
+  },
+  {
+   "name": "Claude Opus 4.8",
+   "lab": "Anthropic",
+   "date": "2026-05-28",
+   "eci": 159.7
+  },
+  {
+   "name": "Claude Fable 5",
+   "lab": "Anthropic",
+   "date": "2026-06-09",
+   "eci": 163.8
+  },
+  {
+   "name": "Claude Opus 5",
+   "lab": "Anthropic",
+   "date": "2026-07-24",
+   "eci": 164.2
+  },
+  {
+   "name": "Claude Sonnet 5.5",
+   "lab": "Anthropic",
+   "date": "2026-09-28",
+   "eci": 165.9
+  },
+  {
+   "name": "Claude Fable 5.2",
+   "lab": "Anthropic",
+   "date": "2026-11-09",
+   "eci": 172.3,
+   "priceIn": 8,
+   "priceOut": 40
+  },
+  {
+   "name": "GPT-5.2 Pro",
+   "lab": "OpenAI",
+   "date": "2025-12-11",
+   "eci": 157.3
+  },
+  {
+   "name": "GPT-5.4 Pro",
+   "lab": "OpenAI",
+   "date": "2026-03-05",
+   "eci": 160.2
+  },
+  {
+   "name": "GPT-5.5 Pro",
+   "lab": "OpenAI",
+   "date": "2026-04-23",
+   "eci": 162.7
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "lab": "OpenAI",
+   "date": "2026-07-09",
+   "eci": 162.7
+  },
+  {
+   "name": "GPT-6 Sol",
+   "lab": "OpenAI",
+   "date": "2026-09-22",
+   "eci": 163.5
+  },
+  {
+   "name": "GPT-6 Luna",
+   "lab": "OpenAI",
+   "date": "2026-09-22",
+   "eci": 156.7,
+   "priceOut": 0.5
+  },
+  {
+   "name": "GPT-6.2 Astra",
+   "lab": "OpenAI",
+   "date": "2026-11-17",
+   "eci": 170.6,
+   "priceIn": 8,
+   "priceOut": 40
+  },
+  {
+   "name": "GPT-6.2 Sol",
+   "lab": "OpenAI",
+   "date": "2026-11-17",
+   "eci": 167.6,
+   "priceIn": 2,
+   "priceOut": 10
+  },
+  {
+   "name": "Gemini 3.1 Pro",
+   "lab": "Google",
+   "date": "2026-02-19",
+   "eci": 156.1
+  },
+  {
+   "name": "Gemini 3.8 Flash",
+   "lab": "Google",
+   "date": "2026-09-02",
+   "eci": 158.6
+  },
+  {
+   "name": "Gemini 4 Argon",
+   "lab": "Google",
+   "date": "2026-10-13",
+   "eci": 165.9
+  },
+  {
+   "name": "Gemini 4 Carbon",
+   "lab": "Google",
+   "date": "2026-11-10",
+   "eci": 168.3,
+   "priceIn": 4,
+   "priceOut": 20
+  },
+  {
+   "name": "Gemini 4 Neon",
+   "lab": "Google",
+   "date": "2026-11-18",
+   "eci": 170.4,
+   "priceIn": 3,
+   "priceOut": 15
+  },
+  {
+   "name": "Muse Spark",
+   "lab": "Meta",
+   "date": "2026-04-08",
+   "eci": 153.1
+  },
+  {
+   "name": "Muse Spark 1.3",
+   "lab": "Meta",
+   "date": "2026-09-02",
+   "eci": 158.3
+  },
+  {
+   "name": "Muse Wonder",
+   "lab": "Meta",
+   "date": "2026-10-12",
+   "eci": 161.6
+  },
+  {
+   "name": "Muse Ember 1.1",
+   "lab": "Meta",
+   "date": "2026-12-08",
+   "eci": 160.3,
+   "priceIn": 0.07,
+   "priceOut": 0.35
+  },
+  {
+   "name": "Grok 4.6",
+   "lab": "xAI",
+   "date": "2026-08-12",
+   "eci": 157.7
+  },
+  {
+   "name": "Grok 4.7",
+   "lab": "xAI",
+   "date": "2026-09-21",
+   "eci": 156.5,
+   "priceOut": 6
+  },
+  {
+   "name": "DeepSeek V4 Pro 0813",
+   "lab": "DeepSeek",
+   "date": "2026-08-13",
+   "eci": 155.9,
+   "open": true
+  },
+  {
+   "name": "DeepSeek V4.1 Flash",
+   "lab": "DeepSeek",
+   "date": "2026-09-09",
+   "eci": 156.8,
+   "open": true
+  },
+  {
+   "name": "DeepSeek V4.1 Flash 1017",
+   "lab": "DeepSeek",
+   "date": "2026-10-17",
+   "eci": 158.9,
+   "open": true,
+   "priceOut": 0.7
+  },
+  {
+   "name": "Qwen 3.6 Max (Preview)",
+   "lab": "Alibaba",
+   "date": "2026-04-20",
+   "eci": 149.8
+  },
+  {
+   "name": "Qwen 3.8 Max",
+   "lab": "Alibaba",
+   "date": "2026-08-02",
+   "eci": 157.4
+  },
+  {
+   "name": "Qwen4-Max",
+   "lab": "Alibaba",
+   "date": "2026-11-16",
+   "eci": 159.8,
+   "priceIn": 1.5,
+   "priceOut": 4.5
+  },
+  {
+   "name": "Kimi K3",
+   "lab": "Moonshot",
+   "date": "2026-07-16",
+   "eci": 158.4,
+   "open": true
+  },
+  {
+   "name": "Kimi K3.1 Pro",
+   "lab": "Moonshot",
+   "date": "2026-10-23",
+   "eci": 160.8,
+   "open": true
+  },
+  {
+   "name": "GLM-5.4",
+   "lab": "Z.ai",
+   "date": "2026-11-23",
+   "eci": 156.8,
+   "priceIn": 1.4,
+   "priceOut": 4.4
+  },
+  {
+   "name": "Mistral Large 4",
+   "lab": "Mistral",
+   "date": "2026-11-05",
+   "eci": 154.5,
+   "priceIn": 0.7,
+   "priceOut": 2.1
+  },
+  {
+   "name": "Amazon Ergo",
+   "lab": "Amazon",
+   "date": "2026-12-01",
+   "eci": 157.7,
+   "open": true
+  },
+  {
+   "name": "Claude Fable 5.1",
+   "lab": "Anthropic",
+   "date": "2026-09-01",
+   "eci": 166.4
+  },
+  {
+   "name": "Claude Opus 5.5",
+   "lab": "Anthropic",
+   "date": "2026-09-22",
+   "eci": 167.9
+  },
+  {
+   "name": "GPT-6 Astra",
+   "lab": "OpenAI",
+   "date": "2026-09-03",
+   "eci": 168.4
+  },
+  {
+   "name": "GPT-6.1 Sol",
+   "lab": "OpenAI",
+   "date": "2026-09-29",
+   "eci": 168.0
+  },
+  {
+   "name": "Gemini 4 Hydrogen",
+   "lab": "Google",
+   "date": "2026-11-12",
+   "eci": 166.1,
+   "priceIn": 1.5,
+   "priceOut": 7.5
+  },
+  {
+   "name": "Gemini 3.5 Flash",
+   "lab": "Google",
+   "date": "2026-05-19",
+   "eci": 155.3
+  },
+  {
+   "name": "Grok 4.3 Beta",
+   "lab": "xAI",
+   "date": "2026-04-17",
+   "eci": 150.0
+  },
+  {
+   "name": "DeepSeek-V4-Flash",
+   "lab": "DeepSeek",
+   "date": "2026-04-24",
+   "eci": 146.9,
+   "open": true
+  },
+  {
+   "name": "Kimi K2.5",
+   "lab": "Moonshot",
+   "date": "2026-01-27",
+   "eci": 148.8,
+   "open": true
+  },
+  {
+   "name": "Inkling 2 Small",
+   "lab": "Thinking Machines",
+   "date": "2026-11-05",
+   "eci": 158.9,
+   "open": true
+  },
+  {
+   "name": "GPT-6.3 Astra",
+   "lab": "OpenAI",
+   "date": "2026-12-11",
+   "eci": 174.9,
+   "priceIn": 8,
+   "priceOut": 40
+  }
+ ],
+ "benchmarks": {
+  "hle": [
+   {
+    "model": "Claude Fable 5.2",
+    "lab": "Anthropic",
+    "score": 72.4
+   },
+   {
+    "model": "GPT-6.2 Astra",
+    "lab": "OpenAI",
+    "score": 66.9
+   },
+   {
+    "model": "Gemini 4 Neon",
+    "lab": "Google",
+    "score": 65.3
+   },
+   {
+    "model": "Gemini 4 Carbon",
+    "lab": "Google",
+    "score": 63.2
+   },
+   {
+    "model": "GPT-6 Astra",
+    "lab": "OpenAI",
+    "score": 60.6
+   },
+   {
+    "model": "GPT-6.2 Sol",
+    "lab": "OpenAI",
+    "score": 56.5
+   },
+   {
+    "model": "Claude Opus 5.5",
+    "lab": "Anthropic",
+    "score": 53.2
+   },
+   {
+    "model": "Gemini 4 Hydrogen",
+    "lab": "Google",
+    "score": 53.2
+   }
+  ],
+  "arc": [
+   {
+    "model": "GPT-6.2 Astra",
+    "lab": "OpenAI",
+    "score": 95.8
+   },
+   {
+    "model": "GPT-6 Astra",
+    "lab": "OpenAI",
+    "score": 95.0
+   },
+   {
+    "model": "Gemini 4 Carbon",
+    "lab": "Google",
+    "score": 94.2
+   },
+   {
+    "model": "GPT-6.1 Sol",
+    "lab": "OpenAI",
+    "score": 94.2
+   },
+   {
+    "model": "Claude Fable 5.2",
+    "lab": "Anthropic",
+    "score": 93.8
+   },
+   {
+    "model": "Gemini 4 Neon",
+    "lab": "Google",
+    "score": 93.8
+   }
+  ],
+  "gpqa": [
+   {
+    "model": "GPT-6.2 Astra",
+    "lab": "OpenAI",
+    "score": 96.8
+   },
+   {
+    "model": "Gemini 4 Hydrogen",
+    "lab": "Google",
+    "score": 96.8
+   },
+   {
+    "model": "Gemini 4 Carbon",
+    "lab": "Google",
+    "score": 96.5
+   },
+   {
+    "model": "GPT-6.3 Astra",
+    "lab": "OpenAI",
+    "score": 96.5
+   },
+   {
+    "model": "Gemini 4 Neon",
+    "lab": "Google",
+    "score": 96.3
+   },
+   {
+    "model": "GPT-6.2 Sol",
+    "lab": "OpenAI",
+    "score": 96.2
+   },
+   {
+    "model": "Claude Fable 5.2",
+    "lab": "Anthropic",
+    "score": 96.0
+   },
+   {
+    "model": "Claude Sonnet 5.5",
+    "lab": "Anthropic",
+    "score": 95.6
+   }
+  ]
+ },
+ "releases": [
+  {
+   "date": "2026-12-14",
+   "lab": "DeepSeek",
+   "model": "DeepSeek-V4.1-Flash-1214",
+   "note": "Open update of V4.1-Flash with stronger computer use and parallel tool calls.",
+   "url": "https://api-docs.deepseek.com/updates",
+   "open": true
+  },
+  {
+   "date": "2026-12-11",
+   "lab": "OpenAI",
+   "model": "GPT-6.3 Astra",
+   "note": "OpenAI's new flagship, now #1 on Epoch's capability score at 174.9. Adds audio and video input at the same $8 / $40 price.",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "open": false
+  },
+  {
+   "date": "2026-12-08",
+   "lab": "Meta",
+   "model": "Muse Ember 1.1",
+   "note": "Cheap agent and coding model at $0.07 / $0.35 per M tokens, about half the cost per task of Muse Ember.",
+   "url": "https://research.meta.ai/blog/muse-ember-1-1",
+   "open": false
+  },
+  {
+   "date": "2026-12-04",
+   "lab": "Alibaba",
+   "model": "Qwen4-35B-A3B",
+   "note": "First open Qwen4 model: 35B total / 3B active, native multimodal, 1M context, Apache 2.0.",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "open": true
+  },
+  {
+   "date": "2026-12-03",
+   "lab": "MiniMax",
+   "model": "MiniMax M4",
+   "note": "Open-weight multimodal flagship with 2.74T total and 66B active parameters, 1M context.",
+   "url": "",
+   "open": true
+  },
+  {
+   "date": "2026-12-02",
+   "lab": "Z.ai",
+   "model": "GLM-5.4",
+   "note": "Z.ai's first Loop Transformer flagship opens on the API at $1.40 / $4.40 (launched in apps Nov 23).",
+   "url": "https://docs.z.ai/guides/overview/pricing",
+   "open": false
+  },
+  {
+   "date": "2026-12-01",
+   "lab": "Amazon",
+   "model": "Amazon Ergo",
+   "note": "Amazon's open-weight model, which Amazon calls its most capable yet.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-ergo/",
+   "open": true
+  },
+  {
+   "date": "2026-11-18",
+   "lab": "Google",
+   "model": "Gemini 4 Neon",
+   "note": "Sits between Hydrogen and Carbon, close behind the leaders at a much lower $3 / $15.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+   "open": false
+  },
+  {
+   "date": "2026-11-17",
+   "lab": "OpenAI",
+   "model": "GPT-6.2 Astra and Sol",
+   "note": "Astra became the flagship at 20% below GPT-6 Astra's price; Sol is the everyday model.",
+   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+   "open": false
+  },
+  {
+   "date": "2026-11-16",
+   "lab": "Alibaba",
+   "model": "Qwen4-Max",
+   "note": "Qwen 4 flagship: 2.4T-parameter MoE, 71B active, 1M context, $1.50 / $4.50.",
+   "url": "",
+   "open": false
+  },
+  {
+   "date": "2026-11-12",
+   "lab": "Google",
+   "model": "Gemini 4 Hydrogen",
+   "note": "Everyday Gemini 4 model for coding and agent workflows, on the free tier.",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "open": false
+  },
+  {
+   "date": "2026-11-10",
+   "lab": "Google",
+   "model": "Gemini 4 Carbon",
+   "note": "Google's most capable reasoning model, strongest on security and long-horizon engineering.",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "open": false
+  },
+  {
+   "date": "2026-11-09",
+   "lab": "Anthropic",
+   "model": "Claude Fable 5.2",
+   "note": "Led Epoch's capability score until GPT-6.3 Astra; still tops Scale's independent HLE-Diamond grading. Price cut 20% to $8 / $40.",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "open": false
+  },
+  {
+   "date": "2026-11-05",
+   "lab": "Mistral",
+   "model": "Mistral Large 4",
+   "note": "Generally available with a 1M context at $0.70 / $2.10.",
+   "url": "",
+   "open": false
+  },
+  {
+   "date": "2026-10-23",
+   "lab": "Moonshot",
+   "model": "Kimi K3.1 Pro",
+   "note": "Best open-weight model on the Epoch index; full weights opened Nov 5.",
+   "url": "",
+   "open": true
+  },
+  {
+   "date": "2026-10-17",
+   "lab": "DeepSeek",
+   "model": "DeepSeek V4.1 Flash 1017",
+   "note": "MIT-licensed open weights, natively multimodal.",
+   "url": "https://api-docs.deepseek.com/updates",
+   "open": true
+  },
+  {
+   "date": "2026-10-13",
+   "lab": "Google",
+   "model": "Gemini 4 Argon",
+   "note": "First Gemini 4 flagship; deprecated Dec 1 and routed to Gemini 4 Carbon from Dec 15.",
+   "url": "",
+   "open": false
+  },
+  {
+   "date": "2026-10-12",
+   "lab": "Meta",
+   "model": "Muse Wonder",
+   "note": "Meta's top-scoring model on the Epoch index.",
+   "url": "",
+   "open": false
+  },
+  {
+   "date": "2026-09-21",
+   "lab": "xAI",
+   "model": "Grok 4.7",
+   "note": "xAI's latest language model.",
+   "url": "https://docs.grok.com/developers/release-notes",
+   "open": false
+  }
+ ],
+ "local": {
+  "models": [
+   {
+    "name": "Gemma 4 E4B",
+    "lab": "Google",
+    "date": "2026-03-31",
+    "license": "Apache 2.0",
+    "params": "8B",
+    "memGB": 4.5,
+    "tier": "phone",
+    "goodAt": "A tiny all-rounder for text, images and audio, small enough for high-end phones.",
+    "url": "https://huggingface.co/google/gemma-4-E4B"
+   },
+   {
+    "name": "Gemma 4 12B",
+    "lab": "Google",
+    "date": "2026-06-03",
+    "license": "Apache 2.0",
+    "params": "12B",
+    "memGB": 6.7,
+    "tier": "laptop16",
+    "goodAt": "Built by Google to run on a 16 GB laptop; handles chat, images and audio.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b"
+   },
+   {
+    "name": "Qwen3.5-9B",
+    "lab": "Alibaba",
+    "date": "2026-02-24",
+    "license": "Restricted open",
+    "params": "9B",
+    "eci": 139.6,
+    "memGB": 6.6,
+    "tier": "laptop16",
+    "goodAt": "A light everyday chat and reasoning model; the top-scoring one that fits easily in 16 GB.",
+    "url": "https://huggingface.co/Qwen"
+   },
+   {
+    "name": "gpt-oss-20b",
+    "lab": "OpenAI",
+    "date": "2025-08-05",
+    "license": "Apache 2.0",
+    "params": "21B",
+    "active": "3.6B",
+    "eci": 135.1,
+    "memGB": 14,
+    "tier": "laptop16",
+    "goodAt": "OpenAI's fast open reasoning model, good with tools. A tight fit in 16 GB.",
+    "url": "https://huggingface.co/openai/gpt-oss-20b"
+   },
+   {
+    "name": "Inkling 2 Mini",
+    "lab": "Thinking Machines",
+    "date": "2026-11-20",
+    "license": "Apache 2.0",
+    "params": "26B",
+    "active": "3.4B",
+    "eci": 151.6,
+    "memGB": 17.4,
+    "tier": "laptop32",
+    "goodAt": "Compact reasoning and agent model; the best-scoring one for a 32 GB Mac or 24 GB graphics card.",
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+   },
+   {
+    "name": "Qwen3.8 27B",
+    "lab": "Alibaba",
+    "date": "2026-08-14",
+    "license": "Apache 2.0",
+    "params": "27B",
+    "eci": 151.3,
+    "memGB": 17.9,
+    "tier": "laptop32",
+    "goodAt": "Very strong at coding on a single gaming graphics card; Microsoft's Foundry Local uses it for on-device coding.",
+    "url": "https://devblogs.microsoft.com/foundry/foundry-local-agentic-coding-qwen3-8-27b"
+   },
+   {
+    "name": "Gemma 4 26B A4B",
+    "lab": "Google",
+    "date": "2026-03-31",
+    "license": "Apache 2.0",
+    "params": "25B",
+    "active": "3.8B",
+    "eci": 141.8,
+    "memGB": 14.4,
+    "tier": "laptop32",
+    "goodAt": "Quick and sees images, leaving plenty of free memory on a 32 GB Mac.",
+    "url": "https://huggingface.co/google"
+   },
+   {
+    "name": "Qwen4-35B-A3B",
+    "lab": "Alibaba",
+    "date": "2026-12-04",
+    "license": "Apache 2.0",
+    "params": "35B",
+    "active": "3B",
+    "eci": 151.3,
+    "memGB": 35.1,
+    "tier": "workstation",
+    "goodAt": "This month's popular pick: fast for its size, reads images and video, 1M-token memory.",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   },
+   {
+    "name": "gpt-oss-120b",
+    "lab": "OpenAI",
+    "date": "2025-08-05",
+    "license": "Apache 2.0",
+    "params": "117B",
+    "active": "5.1B",
+    "eci": 140.2,
+    "memGB": 65,
+    "tier": "workstation",
+    "goodAt": "A large but still fast reasoning model for a 96 to 128 GB Mac.",
+    "url": "https://huggingface.co/openai/gpt-oss-120b"
+   },
+   {
+    "name": "DeepSeek V4.1 Flash 1017",
+    "lab": "DeepSeek",
+    "date": "2026-10-17",
+    "license": "MIT",
+    "params": "552B",
+    "active": "16B",
+    "eci": 158.9,
+    "memGB": 331,
+    "memEstimated": true,
+    "tier": "server",
+    "goodAt": "Near-frontier and very permissively licensed; runs on a 512 GB Mac Studio.",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+   },
+   {
+    "name": "Kimi K3.1 Pro",
+    "lab": "Moonshot",
+    "date": "2026-10-23",
+    "license": "Restricted open",
+    "params": "2.8T",
+    "active": "104B",
+    "eci": 160.8,
+    "memGB": 1680,
+    "memEstimated": true,
+    "tier": "server",
+    "goodAt": "The highest-scoring downloadable model, but it needs data-center hardware.",
+    "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+   }
+  ],
+  "apps": [
+   {
+    "name": "Ollama",
+    "desc": "Free app: one command to download and chat with a model.",
+    "url": "https://ollama.com"
+   },
+   {
+    "name": "LM Studio",
+    "desc": "Polished desktop app with one-click downloads and a ChatGPT-like window.",
+    "url": "https://lmstudio.ai"
+   },
+   {
+    "name": "Jan",
+    "desc": "Open-source offline ChatGPT-style app.",
+    "url": "https://jan.ai"
+   },
+   {
+    "name": "Google AI Edge Gallery",
+    "desc": "Try Gemma and Gemini Nano fully on your phone.",
+    "url": "https://developers.google.com/edge/gallery"
+   }
+  ],
+  "onDevice": [
+   {
+    "date": "2026-12-14",
+    "title": "Apple expands Siri AI in iOS 27.3",
+    "note": "Siri can now take actions across Mail, Photos, Calendar and Messages, using Apple's on-device model plus Private Cloud Compute.",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+   },
+   {
+    "date": "2026-12-08",
+    "title": "Gemini Nano gets on-device decisions on Android",
+    "note": "Apps can use Google's built-in phone model for structured decisions without adding any download size.",
+    "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery"
+   },
+   {
+    "date": "2026-12-01",
+    "title": "NVIDIA pushes local agents on RTX Spark laptops",
+    "note": "Inkling 2 Mini runs in about 16 GB of graphics memory with a 3-bit build on 32 GB RTX Spark laptops.",
+    "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc"
+   }
+  ]
+ },
+ "history": [
+  {
+   "name": "GPT-4",
+   "date": "2023-03-14",
+   "eci": 121.6
+  },
+  {
+   "name": "GPT-4o",
+   "date": "2024-05-13",
+   "eci": 128.1
+  },
+  {
+   "name": "Claude 3.5 Sonnet",
+   "date": "2024-06-20",
+   "eci": 130.0
+  },
+  {
+   "name": "o1-preview",
+   "date": "2024-09-12",
+   "eci": 133.5
+  },
+  {
+   "name": "Gemini 2.0 Flash Thinking",
+   "date": "2025-01-21",
+   "eci": 133.8
+  },
+  {
+   "name": "Claude 3.7 Sonnet",
+   "date": "2025-02-24",
+   "eci": 141.0
+  },
+  {
+   "name": "o4-mini",
+   "date": "2025-04-16",
+   "eci": 145.3
+  },
+  {
+   "name": "GPT-5",
+   "date": "2025-08-07",
+   "eci": 150.0
+  },
+  {
+   "name": "GPT-5 Pro",
+   "date": "2025-10-07",
+   "eci": 151.4
+  },
+  {
+   "name": "Gemini 3 Pro",
+   "date": "2025-11-18",
+   "eci": 153.0
+  }
+ ],
+ "catalog": [
+  {
+   "date": "2022-11-30",
+   "lab": "OpenAI",
+   "model": "ChatGPT",
+   "note": "The chatbot that started the boom, running GPT-3.5."
+  },
+  {
+   "date": "2023-02-24",
+   "lab": "Meta",
+   "model": "LLaMA-65B",
+   "eci": 102.2,
+   "open": true,
+   "also": [
+    "LLaMA-33B",
+    "LLaMA-13B",
+    "LLaMA-7B"
+   ],
+   "note": "Meta's first LLaMA; its weights spread and kicked off open models."
+  },
+  {
+   "date": "2023-03-14",
+   "lab": "OpenAI",
+   "model": "GPT-4 (Mar 2023)",
+   "eci": 121.6,
+   "note": "A big jump that set the bar for 2023."
+  },
+  {
+   "date": "2023-03-14",
+   "lab": "Anthropic",
+   "model": "Claude",
+   "note": "Anthropic's first public model."
+  },
+  {
+   "date": "2023-03-20",
+   "lab": "Cerebras Systems",
+   "model": "Cerebras-GPT-13B",
+   "eci": 51.5,
+   "open": true
+  },
+  {
+   "date": "2023-03-21",
+   "lab": "Google",
+   "model": "Bard",
+   "note": "Google's first chatbot, later renamed Gemini."
+  },
+  {
+   "date": "2023-04-11",
+   "lab": "Databricks",
+   "model": "Dolly 2.0-12b",
+   "eci": 57.9,
+   "open": true
+  },
+  {
+   "date": "2023-04-12",
+   "lab": "LMSYS",
+   "model": "vicuna-13b-v1.1",
+   "eci": 77.6
+  },
+  {
+   "date": "2023-04-24",
+   "lab": "TII",
+   "model": "Falcon-7B",
+   "eci": 74.9,
+   "open": true
+  },
+  {
+   "date": "2023-05-04",
+   "lab": "Together AI",
+   "model": "RedPajama-INCITE-7B-Base",
+   "eci": 59.8
+  },
+  {
+   "date": "2023-05-05",
+   "lab": "Databricks",
+   "model": "MPT-7B",
+   "eci": 75.2,
+   "open": true
+  },
+  {
+   "date": "2023-05-17",
+   "lab": "Google",
+   "model": "PaLM 2-L",
+   "eci": 114.3,
+   "also": [
+    "PaLM 2-M",
+    "PaLM 2-S"
+   ]
+  },
+  {
+   "date": "2023-05-25",
+   "lab": "TII",
+   "model": "Falcon-40B",
+   "eci": 91.8,
+   "open": true
+  },
+  {
+   "date": "2023-06-07",
+   "lab": "OpenLM Research",
+   "model": "open_llama_7b",
+   "eci": 66.2
+  },
+  {
+   "date": "2023-06-13",
+   "lab": "OpenAI",
+   "model": "GPT-4 (Jun 2023)",
+   "eci": 119.9,
+   "also": [
+    "GPT-3.5 Turbo (Jun 2023)"
+   ]
+  },
+  {
+   "date": "2023-06-22",
+   "lab": "Databricks",
+   "model": "MPT-30B",
+   "eci": 86.5,
+   "open": true
+  },
+  {
+   "date": "2023-06-24",
+   "lab": "Z.ai",
+   "model": "chatglm2-6b",
+   "eci": 75.4
+  },
+  {
+   "date": "2023-06-27",
+   "lab": "Salesforce",
+   "model": "XGen-7B",
+   "eci": 72.0,
+   "open": true
+  },
+  {
+   "date": "2023-07-05",
+   "lab": "Shanghai AI Lab",
+   "model": "internlm-7b",
+   "eci": 85.9
+  },
+  {
+   "date": "2023-07-11",
+   "lab": "Anthropic",
+   "model": "Claude 2",
+   "eci": 117.4
+  },
+  {
+   "date": "2023-07-18",
+   "lab": "Meta",
+   "model": "Llama 2-70B",
+   "eci": 106.2,
+   "open": true,
+   "also": [
+    "Llama 2-13B",
+    "Llama 2-34B",
+    "Llama 2-7B"
+   ],
+   "note": "Meta's first openly licensed Llama."
+  },
+  {
+   "date": "2023-07-20",
+   "lab": "Stability AI",
+   "model": "Stable Beluga 2",
+   "eci": 109.8,
+   "open": true
+  },
+  {
+   "date": "2023-08-09",
+   "lab": "Anthropic",
+   "model": "Claude Instant",
+   "eci": 114.5
+  },
+  {
+   "date": "2023-09-06",
+   "lab": "TII",
+   "model": "Falcon-180B",
+   "eci": 107.5,
+   "open": true
+  },
+  {
+   "date": "2023-09-06",
+   "lab": "Baichuan",
+   "model": "Baichuan2-13B",
+   "eci": 92.9,
+   "open": true
+  },
+  {
+   "date": "2023-09-11",
+   "lab": "Microsoft",
+   "model": "Phi-1.5",
+   "eci": 70.2,
+   "open": true
+  },
+  {
+   "date": "2023-09-18",
+   "lab": "Shanghai AI Lab",
+   "model": "internlm-20b",
+   "eci": 99.6
+  },
+  {
+   "date": "2023-09-20",
+   "lab": "Baichuan",
+   "model": "Baichuan 2-7B",
+   "eci": 84.9,
+   "open": true
+  },
+  {
+   "date": "2023-09-24",
+   "lab": "Alibaba",
+   "model": "Qwen-14B",
+   "eci": 102.5,
+   "open": true
+  },
+  {
+   "date": "2023-09-27",
+   "lab": "Mistral",
+   "model": "Mistral 7B v0.1",
+   "eci": 103.4,
+   "open": true
+  },
+  {
+   "date": "2023-09-28",
+   "lab": "Alibaba",
+   "model": "Qwen-7B",
+   "eci": 90.2,
+   "open": true
+  },
+  {
+   "date": "2023-11-02",
+   "lab": "DeepSeek",
+   "model": "DeepSeek Coder 33B",
+   "eci": 77.9,
+   "open": true,
+   "also": [
+    "DeepSeek Coder 6.7B"
+   ]
+  },
+  {
+   "date": "2023-11-04",
+   "lab": "xAI",
+   "model": "Grok-1",
+   "note": "xAI's first model, inside X."
+  },
+  {
+   "date": "2023-11-06",
+   "lab": "OpenAI",
+   "model": "GPT-3.5 Turbo (Nov 2023)",
+   "eci": 112.8
+  },
+  {
+   "date": "2023-11-22",
+   "lab": "01.AI",
+   "model": "Yi 6B",
+   "eci": 95.3,
+   "open": true
+  },
+  {
+   "date": "2023-11-30",
+   "lab": "Alibaba",
+   "model": "Qwen-1_8B",
+   "eci": 61.9
+  },
+  {
+   "date": "2023-12-06",
+   "lab": "Google",
+   "model": "Gemini 1.0",
+   "note": "Google's first Gemini family: Ultra, Pro and Nano."
+  },
+  {
+   "date": "2023-12-11",
+   "lab": "Mistral",
+   "model": "Mixtral 8x7B",
+   "eci": 113.4,
+   "open": true,
+   "note": "Small open model that rivaled GPT-3.5."
+  },
+  {
+   "date": "2023-12-12",
+   "lab": "Microsoft",
+   "model": "Phi-2",
+   "eci": 97.2,
+   "open": true
+  },
+  {
+   "date": "2024-01-25",
+   "lab": "OpenAI",
+   "model": "GPT-4 Turbo (Nov 2023)",
+   "eci": 124.9,
+   "also": [
+    "GPT-3.5 Turbo (Jan 2024)"
+   ]
+  },
+  {
+   "date": "2024-02-20",
+   "lab": "Hugging Face",
+   "model": "StarCoder 2 15B",
+   "eci": 97.1,
+   "open": true,
+   "also": [
+    "StarCoder 2 7B"
+   ]
+  },
+  {
+   "date": "2024-02-21",
+   "lab": "Google",
+   "model": "Gemma 7B",
+   "eci": 103.8,
+   "open": true,
+   "also": [
+    "Gemma 2B"
+   ]
+  },
+  {
+   "date": "2024-02-22",
+   "lab": "Hugging Face",
+   "model": "StarCoder 2 3B",
+   "eci": 68.5,
+   "open": true
+  },
+  {
+   "date": "2024-02-26",
+   "lab": "Mistral",
+   "model": "Mistral Large",
+   "eci": 120.1
+  },
+  {
+   "date": "2024-02-26",
+   "lab": "NVIDIA",
+   "model": "Nemotron-4 15B",
+   "eci": 100.0
+  },
+  {
+   "date": "2024-02-29",
+   "lab": "Anthropic",
+   "model": "Claude 3 Opus",
+   "eci": 125.7,
+   "also": [
+    "Claude 3 Sonnet"
+   ],
+   "note": "The Claude 3 family: Opus, Sonnet and Haiku."
+  },
+  {
+   "date": "2024-03-01",
+   "lab": "01.AI",
+   "model": "Yi-9B",
+   "eci": 102.9
+  },
+  {
+   "date": "2024-03-07",
+   "lab": "Anthropic",
+   "model": "Claude 3 Haiku",
+   "eci": 118.0
+  },
+  {
+   "date": "2024-04-09",
+   "lab": "OpenAI",
+   "model": "GPT-4 Turbo (Apr 2024)",
+   "eci": 126.0
+  },
+  {
+   "date": "2024-04-15",
+   "lab": "Alibaba",
+   "model": "CodeQwen1.5-7B",
+   "eci": 76.5
+  },
+  {
+   "date": "2024-04-17",
+   "lab": "Mistral",
+   "model": "Mixtral 8x22B",
+   "eci": 118.9,
+   "open": true
+  },
+  {
+   "date": "2024-04-18",
+   "lab": "Meta",
+   "model": "Llama 3-70B",
+   "eci": 121.5,
+   "open": true,
+   "also": [
+    "Llama 3-8B"
+   ]
+  },
+  {
+   "date": "2024-04-23",
+   "lab": "Microsoft",
+   "model": "phi-3-small 7.4B",
+   "eci": 116.5,
+   "open": true,
+   "also": [
+    "phi-3-medium 14B",
+    "phi-3-mini 3.8B"
+   ]
+  },
+  {
+   "date": "2024-05-07",
+   "lab": "DeepSeek",
+   "model": "DeepSeek-V2 (MoE-236B, May 2024)",
+   "eci": 120.9,
+   "open": true
+  },
+  {
+   "date": "2024-05-09",
+   "lab": "TII",
+   "model": "Falcon 2 11B",
+   "eci": 100.0,
+   "open": true
+  },
+  {
+   "date": "2024-05-13",
+   "lab": "OpenAI",
+   "model": "GPT-4o (May 2024)",
+   "eci": 128.2,
+   "note": "Faster, cheaper GPT-4-class model with voice and vision."
+  },
+  {
+   "date": "2024-05-14",
+   "lab": "Google",
+   "model": "Gemini 1.5 Pro (May 2024)",
+   "eci": 125.5
+  },
+  {
+   "date": "2024-05-23",
+   "lab": "Google",
+   "model": "Gemini 1.5 Flash (May 2024)",
+   "eci": 120.8
+  },
+  {
+   "date": "2024-06-07",
+   "lab": "Alibaba",
+   "model": "Qwen2-72B",
+   "eci": 122.5,
+   "open": true
+  },
+  {
+   "date": "2024-06-13",
+   "lab": "DeepSeek",
+   "model": "DeepSeek-Coder-V2-Lite-Base",
+   "eci": 100.3
+  },
+  {
+   "date": "2024-06-20",
+   "lab": "Anthropic",
+   "model": "Claude 3.5 Sonnet",
+   "eci": 130.0,
+   "note": "Took the top score at a mid-tier price."
+  },
+  {
+   "date": "2024-06-24",
+   "lab": "Google",
+   "model": "Gemma 2 27B",
+   "eci": 118.8,
+   "open": true,
+   "also": [
+    "Gemma 2 9B"
+   ]
+  },
+  {
+   "date": "2024-07-18",
+   "lab": "OpenAI",
+   "model": "GPT-4o mini",
+   "eci": 124.0
+  },
+  {
+   "date": "2024-07-18",
+   "lab": "Mistral",
+   "model": "Mistral NeMo",
+   "eci": 114.0,
+   "open": true
+  },
+  {
+   "date": "2024-07-23",
+   "lab": "Meta",
+   "model": "Llama 3.1-405B",
+   "eci": 128.0,
+   "open": true,
+   "also": [
+    "Llama 3.1-70B",
+    "Llama 3.1-8B"
+   ]
+  },
+  {
+   "date": "2024-07-24",
+   "lab": "Mistral",
+   "model": "Mistral Large 2 (Jul 2024)",
+   "eci": 126.5,
+   "open": true
+  },
+  {
+   "date": "2024-08-06",
+   "lab": "OpenAI",
+   "model": "GPT-4o (Aug 2024)",
+   "eci": 127.2
+  },
+  {
+   "date": "2024-09-12",
+   "lab": "OpenAI",
+   "model": "o1-mini",
+   "eci": 135.3,
+   "also": [
+    "o1-preview"
+   ],
+   "note": "First “reasoning” model that thinks before answering."
+  },
+  {
+   "date": "2024-09-18",
+   "lab": "Alibaba",
+   "model": "Qwen2.5-Coder-32B",
+   "eci": 119.0,
+   "open": true,
+   "also": [
+    "Qwen2.5-Coder-14B",
+    "Qwen2.5-Coder (7B)",
+    "Qwen2.5-Coder-3B",
+    "Qwen2.5-Coder (1.5B)",
+    "Qwen2.5-Coder-0.5B"
+   ]
+  },
+  {
+   "date": "2024-09-19",
+   "lab": "Alibaba",
+   "model": "Qwen2.5-72B",
+   "eci": 127.3,
+   "open": true
+  },
+  {
+   "date": "2024-09-24",
+   "lab": "Google",
+   "model": "Gemini 1.5 Pro (Sept 2024)",
+   "eci": 130.6,
+   "also": [
+    "Gemini 1.5 Flash (Sep 2024)"
+   ]
+  },
+  {
+   "date": "2024-09-24",
+   "lab": "Meta",
+   "model": "Llama 3.2 90B",
+   "eci": 123.0,
+   "open": true
+  },
+  {
+   "date": "2024-10-22",
+   "lab": "Anthropic",
+   "model": "Claude 3.5 Sonnet (October 2024)",
+   "eci": 133.2,
+   "also": [
+    "Claude 3.5 Haiku"
+   ]
+  },
+  {
+   "date": "2024-11-20",
+   "lab": "OpenAI",
+   "model": "GPT-4o (Nov 2024)",
+   "eci": 128.8
+  },
+  {
+   "date": "2024-11-29",
+   "lab": "Prime Intellect",
+   "model": "INTELLECT-1",
+   "eci": 84.6
+  },
+  {
+   "date": "2024-12-06",
+   "lab": "Meta",
+   "model": "Llama 3.3 70B",
+   "eci": 126.3,
+   "open": true
+  },
+  {
+   "date": "2024-12-12",
+   "lab": "xAI",
+   "model": "Grok-2 (Dec 2024)",
+   "eci": 129.8
+  },
+  {
+   "date": "2024-12-12",
+   "lab": "Microsoft",
+   "model": "Phi-4",
+   "eci": 129.3,
+   "open": true
+  },
+  {
+   "date": "2024-12-17",
+   "lab": "OpenAI",
+   "model": "o1",
+   "eci": 141.2
+  },
+  {
+   "date": "2024-12-26",
+   "lab": "DeepSeek",
+   "model": "DeepSeek-V3",
+   "eci": 131.7,
+   "open": true,
+   "note": "Open model trained for a reported ~$6M in compute."
+  },
+  {
+   "date": "2025-01-20",
+   "lab": "DeepSeek",
+   "model": "DeepSeek-R1",
+   "eci": 138.6,
+   "open": true,
+   "note": "Open reasoning model that rivaled o1 and shook markets."
+  },
+  {
+   "date": "2025-01-21",
+   "lab": "Google",
+   "model": "Gemini 2.0 Flash Thinking (Jan 2025)",
+   "eci": 133.8
+  },
+  {
+   "date": "2025-01-25",
+   "lab": "Alibaba",
+   "model": "Qwen2.5-Max",
+   "eci": 131.2
+  },
+  {
+   "date": "2025-01-31",
+   "lab": "OpenAI",
+   "model": "o3-mini",
+   "eci": 140.8
+  },
+  {
+   "date": "2025-02-05",
+   "lab": "Google",
+   "model": "Gemini 2.0 Pro",
+   "eci": 135.5,
+   "also": [
+    "Gemini 2.0 Flash (Feb 2025)"
+   ]
+  },
+  {
+   "date": "2025-02-24",
+   "lab": "Anthropic",
+   "model": "Claude 3.7 Sonnet",
+   "eci": 141.0
+  },
+  {
+   "date": "2025-02-27",
+   "lab": "OpenAI",
+   "model": "GPT-4.5",
+   "eci": 136.5
+  },
+  {
+   "date": "2025-03-05",
+   "lab": "Alibaba",
+   "model": "QwQ-32B",
+   "eci": 136.6,
+   "open": true
+  },
+  {
+   "date": "2025-03-12",
+   "lab": "Google",
+   "model": "Gemma 3 27B",
+   "eci": 127.8,
+   "open": true
+  },
+  {
+   "date": "2025-03-24",
+   "lab": "DeepSeek",
+   "model": "DeepSeek-V3 (Mar 2025)",
+   "eci": 135.3,
+   "open": true
+  },
+  {
+   "date": "2025-03-31",
+   "lab": "Google",
+   "model": "Gemini 2.5 Pro (Mar 2025)",
+   "eci": 144.0,
+   "note": "Put Google at the top of the scores."
+  },
+  {
+   "date": "2025-04-05",
+   "lab": "Meta",
+   "model": "Llama 4 Scout",
+   "eci": 127.8,
+   "open": true
+  },
+  {
+   "date": "2025-04-06",
+   "lab": "Meta",
+   "model": "Llama 4 Maverick",
+   "eci": 132.3,
+   "open": true
+  },
+  {
+   "date": "2025-04-09",
+   "lab": "xAI",
+   "model": "Grok 3",
+   "eci": 137.6
+  },
+  {
+   "date": "2025-04-14",
+   "lab": "OpenAI",
+   "model": "GPT-4.1",
+   "eci": 136.2,
+   "also": [
+    "GPT-4.1 mini",
+    "GPT-4.1 nano"
+   ]
+  },
+  {
+   "date": "2025-04-16",
+   "lab": "OpenAI",
+   "model": "o3",
+   "eci": 147.1,
+   "also": [
+    "o4-mini"
+   ]
+  },
+  {
+   "date": "2025-04-17",
+   "lab": "Google",
+   "model": "Gemini 2.5 Flash (Apr 2025)",
+   "eci": 140.8
+  },
+  {
+   "date": "2025-04-28",
+   "lab": "Alibaba",
+   "model": "Qwen3-235B-A22B",
+   "eci": 138.4,
+   "open": true,
+   "also": [
+    "Qwen3-8B"
+   ]
+  },
+  {
+   "date": "2025-04-29",
+   "lab": "Alibaba",
+   "model": "Qwen3-32B",
+   "eci": 137.0,
+   "open": true,
+   "also": [
+    "Qwen3-14B",
+    "Qwen3-30B-A3B"
+   ]
+  },
+  {
+   "date": "2025-05-06",
+   "lab": "Google",
+   "model": "Gemini 2.5 Pro (May 2025)",
+   "eci": 140.6
+  },
+  {
+   "date": "2025-05-07",
+   "lab": "Mistral",
+   "model": "Mistral Medium 3",
+   "eci": 132.9
+  },
+  {
+   "date": "2025-05-20",
+   "lab": "Google",
+   "model": "Gemini 2.5 Flash (May 2025)",
+   "eci": 141.6
+  },
+  {
+   "date": "2025-05-22",
+   "lab": "Anthropic",
+   "model": "Claude Opus 4",
+   "eci": 142.8,
+   "also": [
+    "Claude Sonnet 4"
+   ]
+  },
+  {
+   "date": "2025-05-28",
+   "lab": "DeepSeek",
+   "model": "DeepSeek-R1 (May 2025)",
+   "eci": 140.8,
+   "open": true
+  },
+  {
+   "date": "2025-06-05",
+   "lab": "Google",
+   "model": "Gemini 2.5 Pro (Jun 2025)",
+   "eci": 144.9
+  },
+  {
+   "date": "2025-06-10",
+   "lab": "OpenAI",
+   "model": "o3-pro",
+   "eci": 147.4
+  },
+  {
+   "date": "2025-06-17",
+   "lab": "Google",
+   "model": "Gemini 2.5 Flash (Jun 2025)",
+   "eci": 140.8,
+   "also": [
+    "Gemini 2.5 Flash-Lite (Jun 2025)"
+   ]
+  },
+  {
+   "date": "2025-06-24",
+   "lab": "xAI",
+   "model": "Grok-3 mini",
+   "eci": 140.0
+  },
+  {
+   "date": "2025-07-09",
+   "lab": "xAI",
+   "model": "Grok 4",
+   "eci": 146.9
+  },
+  {
+   "date": "2025-07-12",
+   "lab": "Moonshot",
+   "model": "Kimi K2 (Jul 2025)",
+   "eci": 141.3,
+   "open": true
+  },
+  {
+   "date": "2025-07-25",
+   "lab": "Alibaba",
+   "model": "Qwen3-235B-A22B-Thinking (Jul 2025)",
+   "eci": 143.3,
+   "open": true,
+   "also": [
+    "Qwen3-235B-A22B-Instruct (Jul 2025)"
+   ]
+  },
+  {
+   "date": "2025-07-29",
+   "lab": "Alibaba",
+   "model": "Qwen3-30B-A3B-Instruct (Jul 2025)",
+   "eci": 135.0,
+   "open": true
+  },
+  {
+   "date": "2025-07-30",
+   "lab": "Alibaba",
+   "model": "Qwen3-30B-A3B-Thinking (Jul 2025)",
+   "eci": 138.5,
+   "open": true
+  },
+  {
+   "date": "2025-08-05",
+   "lab": "Anthropic",
+   "model": "Claude Opus 4.1",
+   "eci": 144.7
+  },
+  {
+   "date": "2025-08-05",
+   "lab": "OpenAI",
+   "model": "gpt-oss-120b",
+   "eci": 140.3,
+   "open": true,
+   "also": [
+    "gpt-oss-20b"
+   ]
+  },
+  {
+   "date": "2025-08-07",
+   "lab": "OpenAI",
+   "model": "GPT-5",
+   "eci": 150.0,
+   "also": [
+    "GPT-5 mini",
+    "GPT-5 nano"
+   ],
+   "note": "OpenAI's unified model that picks when to think harder."
+  },
+  {
+   "date": "2025-08-21",
+   "lab": "DeepSeek",
+   "model": "DeepSeek-V3.1",
+   "eci": 140.9,
+   "open": true
+  },
+  {
+   "date": "2025-09-19",
+   "lab": "xAI",
+   "model": "Grok 4 Fast",
+   "eci": 144.3
+  },
+  {
+   "date": "2025-09-24",
+   "lab": "Alibaba",
+   "model": "Qwen3-Max",
+   "eci": 142.5
+  },
+  {
+   "date": "2025-09-25",
+   "lab": "Google",
+   "model": "Gemini 2.5 Flash (Sep 2025)",
+   "eci": 142.0
+  },
+  {
+   "date": "2025-09-29",
+   "lab": "Anthropic",
+   "model": "Claude Sonnet 4.5",
+   "eci": 147.5
+  },
+  {
+   "date": "2025-09-29",
+   "lab": "DeepSeek",
+   "model": "DeepSeek-V3.2-Exp",
+   "eci": 144.4,
+   "open": true
+  },
+  {
+   "date": "2025-10-07",
+   "lab": "OpenAI",
+   "model": "GPT-5 Pro",
+   "eci": 151.4
+  },
+  {
+   "date": "2025-10-15",
+   "lab": "Anthropic",
+   "model": "Claude Haiku 4.5",
+   "eci": 142.0
+  },
+  {
+   "date": "2025-11-06",
+   "lab": "Moonshot",
+   "model": "Kimi K2 Thinking",
+   "eci": 145.5,
+   "open": true
+  },
+  {
+   "date": "2025-11-13",
+   "lab": "OpenAI",
+   "model": "GPT-5.1",
+   "eci": 150.9
+  },
+  {
+   "date": "2025-11-18",
+   "lab": "Google",
+   "model": "Gemini 3 Pro",
+   "eci": 152.9,
+   "note": "Google's flagship for late 2025."
+  },
+  {
+   "date": "2025-11-24",
+   "lab": "Anthropic",
+   "model": "Claude Opus 4.5",
+   "eci": 151.7
+  },
+  {
+   "date": "2025-12-01",
+   "lab": "DeepSeek",
+   "model": "DeepSeek-V3.2",
+   "eci": 146.2,
+   "open": true
+  },
+  {
+   "date": "2025-12-11",
+   "lab": "OpenAI",
+   "model": "GPT-5.2 Pro",
+   "eci": 157.3,
+   "also": [
+    "GPT-5.2"
+   ]
+  },
+  {
+   "date": "2025-12-17",
+   "lab": "Google",
+   "model": "Gemini 3 Flash",
+   "eci": 152.3
+  },
+  {
+   "date": "2025-12-18",
+   "lab": "ByteDance",
+   "model": "Doubao Seed 1.8",
+   "eci": 145.7
+  },
+  {
+   "date": "2025-12-22",
+   "lab": "Z.ai",
+   "model": "GLM-4.7",
+   "eci": 143.4,
+   "open": true
+  },
+  {
+   "date": "2026-01-27",
+   "lab": "Moonshot",
+   "model": "Kimi K2.5",
+   "eci": 148.8,
+   "open": true
+  },
+  {
+   "date": "2026-02-05",
+   "lab": "Anthropic",
+   "model": "Claude Opus 4.6",
+   "eci": 156.1
+  },
+  {
+   "date": "2026-02-11",
+   "lab": "Z.ai",
+   "model": "GLM-5",
+   "eci": 146.5,
+   "open": true
+  },
+  {
+   "date": "2026-02-13",
+   "lab": "Alibaba",
+   "model": "Qwen3.5 397B-A17B",
+   "eci": 147.9,
+   "open": true
+  },
+  {
+   "date": "2026-02-16",
+   "lab": "Alibaba",
+   "model": "Qwen 3.5 Plus (hosted 397B-A17B)",
+   "eci": 147.3
+  },
+  {
+   "date": "2026-02-17",
+   "lab": "Anthropic",
+   "model": "Claude Sonnet 4.6",
+   "eci": 152.8
+  },
+  {
+   "date": "2026-02-17",
+   "lab": "xAI",
+   "model": "Grok 4.20",
+   "eci": 152.2
+  },
+  {
+   "date": "2026-02-19",
+   "lab": "Google",
+   "model": "Gemini 3.1 Pro",
+   "eci": 156.0
+  },
+  {
+   "date": "2026-02-24",
+   "lab": "Alibaba",
+   "model": "Qwen3.5-35B-A3B",
+   "eci": 144.1,
+   "open": true,
+   "also": [
+    "Qwen3.5-9B"
+   ]
+  },
+  {
+   "date": "2026-02-25",
+   "lab": "Alibaba",
+   "model": "Qwen 3.5 Flash (hosted 35B-A3B)",
+   "eci": 144.0
+  },
+  {
+   "date": "2026-03-03",
+   "lab": "Google",
+   "model": "Gemini 3.1 Flash-Lite",
+   "eci": 144.6
+  },
+  {
+   "date": "2026-03-05",
+   "lab": "OpenAI",
+   "model": "GPT-5.4 Pro",
+   "eci": 160.2,
+   "also": [
+    "GPT-5.4"
+   ]
+  },
+  {
+   "date": "2026-03-17",
+   "lab": "OpenAI",
+   "model": "GPT-5.4 Mini",
+   "eci": 149.4,
+   "also": [
+    "GPT-5.4 Nano"
+   ]
+  },
+  {
+   "date": "2026-03-31",
+   "lab": "Alibaba",
+   "model": "Qwen 3.6 Plus",
+   "eci": 148.9
+  },
+  {
+   "date": "2026-04-02",
+   "lab": "Google",
+   "model": "Gemma 4 31B IT",
+   "eci": 145.5,
+   "open": true,
+   "also": [
+    "Gemma 4 26B A4B"
+   ]
+  },
+  {
+   "date": "2026-04-07",
+   "lab": "Z.ai",
+   "model": "GLM-5.1",
+   "eci": 150.7,
+   "open": true
+  },
+  {
+   "date": "2026-04-08",
+   "lab": "Meta",
+   "model": "Muse Spark",
+   "eci": 153.1
+  },
+  {
+   "date": "2026-04-14",
+   "lab": "Alibaba",
+   "model": "Qwen 3.6 35B-A3B",
+   "eci": 144.2,
+   "open": true
+  },
+  {
+   "date": "2026-04-16",
+   "lab": "Anthropic",
+   "model": "Claude Opus 4.7",
+   "eci": 157.3
+  },
+  {
+   "date": "2026-04-17",
+   "lab": "xAI",
+   "model": "Grok 4.3 Beta",
+   "eci": 150.0
+  },
+  {
+   "date": "2026-04-20",
+   "lab": "Moonshot",
+   "model": "Kimi K2.6",
+   "eci": 151.8,
+   "open": true
+  },
+  {
+   "date": "2026-04-20",
+   "lab": "Alibaba",
+   "model": "Qwen 3.6 Max (Preview)",
+   "eci": 149.8
+  },
+  {
+   "date": "2026-04-22",
+   "lab": "Alibaba",
+   "model": "Qwen3.6 27B",
+   "eci": 146.9,
+   "open": true
+  },
+  {
+   "date": "2026-04-23",
+   "lab": "OpenAI",
+   "model": "GPT-5.5 Pro",
+   "eci": 162.6,
+   "also": [
+    "GPT-5.5"
+   ]
+  },
+  {
+   "date": "2026-04-24",
+   "lab": "DeepSeek",
+   "model": "DeepSeek-V4-Pro",
+   "eci": 150.2,
+   "open": true,
+   "also": [
+    "DeepSeek-V4-Flash"
+   ]
+  },
+  {
+   "date": "2026-04-27",
+   "lab": "Alibaba",
+   "model": "Qwen 3.6 Flash",
+   "eci": 143.9
+  },
+  {
+   "date": "2026-04-28",
+   "lab": "Mistral",
+   "model": "Mistral Medium 3.5",
+   "eci": 140.2,
+   "open": true
+  },
+  {
+   "date": "2026-05-19",
+   "lab": "Google",
+   "model": "Gemini 3.5 Flash",
+   "eci": 155.3
+  },
+  {
+   "date": "2026-05-19",
+   "lab": "Alibaba",
+   "model": "Qwen3.7-Max",
+   "eci": 154.4
+  },
+  {
+   "date": "2026-05-28",
+   "lab": "Anthropic",
+   "model": "Claude Opus 4.8",
+   "eci": 159.6
+  },
+  {
+   "date": "2026-06-01",
+   "lab": "MiniMax",
+   "model": "MiniMax-M3",
+   "eci": 148.8,
+   "open": true
+  },
+  {
+   "date": "2026-06-02",
+   "lab": "Alibaba",
+   "model": "Qwen3.7-Plus",
+   "eci": 148.0
+  },
+  {
+   "date": "2026-06-04",
+   "lab": "NVIDIA",
+   "model": "Nemotron 3 Ultra",
+   "eci": 147.3,
+   "open": true
+  },
+  {
+   "date": "2026-06-09",
+   "lab": "Anthropic",
+   "model": "Claude Fable 5",
+   "eci": 163.7
+  },
+  {
+   "date": "2026-06-12",
+   "lab": "Moonshot",
+   "model": "Kimi K2.7 Code",
+   "eci": 151.2,
+   "open": true
+  },
+  {
+   "date": "2026-06-16",
+   "lab": "Z.ai",
+   "model": "GLM-5.2",
+   "eci": 153.1,
+   "open": true
+  },
+  {
+   "date": "2026-06-30",
+   "lab": "Anthropic",
+   "model": "Claude Sonnet 5",
+   "eci": 156.7
+  },
+  {
+   "date": "2026-07-08",
+   "lab": "xAI",
+   "model": "Grok 4.5",
+   "eci": 154.8
+  },
+  {
+   "date": "2026-07-09",
+   "lab": "OpenAI",
+   "model": "GPT-5.6 Sol",
+   "eci": 162.8,
+   "also": [
+    "GPT-5.6 Terra",
+    "GPT-5.6 Luna"
+   ]
+  },
+  {
+   "date": "2026-07-09",
+   "lab": "Meta",
+   "model": "Muse Spark 1.1",
+   "eci": 154.7
+  },
+  {
+   "date": "2026-07-15",
+   "lab": "Thinking Machines",
+   "model": "Inkling-Small",
+   "eci": 150.8,
+   "open": true,
+   "also": [
+    "Inkling"
+   ]
+  },
+  {
+   "date": "2026-07-16",
+   "lab": "Moonshot",
+   "model": "Kimi K3",
+   "eci": 158.3,
+   "open": true
+  },
+  {
+   "date": "2026-07-21",
+   "lab": "Google",
+   "model": "Gemini 3.6 Flash",
+   "eci": 155.1,
+   "also": [
+    "Gemini 3.5 Flash-Lite"
+   ]
+  },
+  {
+   "date": "2026-07-24",
+   "lab": "Anthropic",
+   "model": "Claude Opus 5",
+   "eci": 164.1
+  },
+  {
+   "date": "2026-07-31",
+   "lab": "DeepSeek",
+   "model": "DeepSeek V4 Flash 0731",
+   "eci": 154.3,
+   "open": true
+  },
+  {
+   "date": "2026-08-02",
+   "lab": "Alibaba",
+   "model": "Qwen 3.8 Max",
+   "eci": 157.4
+  },
+  {
+   "date": "2026-08-05",
+   "lab": "Meta",
+   "model": "Muse Spark 1.2",
+   "eci": 154.8
+  },
+  {
+   "date": "2026-08-12",
+   "lab": "xAI",
+   "model": "Grok 4.6",
+   "eci": 157.7
+  },
+  {
+   "date": "2026-08-13",
+   "lab": "Google",
+   "model": "Gemini 3.7 Flash",
+   "eci": 158.1
+  },
+  {
+   "date": "2026-08-13",
+   "lab": "DeepSeek",
+   "model": "DeepSeek V4 Pro 0813",
+   "eci": 155.8,
+   "open": true
+  },
+  {
+   "date": "2026-08-14",
+   "lab": "Z.ai",
+   "model": "GLM-5.3",
+   "eci": 156.9,
+   "open": true
+  },
+  {
+   "date": "2026-08-14",
+   "lab": "Alibaba",
+   "model": "Qwen 3.8 27B",
+   "eci": 151.3,
+   "open": true
+  },
+  {
+   "date": "2026-08-20",
+   "lab": "Z.ai",
+   "model": "GLM-5.3-Flash",
+   "eci": 153.7,
+   "open": true
+  },
+  {
+   "date": "2026-09-01",
+   "lab": "Anthropic",
+   "model": "Claude Fable 5.1",
+   "eci": 166.3
+  },
+  {
+   "date": "2026-09-01",
+   "lab": "Alibaba",
+   "model": "Qwen3.8 Max (0902)",
+   "eci": 155.9
+  },
+  {
+   "date": "2026-09-02",
+   "lab": "Google",
+   "model": "Gemini 3.8 Flash",
+   "eci": 158.6
+  },
+  {
+   "date": "2026-09-02",
+   "lab": "Meta",
+   "model": "Muse Spark 1.3",
+   "eci": 158.3
+  },
+  {
+   "date": "2026-09-03",
+   "lab": "OpenAI",
+   "model": "GPT-6 Astra",
+   "eci": 168.3
+  },
+  {
+   "date": "2026-09-09",
+   "lab": "DeepSeek",
+   "model": "DeepSeek V4.1 Flash",
+   "eci": 156.8,
+   "open": true
+  },
+  {
+   "date": "2026-09-21",
+   "lab": "xAI",
+   "model": "Grok 4.7",
+   "eci": 156.4
+  },
+  {
+   "date": "2026-09-22",
+   "lab": "Anthropic",
+   "model": "Claude Opus 5.5",
+   "eci": 167.8
+  },
+  {
+   "date": "2026-09-22",
+   "lab": "OpenAI",
+   "model": "GPT-6 Sol",
+   "eci": 163.4,
+   "also": [
+    "GPT-6 Luna"
+   ]
+  },
+  {
+   "date": "2026-09-28",
+   "lab": "Anthropic",
+   "model": "Claude Sonnet 5.5",
+   "eci": 165.8
+  },
+  {
+   "date": "2026-09-29",
+   "lab": "OpenAI",
+   "model": "GPT-6.1 Sol",
+   "eci": 167.9
+  },
+  {
+   "date": "2026-10-05",
+   "lab": "Reflection",
+   "model": "Beam 1.0",
+   "eci": 151.1,
+   "open": true
+  },
+  {
+   "date": "2026-10-06",
+   "lab": "Mistral",
+   "model": "Mistral Large 4 Preview",
+   "eci": 153.0,
+   "open": true
+  },
+  {
+   "date": "2026-10-07",
+   "lab": "Anthropic",
+   "model": "Claude Haiku 5.5",
+   "eci": 160.0
+  },
+  {
+   "date": "2026-10-12",
+   "lab": "Meta",
+   "model": "Muse Wonder",
+   "eci": 161.5
+  },
+  {
+   "date": "2026-10-13",
+   "lab": "Google",
+   "model": "Gemini 4 Argon",
+   "eci": 165.8
+  },
+  {
+   "date": "2026-10-15",
+   "lab": "Meta",
+   "model": "Muse Spark Open",
+   "eci": 155.5,
+   "open": true
+  },
+  {
+   "date": "2026-10-17",
+   "lab": "DeepSeek",
+   "model": "DeepSeek V4.1 Flash 1017",
+   "eci": 158.8,
+   "open": true
+  },
+  {
+   "date": "2026-10-23",
+   "lab": "Moonshot",
+   "model": "Kimi K3.1 Pro",
+   "eci": 160.8,
+   "open": true
+  },
+  {
+   "date": "2026-10-26",
+   "lab": "OpenAI",
+   "model": "GPT-6.1 Terra",
+   "eci": 166.7
+  },
+  {
+   "date": "2026-10-29",
+   "lab": "Mistral",
+   "model": "Mistral Large 4",
+   "eci": 154.9,
+   "open": true
+  },
+  {
+   "date": "2026-11-04",
+   "lab": "Tencent",
+   "model": "Tencent Hy4",
+   "eci": 160.3,
+   "open": true
+  },
+  {
+   "date": "2026-11-05",
+   "lab": "Thinking Machines",
+   "model": "Inkling 2 Small",
+   "eci": 158.8,
+   "open": true
+  },
+  {
+   "date": "2026-11-09",
+   "lab": "Anthropic",
+   "model": "Claude Fable 5.2",
+   "eci": 172.3
+  },
+  {
+   "date": "2026-11-09",
+   "lab": "Meta",
+   "model": "Muse Ember",
+   "eci": 158.2
+  },
+  {
+   "date": "2026-11-10",
+   "lab": "Google",
+   "model": "Gemini 4 Carbon",
+   "eci": 168.3
+  },
+  {
+   "date": "2026-11-12",
+   "lab": "Google",
+   "model": "Gemini 4 Hydrogen",
+   "eci": 165.9
+  },
+  {
+   "date": "2026-11-16",
+   "lab": "Alibaba",
+   "model": "Qwen4-Max",
+   "eci": 159.7
+  },
+  {
+   "date": "2026-11-17",
+   "lab": "OpenAI",
+   "model": "GPT-6.2 Astra",
+   "eci": 170.6,
+   "also": [
+    "GPT-6.2 Sol"
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "lab": "Google",
+   "model": "Gemini 4 Neon",
+   "eci": 170.4
+  },
+  {
+   "date": "2026-11-20",
+   "lab": "Thinking Machines",
+   "model": "Inkling 2 Mini",
+   "eci": 151.6,
+   "open": true
+  },
+  {
+   "date": "2026-11-23",
+   "lab": "Z.ai",
+   "model": "GLM-5.4",
+   "eci": 156.7
+  },
+  {
+   "date": "2026-12-01",
+   "lab": "Amazon",
+   "model": "Amazon Ergo",
+   "eci": 157.7,
+   "open": true
+  },
+  {
+   "date": "2026-12-04",
+   "lab": "Alibaba",
+   "model": "Qwen4-35B-A3B",
+   "eci": 151.2
+  },
+  {
+   "date": "2026-12-08",
+   "lab": "Meta",
+   "model": "Muse Ember 1.1",
+   "eci": 160.2
+  },
+  {
+   "date": "2026-12-11",
+   "lab": "OpenAI",
+   "model": "GPT-6.3 Astra",
+   "eci": 174.9
+  }
+ ],
+ "news": [
+  {
+   "date": "2026-12-16",
+   "title": "The best AI finished only 48% of tasks in a new factory-robot test",
+   "source": "Koodla",
+   "url": "https://koodla.co/en/feed/robodeploy-0-robot-ai-benchmark",
+   "summary": "Midcentury's RoboDeploy-0 put 20 models through industrial tasks on real robots. GPT-6.2 Astra did best; 11 of 12 robot-specific models finished nothing, and no model passed every task type.",
+   "tag": "Robotics",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Google's new Gemini agent handles everyday tasks in one ongoing chat",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+   "summary": "It connects to Google apps, keeps working in the background, checks in each morning and asks before acting. It starts in the US, Canada, Australia and South Korea, while Gemini 4 Live rolls out worldwide.",
+   "tag": "Products",
+   "lab": "Google",
+   "impact": 3
+  },
+  {
+   "date": "2026-12-15",
+   "title": "OpenAI's Skydive lets ChatGPT operate your Mac by voice or text",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/meet-skydive/",
+   "summary": "It looks at the screen, clicks and types across apps while you watch and steer. OpenAI says it is more than 10× faster than its earlier computer use. Pro and Business Premium users on macOS get it first.",
+   "tag": "Products",
+   "lab": "OpenAI",
+   "impact": 3
+  },
+  {
+   "date": "2026-12-15",
+   "title": "GPT-6.3 Astra pulls ahead in the first real-robot tests",
+   "source": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/gpt-6-3-astra-robotics-currentdojo-humanoid-dexterous-hands",
+   "summary": "Across 18 tasks on four real robots, including a humanoid, it succeeded 67.8% of the time, up from 45.6% for GPT-6.2 Astra. Gemini 4 Neon scored 34.4% and Claude Fable 5.2 27.2%.",
+   "tag": "Robotics",
+   "lab": "OpenAI",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Gemini 4 agents helped improve AlphaFold and speed up science software",
+   "source": "AI Parabellum",
+   "url": "https://aiparabellum.com/google-gemini-4-antigravity-science-alphafold-simulations/",
+   "summary": "Google says its agents raised AlphaFold 3's accuracy on hard protein targets and sped up 9 of the 10 most-cited open-source simulation programs, cutting run times by up to 54%.",
+   "tag": "Science",
+   "lab": "Google",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Nvidia researchers use AI agents to shrink bloated code",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "summary": "The experimental Nanolize method rewrote nine open-source libraries from scratch, making them about 45% smaller on average while keeping them working the same way.",
+   "tag": "Research",
+   "lab": "NVIDIA",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Black Forest Labs buys mimic Robotics to bring image AI to factories",
+   "source": "The Neuron",
+   "url": "https://theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/",
+   "summary": "The company behind the FLUX image models plans to use visual AI to teach robots manufacturing tasks.",
+   "tag": "Robotics",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Tetris can slow down AI hacking agents, researchers find",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "summary": "In a controlled security test by Tracebit, planted video games made AI agents finish 21% fewer goals and take 2.7× as long, though some top models ignored the distraction.",
+   "tag": "Research",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-12",
+   "title": "OpenAI posts 12 papers claiming proofs of famous math problems",
+   "source": "OpenAI on GitHub",
+   "url": "https://github.com/openai/math/blob/main/history.md",
+   "summary": "The manuscripts propose proofs for long-open questions including the extended Riemann hypothesis and the abc conjecture. Mathematicians have not yet checked them.",
+   "tag": "Science",
+   "lab": "OpenAI",
+   "impact": 3
+  },
+  {
+   "date": "2026-12-12",
+   "title": "GitHub Copilot adds fast “decision models” for automations",
+   "source": "GitHub",
+   "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+   "summary": "They answer yes/no, multiple-choice and scoring questions in one step, with a probability for each answer, so agents can decide quickly, for example whether a ticket needs escalating.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-11",
+   "title": "GPT-6.3 Astra understands video and sound directly",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "summary": "OpenAI's new flagship takes in audio and video natively instead of as still frames and transcripts, and a new persistent mode can keep working on one request for hours. The price is unchanged.",
+   "tag": "Models",
+   "lab": "OpenAI",
+   "impact": 3
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Claude Duet, a proactive work agent, leaves research preview",
+   "source": "Anthropic on X",
+   "url": "https://x.com/claudeai/status/2131090969177334183",
+   "summary": "Duet checks connected tools like your email and calendar and picks up tasks without being asked. It is available on paid plans in more than 150 countries.",
+   "tag": "Products",
+   "lab": "Anthropic",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Amazon's open Ergo model reaches Bedrock, with new tools to manage AI agents",
+   "source": "eCommerceNews",
+   "url": "https://ecommercenews.co.nz/story/aws-launches-ergo-model-greenlight-for-ai-agents",
+   "summary": "Ergo is a free-to-download model for coding and agent work that companies can also run on their own servers. AWS also announced Greenlight for governing agents, plus spending controls.",
+   "tag": "Open models",
+   "lab": "Amazon",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Meta's Muse Ember 1.1 gets better at agent work and 30% cheaper",
+   "source": "Meta",
+   "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+   "summary": "Meta's smallest model improves at multi-step tool use and coding, and now costs $0.07 / $0.35 per million tokens.",
+   "tag": "Models",
+   "lab": "Meta",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Alibaba's open Qwen4 model runs on a 24 GB Mac",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qwen4",
+   "summary": "Qwen4-35B-A3B, the first Qwen4 model, understands images and video, reads up to a million tokens and is free to download under the Apache 2.0 license.",
+   "tag": "Open models",
+   "lab": "Alibaba",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Ai2's open Molmo 3 understands depth and direction in 3D",
+   "source": "Ai2",
+   "url": "https://allenai.org/blog/molmo3",
+   "summary": "The small 4B and 8B vision models beat much larger closed models on some spatial tests. Ai2 released the weights, data and code, which is useful for robotics and AR.",
+   "tag": "Open models",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Google releases MedGemma 2, an open model for health apps",
+   "source": "Google Research",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "summary": "Google's most capable open health model for developers, with a 31% gain over Gemma 4 on a task working with electronic health records.",
+   "tag": "Science",
+   "lab": "Google",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Gemini 4 Live starts answering out loud in 0.39 seconds",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "summary": "Google says the new voice model is over 3× faster than before. Live Translate covers 70+ languages in the Gemini app and Google Translate.",
+   "tag": "Products",
+   "lab": "Google",
+   "impact": 2
+  }
+ ]
+}
