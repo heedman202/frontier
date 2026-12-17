@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T09:33:45.702Z",
+ "lastRefresh": "2026-12-17T10:03:45.998Z",
  "log": [
-  {
-   "at": "2026-12-16T21:30:26.041Z",
-   "summary": "16 updates: New score: Gemma 4 31B IT QAT 146.3; News: Muse arrives on Meta AI glasses in the US; News: Cognition acquires Zellic, its second cyber acquisition in as many months; News: Adobe will let Photoshop and Lightroom users turn off generative AI"
-  },
   {
    "at": "2026-12-16T21:37:37.162Z",
    "summary": "15 updates: News: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1; News: Advancing frontier cyber defense with Gemini Titanium; News: Muse arrives on Meta AI glasses in the US; News: Cognition acquires Zellic, its second cyber acquisition in as many months"
@@ -80,6 +76,10 @@
   },
   {
    "at": "2026-12-17T09:33:45.702Z",
+   "summary": "1 updates: News: Meta launches Muse Video 2 and Muse Image 2 AI models"
+  },
+  {
+   "at": "2026-12-17T10:03:45.998Z",
    "summary": "1 updates: News: Meta launches Muse Video 2 and Muse Image 2 AI models"
   }
  ],
@@ -3232,8 +3232,7 @@
    "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder .",
    "tag": "Products",
    "lab": "Meta",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-16",
