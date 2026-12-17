@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T04:33:06.343Z",
+ "lastRefresh": "2026-12-17T05:03:06.740Z",
  "log": [
   {
    "at": "2026-12-16T21:30:26.041Z",
@@ -49,6 +49,10 @@
   {
    "at": "2026-12-17T04:33:06.343Z",
    "summary": "2 updates: Local model: Granite Docling v2 2B (phone); News: The free Gemini Agent begins rolling out in Gemini app today"
+  },
+  {
+   "at": "2026-12-17T05:03:06.740Z",
+   "summary": "2 updates: Local model: DeepSeek-V4.1-Flash (server); Local model: Inkling-2-Small (server)"
   }
  ],
  "models": [
@@ -1119,6 +1123,34 @@
     "tier": "phone",
     "goodAt": "An efficient small model good for document processing and general assistant tasks on standard consumer hardware.",
     "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+   },
+   {
+    "name": "DeepSeek-V4.1-Flash",
+    "lab": "DeepSeek",
+    "date": "2026-12-12",
+    "license": "mit",
+    "params": "763B",
+    "active": "",
+    "memGB": 458.9,
+    "memEstimated": true,
+    "tier": "server",
+    "goodAt": "General-purpose chat, complex reasoning, and coding assistance.",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "eci": 156.8
+   },
+   {
+    "name": "Inkling-2-Small",
+    "lab": "Thinking Machines",
+    "date": "2026-11-04",
+    "license": "apache-2.0",
+    "params": "594B",
+    "active": "",
+    "memGB": 357.4,
+    "memEstimated": true,
+    "tier": "server",
+    "goodAt": "General-purpose conversation and everyday text tasks.",
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+    "eci": 158.8
    }
   ],
   "apps": [
