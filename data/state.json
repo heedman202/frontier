@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T16:34:55.442Z",
+ "lastRefresh": "2026-12-17T16:49:55.514Z",
  "log": [
-  {
-   "at": "2026-12-17T04:33:06.343Z",
-   "summary": "2 updates: Local model: Granite Docling v2 2B (phone); News: The free Gemini Agent begins rolling out in Gemini app today"
-  },
   {
    "at": "2026-12-17T05:03:06.740Z",
    "summary": "2 updates: Local model: DeepSeek-V4.1-Flash (server); Local model: Inkling-2-Small (server)"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T16:34:55.442Z",
    "summary": "3 updates: News: A look back at AI developments in 2026; News: AI uncovers 1593 Shakespeare court document; News: Hugging Face introduces SmolSwarm for collaborative learning"
+  },
+  {
+   "at": "2026-12-17T16:49:55.514Z",
+   "summary": "4 updates: Local model score: Qwen3.8 27B 151.5; Local model score: gpt-oss-120b 140.3; Local model score: DeepSeek V4.1 Flash 1017 158.8; News: Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
   }
  ],
  "models": [
@@ -1053,7 +1053,7 @@
     "date": "2026-08-14",
     "license": "Apache 2.0",
     "params": "27B",
-    "eci": 151.3,
+    "eci": 151.5,
     "memGB": 17.9,
     "tier": "laptop32",
     "goodAt": "Very strong at coding on a single gaming graphics card; Microsoft's Foundry Local uses it for on-device coding.",
@@ -1092,7 +1092,7 @@
     "license": "Apache 2.0",
     "params": "117B",
     "active": "5.1B",
-    "eci": 140.2,
+    "eci": 140.3,
     "memGB": 65,
     "tier": "workstation",
     "goodAt": "A large but still fast reasoning model for a 96 to 128 GB Mac.",
@@ -1105,7 +1105,7 @@
     "license": "MIT",
     "params": "552B",
     "active": "16B",
-    "eci": 158.9,
+    "eci": 158.8,
     "memGB": 331,
     "memEstimated": true,
     "tier": "server",
@@ -3569,6 +3569,16 @@
    "summary": "Hugging Face has released SmolSwarm, a technique enabling AI models to learn to collaborate through self-distillation.",
    "tag": "Research",
    "lab": "Hugging Face",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "summary": "",
+   "tag": "Products",
+   "lab": "",
    "impact": 1
   },
   {
