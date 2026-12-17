@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T12:34:12.725Z",
+ "lastRefresh": "2026-12-17T12:49:13.050Z",
  "log": [
-  {
-   "at": "2026-12-17T02:18:06.348Z",
-   "summary": "24 updates: Test results updated: swe (top: Claude Opus 4.7 83.5%); Test results updated: fm (top: GPT-5.4 Pro 50%); METR task horizons: 48 models; News: Meta’s Muse can now make images and videos, so brace for holiday AI slop"
-  },
   {
    "at": "2026-12-17T02:33:06.593Z",
    "summary": "21 updates: News: Meta’s Muse can now make images and videos, so brace for holiday AI slop; News: Advancing frontier cyber defense with Gemini Titanium; News: You can talk to Muse on Meta’s AI smart glasses now; News: OpenAI thinks AI agents need to get simpler"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T12:34:12.725Z",
    "summary": "2 updates: News: Open models had a moment this year: Here's what you need to know about them.; News: Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations"
+  },
+  {
+   "at": "2026-12-17T12:49:13.050Z",
+   "summary": "1 updates: News: GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption"
   }
  ],
  "models": [
@@ -3263,6 +3263,16 @@
    "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel.",
    "tag": "Models",
    "lab": "Google",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+   "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it.",
+   "tag": "Science",
+   "lab": "OpenAI",
    "impact": 1
   },
   {
