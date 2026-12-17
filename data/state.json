@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T17:34:56.350Z",
+ "lastRefresh": "2026-12-17T17:49:56.584Z",
  "log": [
-  {
-   "at": "2026-12-17T06:48:44.992Z",
-   "summary": "2 updates: News: Anthropic rejects UK Parliament's second request for unredacted AI safety report; News: Companies are using more AI, but the leaders are pulling further ahead, OpenAI says"
-  },
   {
    "at": "2026-12-17T07:03:44.794Z",
    "summary": "0 updates:"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T17:34:56.350Z",
    "summary": "3 updates: News: NVIDIA Omniverse Integrates Frontier AI Agents for 3D Simulation Workflows; News: Google Releases EmbeddingGemma for Biomedical Applications; New release: EmbeddingGemma for Biomedicine"
+  },
+  {
+   "at": "2026-12-17T17:49:56.584Z",
+   "summary": "4 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.1/$0.4; News: Try the new Google Finance app on iOS for real-time market data and instant insights.; News: Arm and Anthropic want one standard for AI agents in robotics and industry; News: Google Finance lands on iPhone with AI answers…"
   }
  ],
  "models": [
@@ -314,8 +314,8 @@
    "date": "2026-10-17",
    "eci": 158.9,
    "open": true,
-   "priceOut": 0.25,
-   "priceIn": 0.045
+   "priceOut": 0.4,
+   "priceIn": 0.1
   },
   {
    "name": "Qwen 3.6 Max (Preview)",
@@ -3239,6 +3239,16 @@
   },
   {
    "date": "2026-12-17",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "source": "Google",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights.",
+   "tag": "Open models",
+   "lab": "Google",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-17",
    "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
    "source": "The Decoder",
    "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
@@ -3335,6 +3345,26 @@
    "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues.",
    "tag": "Products",
    "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+   "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network.",
+   "tag": "Robotics",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Google Finance lands on iPhone with AI answers about your portfolio",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
+   "summary": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers about your portfolio appeared first on The Decoder .",
+   "tag": "Products",
+   "lab": "Google",
    "impact": 1
   },
   {
