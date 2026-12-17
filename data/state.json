@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T03:48:07.085Z",
+ "lastRefresh": "2026-12-17T04:03:06.749Z",
  "log": [
   {
    "at": "2026-12-16T21:30:26.041Z",
@@ -37,6 +37,10 @@
   {
    "at": "2026-12-17T03:48:07.085Z",
    "summary": "16 updates: News: The judgement bubble; News: AI use is accelerating. So is the gap between companies.; News: How Meesho lets AI clear low-risk pull requests; News: A more helpful creative agent in Google Flow"
+  },
+  {
+   "at": "2026-12-17T04:03:06.749Z",
+   "summary": "2 updates: News: The free Gemini Agent begins rolling out in Gemini app today; News: How teams across MIXI build software with Codex"
   }
  ],
  "models": [
@@ -3600,6 +3604,17 @@
   },
   {
    "date": "2026-12-14",
+   "title": "How teams across MIXI build software with Codex",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "tag": "Robotics",
+   "lab": "OpenAI",
+   "impact": 2,
+   "rough": true
+  },
+  {
+   "date": "2026-12-14",
    "title": "Nvidia researchers use AI agents to shrink bloated code",
    "source": "The Decoder",
    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
@@ -3667,6 +3682,17 @@
    "tag": "Research",
    "lab": "",
    "impact": 1
+  },
+  {
+   "date": "2026-12-14",
+   "title": "The free Gemini Agent begins rolling out in Gemini app today",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+   "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+   "tag": "Products",
+   "lab": "Google",
+   "impact": 1,
+   "rough": true
   },
   {
    "date": "2026-12-13",
