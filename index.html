@@ -85,6 +85,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 .ntabs{margin:28px 0 22px}
 .ntop{display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:auto auto;gap:14px;margin-bottom:12px}
 .ntop .art:first-child{grid-row:span 2}
+.ntop.n1{grid-template-columns:1fr}.ntop.n2{grid-template-columns:1fr 1fr}.ntop.n1 .art:first-child,.ntop.n2 .art:first-child{grid-row:auto}
 .ntop .art:first-child h3{font-size:clamp(26px,3vw,36px)}
 .ntop .art:first-child p{font-size:17px}
 .nmore{font-size:22px;letter-spacing:-.02em;margin:48px 0 8px}
@@ -1075,15 +1076,16 @@ function renderNewsPage(){
   const days=list.length?Math.max(1,Math.round((+today()-+pd(list[list.length-1].date))/864e5)+1):0;
   $("nvsub").textContent=list.length?`${list.length} ${list.length===1?"story":"stories"} from the past ${days} ${days===1?"day":"days"}, most important first.`+(S.lastRefresh?` Checked ${ago(S.lastRefresh)}.`:""):"";
   if(!list.length){$("ntop").innerHTML="";$("ndays").innerHTML=`<p class="nempty">No stories yet. They appear here as the tracker checks for news.</p>`;return}
-  const wk=+today()-7*864e5;
-  const top=list.filter(n=>+pd(n.date)>=wk).sort((a,b)=>(b.impact||1)-(a.impact||1)||b.date.localeCompare(a.date)).slice(0,3);
+  // Only today's big stories get the spotlight; everything else waits in the folded day lists.
+  const td=iso(today());
+  const top=list.filter(n=>notFuture(n.date)===td&&(n.impact||1)>=3).slice(0,3);
   const topSet=new Set(top);
   $("ntop").innerHTML=top.map((n,i)=>artCard(n,i,true)).join("");
-  $("ntop").style.display=top.length?"":"none";
+  $("ntop").style.display=top.length?"":"none";$("ntop").className="ntop n"+top.length;
   const by={};list.filter(n=>!topSet.has(n)).forEach(n=>{const d=notFuture(n.date);(by[d]=by[d]||[]).push(n)});
   const keys=Object.keys(by).sort().reverse();if(nopen===null)nopen=new Set();
   const chev='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>';
-  $("ndays").innerHTML=`<h2 class="nmore">More stories</h2>`+keys.map(d=>{const rs=by[d].sort((a,b)=>(b.impact||1)-(a.impact||1));return `<details class="yr nday" data-d="${d}"${nopen.has(d)?" open":""}><summary><span class="y">${esc(dayLabel(pd(d)))}</span><span class="yc">${rs.length} ${rs.length===1?"story":"stories"}</span>${chev}</summary><div class="ngrid">${rs.map((n,i)=>artCard(n,i,false)).join("")}</div></details>`}).join("");
+  $("ndays").innerHTML=`<h2 class="nmore">${top.length?"More stories":"Stories by day"}</h2>`+keys.map(d=>{const rs=by[d].sort((a,b)=>(b.impact||1)-(a.impact||1));return `<details class="yr nday" data-d="${d}"${nopen.has(d)?" open":""}><summary><span class="y">${esc(dayLabel(pd(d)))}</span><span class="yc">${rs.length} ${rs.length===1?"story":"stories"}</span>${chev}</summary><div class="ngrid">${rs.map((n,i)=>artCard(n,i,false)).join("")}</div></details>`}).join("");
 }
 let nopen=null;
 $("ndays").addEventListener("toggle",e=>{const d=e.target.closest("details.nday");if(d&&nopen)d.open?nopen.add(d.dataset.d):nopen.delete(d.dataset.d)},true);
