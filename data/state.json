@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-16",
- "lastRefresh": "2026-12-17T06:18:06.602Z",
+ "lastRefresh": "2026-12-17T06:48:44.992Z",
  "log": [
   {
    "at": "2026-12-16T21:30:26.041Z",
@@ -61,6 +61,10 @@
   {
    "at": "2026-12-17T06:18:06.602Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
+  },
+  {
+   "at": "2026-12-17T06:48:44.992Z",
+   "summary": "2 updates: News: Anthropic rejects UK Parliament's second request for unredacted AI safety report; News: Companies are using more AI, but the leaders are pulling further ahead, OpenAI says"
   }
  ],
  "models": [
@@ -3724,6 +3728,26 @@
    "summary": "Three open-source text-to-speech models ranging from 12 MB to 22 MB have been released under the Phonon project.",
    "tag": "Open models",
    "lab": "Hugging Face",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+   "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead.",
+   "tag": "Tools",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+   "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76…",
+   "tag": "Products",
+   "lab": "OpenAI",
    "impact": 1
   },
   {
