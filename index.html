@@ -55,7 +55,30 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 @media(max-width:480px){#refresh span{display:none}#refresh{padding:0 14px}.logo{font-size:0;gap:0}.navnews{margin-left:4px}}
 .tonews{display:inline-block;padding:0;margin-top:12px;font-size:15px;font-weight:600;color:var(--mut);text-decoration:none}
 .tonews:hover{color:var(--ink)}
-.newsmode .hero,.newsmode main{display:none}
+.newsmode .hero,.newsmode main,.localmode .hero,.localmode main{display:none}
+.navnews+.navnews{margin-left:-12px}
+.newsmode #navnews,.localmode #navlocal{color:var(--ink);background:var(--glass2);border-color:var(--line2)}
+.menub{display:none;margin-left:auto;width:40px;height:40px;border-radius:999px;border:1px solid var(--line);align-items:center;justify-content:center;color:var(--mut);flex:none}
+.menub:hover,.menub[aria-expanded=true]{color:var(--ink);background:var(--glass2)}
+.menu{position:absolute;right:clamp(16px,3.5vw,40px);top:58px;min-width:220px;padding:8px;border-radius:18px;border:1px solid var(--line2);background:rgba(16,16,22,.97);box-shadow:0 20px 50px rgba(0,0,0,.6);display:flex;flex-direction:column}
+.menu[hidden]{display:none}
+.menu a,.menu button{display:block;text-align:left;text-decoration:none;color:var(--ink);font-size:16px;font-weight:600;padding:12px 14px;border-radius:12px}
+.menu a:hover,.menu button:hover{background:var(--glass2)}
+.msep{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);padding:12px 14px 4px;border-top:1px solid var(--line);margin-top:6px}
+.menu .msep~a{font-weight:500;color:var(--mut);padding:10px 14px}
+@media(max-width:860px){.menub{display:inline-flex}#refresh{margin-left:0}}
+@media(max-width:480px){.navnews{padding:8px 10px;gap:6px}.navnews+.navnews{margin-left:-14px}#install span{display:none}#install{padding:0 12px}}
+.lvintro{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:start;margin:8px 0 28px}
+.lvintro p{color:var(--mut);font-size:17px;max-width:60ch}
+.lvintro p+p{margin-top:12px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.steps li{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--glass);font-size:15px;color:var(--mut)}
+.steps li b{color:var(--ink);display:block;font-size:16px;margin-bottom:2px}
+.steps .n{flex:none;width:26px;height:26px;border-radius:50%;background:rgba(124,196,255,.15);color:#7cc4ff;font-weight:700;font-size:14px;display:grid;place-items:center}
+@media(max-width:800px){.lvintro{grid-template-columns:1fr}}
+.toLocal{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.toLocal h2{font-size:clamp(26px,3.4vw,38px)}
+.toLocal p{color:var(--mut);font-size:16px;margin-top:8px;max-width:58ch}
 .nv{padding-top:clamp(48px,7vw,88px)}
 .nvhead h1{font-size:clamp(40px,6vw,72px);letter-spacing:-.045em;margin:4px 0 14px}
 .nvhead p{color:var(--mut);font-size:16px}
@@ -344,11 +367,16 @@ footer a{color:var(--mut)}
 <body>
 <nav>
   <div class="wrap">
-    <a class="logo" href="#top"><i></i>Frontier</a><button type="button" class="navnews" id="navnews"><span class="nd"></span>AI News</button>
+    <a class="logo" href="#top"><i></i>Frontier</a><button type="button" class="navnews" id="navnews" data-v="news"><span class="nd"></span>AI News</button><button type="button" class="navnews" id="navlocal" data-v="local"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>Local AI</button>
     <div class="links">
-      <a href="#progress">Progress</a><a href="#race">The race</a><a href="#week">This week</a><a href="#picks">Which AI?</a><a href="#tests">Tests &amp; prices</a><a href="#autonomy">Autonomy</a><a href="#local">Run it yourself</a><a href="#ask">Ask Claude</a>
+      <a href="#progress">Progress</a><a href="#race">The race</a><a href="#week">This week</a><a href="#picks">Which AI?</a><a href="#tests">Tests &amp; prices</a><a href="#autonomy">Autonomy</a><a href="#ask">Ask Claude</a>
     </div>
-    <button class="pill ghost" id="install" type="button" hidden><svg class="spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg><span>Install app</span></button><button class="pill ghost" id="refresh" type="button" disabled><svg class="spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 4v5h-5"/></svg><span>Check for updates</span></button>
+    <button class="pill ghost" id="install" type="button" hidden><svg class="spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg><span>Install app</span></button><button class="pill ghost" id="refresh" type="button" disabled><svg class="spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 4v5h-5"/></svg><span>Check for updates</span></button><button type="button" class="menub" id="menub" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <a href="#top" data-go="home">Home</a><button type="button" data-go="news">AI News</button><button type="button" data-go="local">Local AI</button>
+    <div class="msep">On the home page</div>
+    <a href="#progress">Progress</a><a href="#race">The race</a><a href="#week">This week</a><a href="#picks">Which AI?</a><a href="#tests">Tests &amp; prices</a><a href="#autonomy">Autonomy</a><a href="#glossary">New to AI?</a>
   </div>
 </nav>
 
@@ -444,22 +472,10 @@ footer a{color:var(--mut)}
     </div>
   </section>
 
-  <section id="local">
-    <div class="local rv">
-      <div class="kick" style="color:#7cc4ff">Run it yourself</div>
-      <h2>AI on your own computer</h2>
-      <p class="mut" style="font-size:17px;max-width:62ch;margin-top:14px">Some labs let anyone download their models. They run privately and offline on your own machine, at no cost. Choose your device to see what fits.</p>
-      <div class="hw" id="hw"></div>
-      <p class="hwnote">Sizes mean your computer's total memory (RAM; on a Mac, "unified memory"). A PC with a gaming graphics card can split a model between the card and regular memory, so it can often run one size up, just more slowly.</p>
-      <p class="lsum" id="lsum"></p>
-      <div class="lmods" id="lmods"></div>
-      <div class="apps" id="apps"></div>
-      <div class="ondev" id="ondev"></div>
-      <div class="card chartcard gapcard">
-        <h3>Is free AI catching up?</h3>
-        <svg id="gapc" class="chart short" role="img" aria-label="Best downloadable AI score compared with the best AI overall, over time"></svg>
-        <p class="csum" id="gapsum"></p>
-      </div>
+  <section id="localteaser">
+    <div class="local toLocal rv">
+      <div><div class="kick" style="color:#7cc4ff">Local AI</div><h2>Run AI on your own computer</h2><p id="ltsum">Free, private and offline. See which models fit your phone, laptop or desktop.</p></div>
+      <button type="button" class="pill white" data-go="local">See what you can run →</button>
     </div>
   </section>
 
@@ -482,6 +498,31 @@ footer a{color:var(--mut)}
     </div></div>
   </section>
 </main>
+
+<div class="wrap nv" id="localview" hidden>
+  <div class="nvhead"><div><div class="kick" style="color:#7cc4ff">Local AI</div><h1>Run AI on your own computer</h1></div></div>
+  <div class="lvintro">
+    <div><p>Local AI means downloading an AI model and running it on your own phone or computer, instead of using a website like ChatGPT. It's free, private (nothing you type leaves your device) and works without internet.</p><p>The trade-off: models small enough for home computers are less capable than the best online AI, and they run faster with more memory. Pick your device below to see the best one that fits.</p></div>
+    <ol class="steps"><li><span class="n">1</span><div><b>Get a free app</b>Ollama or LM Studio on a computer, Google AI Edge Gallery on a phone.</div></li><li><span class="n">2</span><div><b>Pick a model that fits</b>Choose your device below; each model shows how much memory it needs.</div></li><li><span class="n">3</span><div><b>Download and chat</b>Search the model's name in the app. After the download, it works offline.</div></li></ol>
+  </div>
+  <section id="devices" style="padding-top:0">
+    <div class="local">
+      <h2 style="font-size:clamp(26px,3.4vw,38px)">What can your device run?</h2>
+      <div class="hw" id="hw"></div>
+      <p class="hwnote">Sizes mean your computer's total memory (RAM; on a Mac, "unified memory"). A PC with a gaming graphics card can split a model between the card and regular memory, so it can often run one size up, just more slowly.</p>
+      <p class="lsum" id="lsum"></p>
+      <div class="lmods" id="lmods"></div>
+      <div class="apps" id="apps"></div>
+      <div class="ondev" id="ondev"></div>
+      <div class="card chartcard gapcard">
+        <h3>Is free AI catching up?</h3>
+        <svg id="gapc" class="chart short" role="img" aria-label="Best downloadable AI score compared with the best AI overall, over time"></svg>
+        <p class="csum" id="gapsum"></p>
+      </div>
+    </div>
+  </section>
+
+</div>
 
 <div class="wrap nv" id="newsview" hidden>
   <div class="nvhead">
@@ -1047,23 +1088,38 @@ function renderNewsPage(){
 let nopen=null;
 $("ndays").addEventListener("toggle",e=>{const d=e.target.closest("details.nday");if(d&&nopen)d.open?nopen.add(d.dataset.d):nopen.delete(d.dataset.d)},true);
 $("ntabs").addEventListener("click",e=>{const b=e.target.closest("[data-n]");if(b){ntag=b.dataset.n;renderNewsPage()}});
-function setView(news,target){
-  document.documentElement.classList.toggle("newsmode",news);$("newsview").hidden=!news;
-  $("navnews").innerHTML=news?'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Home':'<span class="nd"></span>AI News';
-  $("navnews").setAttribute("aria-label",news?"Back to home":"Open AI News");
-  if(news){renderNewsPage();scrollTo({top:0,behavior:"instant"});document.title="AI News · Frontier"}
-  else{document.title="Frontier AI tracker";const t=target&&document.getElementById(target);requestAnimationFrame(()=>{if(S){drawProgress();drawMetr();drawGap();drawScatter()}t?t.scrollIntoView():scrollTo({top:0,behavior:"instant"})})}
-  try{history.replaceState(null,"",news?"#news":(target?"#"+target:location.pathname+location.search))}catch(e){}
+const NEWSBTN='<span class="nd"></span>AI News',LOCALBTN='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>Local AI';
+let VIEW="home";
+function go(v,target){
+  if(v==="home")return setView(false,target);
+  VIEW=v;const H=document.documentElement;H.classList.toggle("newsmode",v==="news");H.classList.toggle("localmode",v==="local");
+  $("newsview").hidden=v!=="news";$("localview").hidden=v!=="local";navLabels();closeMenu();
+  if(v==="news"){renderNewsPage();document.title="AI News · Frontier"}else{if(S)renderLocal();document.title="Local AI · Frontier";requestAnimationFrame(()=>{if(S)drawGap()})}
+  scrollTo({top:0,behavior:"instant"});try{history.replaceState(null,"","#"+v)}catch(e){}
 }
-function route(){if(location.hash==="#news")setView(true)}
-addEventListener("hashchange",()=>{const n=location.hash==="#news";if(n!==document.documentElement.classList.contains("newsmode"))setView(n,n?null:location.hash.slice(1))});
+const HOMEBTN='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Home';
+function navLabels(){$("navnews").innerHTML=VIEW==="news"?HOMEBTN:NEWSBTN;$("navlocal").innerHTML=VIEW==="local"?HOMEBTN:LOCALBTN;$("navnews").setAttribute("aria-label",VIEW==="news"?"Back to home":"Open AI News");$("navlocal").setAttribute("aria-label",VIEW==="local"?"Back to home":"Open Local AI")}
+function closeMenu(){$("menu").hidden=true;$("menub").setAttribute("aria-expanded","false")}
+function setView(news,target){
+  if(news)return go("news");
+  VIEW="home";document.documentElement.classList.remove("newsmode","localmode");$("newsview").hidden=true;$("localview").hidden=true;navLabels();closeMenu();
+  {document.title="Frontier AI tracker";const t=target&&document.getElementById(target);requestAnimationFrame(()=>{if(S){drawProgress();drawMetr();drawGap();drawScatter()}t?t.scrollIntoView():scrollTo({top:0,behavior:"instant"})})}
+  try{history.replaceState(null,"",target&&target!=="top"?"#"+target:location.pathname+location.search)}catch(e){}
+}
+function route(){const h=location.hash.slice(1);if(h==="news"||h==="local")go(h)}
+addEventListener("hashchange",()=>{const h=location.hash.slice(1),v=h==="news"||h==="local"?h:"home";if(v!==VIEW)go(v,v==="home"?h:null)});
 document.querySelectorAll("[data-view=news]").forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();setView(true)});
-$("navnews").onclick=e=>{e.preventDefault();e.stopPropagation();setView(!document.documentElement.classList.contains("newsmode"))};
+document.querySelectorAll("#navnews,#navlocal").forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();go(VIEW===b.dataset.v?"home":b.dataset.v)});
+$("menub").onclick=e=>{e.stopPropagation();const open=$("menu").hidden;$("menu").hidden=!open;$("menub").setAttribute("aria-expanded",String(open))};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMenu()});
+document.addEventListener("pointerdown",e=>{if(!$("menu").hidden&&!e.target.closest("#menu,#menub"))closeMenu()});
 addEventListener("click",e=>{
-  if(e.target.closest("#navnews")){e.preventDefault();e.stopPropagation();setView(!document.documentElement.classList.contains("newsmode"));return}
+  const nb=e.target.closest("#navnews,#navlocal");if(nb){e.preventDefault();e.stopPropagation();go(VIEW===nb.dataset.v?"home":nb.dataset.v);return}
+  const gb=e.target.closest("[data-go]");if(gb){e.preventDefault();e.stopPropagation();closeMenu();go(gb.dataset.go);return}
   const v=e.target.closest("[data-view=news]");if(v){e.preventDefault();setView(true);return}
   const a=e.target.closest('a[href^="#"]');if(!a)return;const h=a.getAttribute("href").slice(1);
-  if(h==="news"){e.preventDefault();setView(true)}else if(document.documentElement.classList.contains("newsmode")){e.preventDefault();setView(false,h||"top")}
+  closeMenu();
+  if(h==="news"||h==="local"){e.preventDefault();go(h)}else if(VIEW!=="home"){e.preventDefault();setView(false,h||"top")}
 },true);
 
 /* ---------- boot ---------- */
