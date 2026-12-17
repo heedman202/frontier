@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T10:18:45.774Z",
+ "lastRefresh": "2026-12-17T12:19:12.349Z",
  "log": [
-  {
-   "at": "2026-12-16T21:38:17.901Z",
-   "summary": "14 updates: News: Google announces Gemini Live 1 and Gemini Live Duplex 1; New release: Gemini Live 1 and Gemini Live Duplex 1; News: Google unveils Gemini Titanium for cybersecurity defense; New release: Gemini Titanium"
-  },
   {
    "at": "2026-12-17T02:03:07.212Z",
    "summary": "30 updates: Price: GPT-6 Luna $undefined/$0.5 → $0.1/$0.5; Price: Grok 4.7 $undefined/$6 → $2/$6; Price: DeepSeek V4.1 Flash 1017 $undefined/$0.7 → $0.045/$0.25; Price: Qwen4-Max $1.5/$4.5 → $1.425/$4.275"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T10:18:45.774Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
+  },
+  {
+   "at": "2026-12-17T12:19:12.349Z",
+   "summary": "2 updates: News: OpenAI details Dynamic Weird Machine Programming for real-time cyberattack adaptation; News: Higgsfield discusses its AI video technology and growth"
   }
  ],
  "models": [
@@ -3226,6 +3226,17 @@
  "news": [
   {
    "date": "2026-12-17",
+   "title": "OpenAI details Dynamic Weird Machine Programming for real-time cyberattack adaptation",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+   "summary": "OpenAI described a technique called Dynamic Weird Machine Programming that allows GPT-6 Cyber to adapt exploit code in real time during active attacks.",
+   "tag": "Research",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It showcases advanced automated cybersecurity capabilities and how AI models can dynamically alter code execution against targets."
+  },
+  {
+   "date": "2026-12-17",
    "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
    "source": "The Decoder",
    "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
@@ -3485,6 +3496,16 @@
    "summary": "Financial services company Brex is testing OpenAI's Daybreak to help security engineers prioritize and review application security alerts.",
    "tag": "Tools",
    "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Higgsfield discusses its AI video technology and growth",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "summary": "Higgsfield shared insights into the video generation technology driving its startup's growth in the competitive AI video market.",
+   "tag": "Products",
+   "lab": "Higgsfield",
    "impact": 1
   },
   {
