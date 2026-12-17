@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T04:18:06.571Z",
+ "lastRefresh": "2026-12-17T04:33:06.343Z",
  "log": [
   {
    "at": "2026-12-16T21:30:26.041Z",
@@ -45,6 +45,10 @@
   {
    "at": "2026-12-17T04:18:06.571Z",
    "summary": "10 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98; News: Deutsche Telekom builds real-time AI translation into phone calls using OpenAI models; News: Brex tests OpenAI Daybreak for application security reviews; News: Hugging Face releases new tabular foundation models"
+  },
+  {
+   "at": "2026-12-17T04:33:06.343Z",
+   "summary": "2 updates: Local model: Granite Docling v2 2B (phone); News: The free Gemini Agent begins rolling out in Gemini app today"
   }
  ],
  "models": [
@@ -1102,6 +1106,19 @@
     "tier": "laptop16",
     "goodAt": "It is a multimodal assistant good for understanding both text and images on your local computer.",
     "url": "https://huggingface.co/allenai/Molmo3-8B"
+   },
+   {
+    "name": "Granite Docling v2 2B",
+    "lab": "IBM",
+    "date": "2026-11-23",
+    "license": "apache-2.0",
+    "params": "3B",
+    "active": "3B",
+    "memGB": 2.6,
+    "memEstimated": true,
+    "tier": "phone",
+    "goodAt": "An efficient small model good for document processing and general assistant tasks on standard consumer hardware.",
+    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
    }
   ],
   "apps": [
@@ -3764,6 +3781,16 @@
    "summary": "A designer at CodeRabbit used Codex to take software ideas from initial pull requests all the way to customer-facing animations.",
    "tag": "Tools",
    "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-14",
+   "title": "The free Gemini Agent begins rolling out in Gemini app today",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+   "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+   "tag": "Products",
+   "lab": "Google",
    "impact": 1
   },
   {
