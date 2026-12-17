@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T23:05:13.287Z",
+ "lastRefresh": "2026-12-17T23:20:13.664Z",
  "log": [
-  {
-   "at": "2026-12-17T15:34:12.997Z",
-   "summary": "1 updates: News: Frontier labs aren’t opening up AI chatbots for user safety testing"
-  },
   {
    "at": "2026-12-17T15:49:13.192Z",
    "summary": "2 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.1/$0.4; News: Frontier labs aren’t opening up AI chatbots for user safety testing"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T23:05:13.287Z",
    "summary": "1 updates: News: Hugging Face details guide for fine-tuning NVIDIA Nemotron 3.5 in AI agent systems"
+  },
+  {
+   "at": "2026-12-17T23:20:13.664Z",
+   "summary": "3 updates: News: US private sector and government agencies hit by AI-powered cyberattacks; News: OpenAI introduces Skydive for real-time Mac computer control; New release: Skydive"
   }
  ],
  "models": [
@@ -863,6 +863,14 @@
    "note": "Open update of V4.1-Flash with stronger computer use and parallel tool calls.",
    "url": "https://api-docs.deepseek.com/updates",
    "open": true
+  },
+  {
+   "date": "2026-12-14",
+   "lab": "OpenAI",
+   "model": "Skydive",
+   "note": "A tool allowing ChatGPT to view and operate a Mac computer in real time.",
+   "url": "https://openai.com/index/meet-skydive",
+   "open": false
   },
   {
    "date": "2026-12-11",
@@ -3285,6 +3293,18 @@
   },
   {
    "date": "2026-12-17",
+   "title": "US private sector and government agencies hit by AI-powered cyberattacks",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+   "summary": "Recent cyberattacks disrupting US insurer Allstate and approximately 80 government agencies, including NASA, are suspected to be powered by AI.",
+   "tag": "Research",
+   "lab": "",
+   "impact": 2,
+   "why": "It highlights real-world disruptions caused by sophisticated AI-driven cyber attacks on critical infrastructure.",
+   "status": "reported"
+  },
+  {
+   "date": "2026-12-17",
    "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
    "source": "The Decoder",
    "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
@@ -4117,6 +4137,17 @@
    "tag": "Products",
    "lab": "OpenAI",
    "impact": 1
+  },
+  {
+   "date": "2026-12-14",
+   "title": "OpenAI introduces Skydive for real-time Mac computer control",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/meet-skydive",
+   "summary": "OpenAI released Skydive, a tool that allows ChatGPT to see and operate a Mac computer in real time using typed or voice instructions.",
+   "tag": "Products",
+   "lab": "OpenAI",
+   "impact": 3,
+   "why": "It represents a significant expansion in AI agents' capability to autonomously navigate and control personal operating systems."
   },
   {
    "date": "2026-12-14",
