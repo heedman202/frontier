@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T19:04:56.459Z",
+ "lastRefresh": "2026-12-17T19:19:56.464Z",
  "log": [
-  {
-   "at": "2026-12-17T10:03:45.998Z",
-   "summary": "1 updates: News: Meta launches Muse Video 2 and Muse Image 2 AI models"
-  },
   {
    "at": "2026-12-17T10:18:45.774Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T19:04:56.459Z",
    "summary": "1 updates: News: People are going viral turning GPT-6.3 Astra into a surveillance machine"
+  },
+  {
+   "at": "2026-12-17T19:19:56.464Z",
+   "summary": "4 updates: News: Hugging Face releases Granite Switch 4.1.2; New release: Granite Switch 4.1.2; News: Mistral releases two new open-weight AI models; New release: Mistral open models"
   }
  ],
  "models": [
@@ -800,6 +800,22 @@
   ]
  },
  "releases": [
+  {
+   "date": "2026-12-17",
+   "lab": "Hugging Face",
+   "model": "Granite Switch 4.1.2",
+   "note": "A new model release from Hugging Face designed to augment frontier AI models.",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "open": true
+  },
+  {
+   "date": "2026-12-17",
+   "lab": "Mistral",
+   "model": "Mistral open models",
+   "note": "Two smaller open-weight models released by Mistral to compete on efficiency.",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "open": true
+  },
   {
    "date": "2026-12-16",
    "lab": "Google",
@@ -3245,6 +3261,26 @@
    "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights.",
    "tag": "Open models",
    "lab": "Google",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Hugging Face releases Granite Switch 4.1.2",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "summary": "Hugging Face has released the Granite Switch 4.1.2 model to help augment frontier AI models.",
+   "tag": "Models",
+   "lab": "Hugging Face",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Mistral releases two new open-weight AI models",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "summary": "French startup Mistral has launched two smaller open-weight AI models designed to match the efficiency and performance of competitors.",
+   "tag": "Open models",
+   "lab": "Mistral",
    "impact": 2
   },
   {
