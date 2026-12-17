@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T12:19:12.349Z",
+ "lastRefresh": "2026-12-17T12:34:12.725Z",
  "log": [
-  {
-   "at": "2026-12-17T02:03:07.212Z",
-   "summary": "30 updates: Price: GPT-6 Luna $undefined/$0.5 → $0.1/$0.5; Price: Grok 4.7 $undefined/$6 → $2/$6; Price: DeepSeek V4.1 Flash 1017 $undefined/$0.7 → $0.045/$0.25; Price: Qwen4-Max $1.5/$4.5 → $1.425/$4.275"
-  },
   {
    "at": "2026-12-17T02:18:06.348Z",
    "summary": "24 updates: Test results updated: swe (top: Claude Opus 4.7 83.5%); Test results updated: fm (top: GPT-5.4 Pro 50%); METR task horizons: 48 models; News: Meta’s Muse can now make images and videos, so brace for holiday AI slop"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T12:19:12.349Z",
    "summary": "2 updates: News: OpenAI details Dynamic Weird Machine Programming for real-time cyberattack adaptation; News: Higgsfield discusses its AI video technology and growth"
+  },
+  {
+   "at": "2026-12-17T12:34:12.725Z",
+   "summary": "2 updates: News: Open models had a moment this year: Here's what you need to know about them.; News: Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations"
   }
  ],
  "models": [
@@ -3243,6 +3243,26 @@
    "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder .",
    "tag": "Products",
    "lab": "Meta",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Open models had a moment this year: Here's what you need to know about them.",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+   "summary": "Experts explain why open models don’t work quite like open source software.",
+   "tag": "Open models",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+   "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel.",
+   "tag": "Models",
+   "lab": "Google",
    "impact": 1
   },
   {
