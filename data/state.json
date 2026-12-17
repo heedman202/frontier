@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T19:19:56.464Z",
+ "lastRefresh": "2026-12-17T19:34:56.928Z",
  "log": [
-  {
-   "at": "2026-12-17T10:18:45.774Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
-  },
   {
    "at": "2026-12-17T12:19:12.349Z",
    "summary": "2 updates: News: OpenAI details Dynamic Weird Machine Programming for real-time cyberattack adaptation; News: Higgsfield discusses its AI video technology and growth"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T19:19:56.464Z",
    "summary": "4 updates: News: Hugging Face releases Granite Switch 4.1.2; New release: Granite Switch 4.1.2; News: Mistral releases two new open-weight AI models; New release: Mistral open models"
+  },
+  {
+   "at": "2026-12-17T19:34:56.928Z",
+   "summary": "1 updates: News: LG announces \"AI sidekick\" software for its 2027 monitors"
   }
  ],
  "models": [
@@ -3462,6 +3462,17 @@
    "tag": "Models",
    "lab": "OpenAI",
    "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+   "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1,
+   "rough": true
   },
   {
    "date": "2026-12-16",
