@@ -1079,9 +1079,9 @@
     "license": "Apache 2.0",
     "params": "35B",
     "active": "3B",
-    "eci": 151.3,
-    "memGB": 35.1,
-    "tier": "workstation",
+    "eci": 151.2,
+    "memGB": 22,
+    "tier": "laptop32",
     "goodAt": "This month's popular pick: fast for its size, reads images and video, 1M-token memory.",
     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
    },
@@ -1127,32 +1127,6 @@
     "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
    },
    {
-    "name": "Molmo3 8B",
-    "lab": "Ai2",
-    "date": "2026-12-02",
-    "license": "apache-2.0",
-    "params": "9B",
-    "active": "",
-    "memGB": 6.2,
-    "memEstimated": true,
-    "tier": "laptop16",
-    "goodAt": "It is a multimodal assistant good for understanding both text and images on your local computer.",
-    "url": "https://huggingface.co/allenai/Molmo3-8B"
-   },
-   {
-    "name": "Granite Docling v2 2B",
-    "lab": "IBM",
-    "date": "2026-11-23",
-    "license": "apache-2.0",
-    "params": "3B",
-    "active": "3B",
-    "memGB": 2.6,
-    "memEstimated": true,
-    "tier": "phone",
-    "goodAt": "An efficient small model good for document processing and general assistant tasks on standard consumer hardware.",
-    "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
-   },
-   {
     "name": "DeepSeek-V4.1-Flash",
     "lab": "DeepSeek",
     "date": "2026-12-12",
@@ -1179,19 +1153,6 @@
     "goodAt": "General-purpose conversation and everyday text tasks.",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
     "eci": 158.8
-   },
-   {
-    "name": "Sico-GUI-4B",
-    "lab": "Microsoft",
-    "date": "2026-12-04",
-    "license": "mit",
-    "params": "5B",
-    "active": "",
-    "memGB": 3.7,
-    "memEstimated": true,
-    "tier": "phone",
-    "goodAt": "General-purpose chat and assistant tasks suited for standard computer hardware.",
-    "url": "https://huggingface.co/microsoft/Sico-GUI-4B"
    }
   ],
   "apps": [

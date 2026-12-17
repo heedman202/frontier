@@ -50,6 +50,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 .navnews{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--mut);font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
 .navnews:hover,.newsmode .navnews{color:var(--ink);background:var(--glass2);border-color:var(--line2)}
 .navnews svg{flex:none}
+.hwnote{color:var(--dim);font-size:14px;max-width:70ch;margin-top:12px}
 .navnews .nd{width:6px;height:6px;border-radius:50%;background:var(--lead);box-shadow:0 0 10px var(--lead)}
 @media(max-width:480px){#refresh span{display:none}#refresh{padding:0 14px}.logo{font-size:0;gap:0}.navnews{margin-left:4px}}
 .tonews{display:inline-block;padding:0;margin-top:12px;font-size:15px;font-weight:600;color:var(--mut);text-decoration:none}
@@ -449,6 +450,7 @@ footer a{color:var(--mut)}
       <h2>AI on your own computer</h2>
       <p class="mut" style="font-size:17px;max-width:62ch;margin-top:14px">Some labs let anyone download their models. They run privately and offline on your own machine, at no cost. Choose your device to see what fits.</p>
       <div class="hw" id="hw"></div>
+      <p class="hwnote">Sizes mean your computer's total memory (RAM; on a Mac, "unified memory"). A PC with a gaming graphics card can split a model between the card and regular memory, so it can often run one size up, just more slowly.</p>
       <p class="lsum" id="lsum"></p>
       <div class="lmods" id="lmods"></div>
       <div class="apps" id="apps"></div>
@@ -736,9 +738,14 @@ function renderLocal(){
   if(!mods.length){$("lsum").textContent="";$("lmods").innerHTML='<div class="empty">Local model data will appear after the next automatic update.</div>';}
   else{
     const T=TIERS.find(t=>t.k===tier);
-    const fit=mods.filter(m=>TIER_RANK[m.tier]<=TIER_RANK[tier]).sort((a,b)=>(b.eci??0)-(a.eci??0)||(b.memGB??0)-(a.memGB??0));
-    const best=fit.find(m=>typeof m.eci==="number");const fd=best&&frontierDate(best.eci);
-    $("lsum").innerHTML=!fit.length?"Nothing we track fits yet. Phones mostly run small built-in models from Apple and Google.":best&&fd?`On ${/^[aeiou]/i.test(T.n)?"an":"a"} ${esc(T.n.toLowerCase())}, the best you can run is <em>${esc(best.name)}</em>, about as capable as the world's best AI was in <em>${esc(era(fd))}</em>.`:`On ${/^[aeiou]/i.test(T.n)?"an":"a"} ${esc(T.n.toLowerCase())}, try <em>${esc(fit[0].name)}</em>. Models this small don't have an independent capability score yet.`;
+    const fit0=mods.filter(m=>TIER_RANK[m.tier]<=TIER_RANK[tier]);
+    const best=fit0.filter(m=>typeof m.eci==="number").sort((a,b)=>b.eci-a.eci)[0];const fd=best&&frontierDate(best.eci);
+    // Small models rarely get an independent score. A newer unscored model at least as big as the best scored one
+    // is ranked right after it, so it isn't buried; older unscored ones go last, newest first.
+    const key=m=>typeof m.eci==="number"?m.eci:best&&m.date>best.date&&(m.memGB||0)>=(best.memGB||0)*0.9?best.eci-0.01:-1e3+(+pd(m.date)||0)/1e13;
+    const fit=fit0.sort((a,b)=>key(b)-key(a)||(b.memGB??0)-(a.memGB??0));
+    const alt=best&&fit[fit.indexOf(best)+1];const altNew=alt&&typeof alt.eci!=="number"&&key(alt)>-1e3?alt:null;
+    $("lsum").innerHTML=!fit.length?"Nothing we track fits yet. Phones mostly run small built-in models from Apple and Google.":best&&fd?`On ${/^[aeiou]/i.test(T.n)?"an":"a"} ${esc(T.n.toLowerCase().replace(/\bpc\b/,"PC"))}, the best you can run is <em>${esc(best.name)}</em>, about as capable as the world's best AI was in <em>${esc(era(fd))}</em>.`+(altNew?` <em>${esc(altNew.name)}</em> is newer and worth trying too; it just hasn't been independently scored yet.`:""):`On ${/^[aeiou]/i.test(T.n)?"an":"a"} ${esc(T.n.toLowerCase().replace(/\bpc\b/,"PC"))}, try <em>${esc(fit[0].name)}</em>. Models this small don't have an independent capability score yet.`;
     $("lmods").innerHTML=fit.slice(0,6).map(m=>{const f=typeof m.eci==="number"&&frontierDate(m.eci);const u=safeUrl(m.url);return `<div class="card lm"><div class="top"><h3>${u?`<a href="${esc(u)}" target="_blank" rel="noopener" style="text-decoration:none">${esc(m.name)}</a>`:esc(m.name)}</h3><span class="mem">${m.memGB?"~"+esc(m.memGB)+" GB"+(m.memEstimated?" est.":""):""}</span></div><div class="mut" style="font-size:13px">${esc(labName(m.lab))}${m.params?" · "+esc(m.params)+(m.active?" ("+esc(m.active)+" active)":""):""}${m.license?" · "+esc(m.license):""}</div><p>${esc(m.goodAt||"")}</p>${m.memGB?`<div class="mbar" title="Uses about ${esc(m.memGB)} GB of ${T.gb} GB"><i style="width:${Math.min(100,m.memGB/T.gb*100).toFixed(0)}%"></i></div><div class="mlbl">Uses about ${esc(m.memGB)} of your ${T.gb} GB</div>`:""}${f?`<div class="smart">As smart as the best AI of <b>${esc(era(f))}</b></div>`:""}</div>`}).join("");
   }
   $("apps").innerHTML=(L.apps||[]).length?`<span class="mut" style="font-size:15px;margin-right:4px">Get started with</span>`+L.apps.map(a=>{const u=safeUrl(a.url);return u?`<a class="pill ghost" href="${esc(u)}" target="_blank" rel="noopener" title="${esc(a.desc)}">${esc(a.name)}</a>`:""}).join(""):"";

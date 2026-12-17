@@ -248,11 +248,15 @@ try {
 } catch (e) { log("Scale HLE failed:", e.message); }
 
 // 1d. New open models people can run themselves, from Hugging Face
+// Memory at 4-bit compression (how Ollama and LM Studio usually run them): ~0.6 GB per billion parameters, plus ~1 GB.
+function sizeFromName(id) { const m = [...String(id).matchAll(/(?:^|[-_ /.])(\d+(?:\.\d+)?)\s*([BT])(?![a-z])/gi)].map(x => parseFloat(x[1]) * (x[2].toUpperCase() === "T" ? 1000 : 1)); return m.length ? Math.max(...m) : null; }
+const memFor = b => Math.round((b * 0.6 + 1) * 10) / 10;
+const tierFor = g => g <= 6 ? "phone" : g <= 12 ? "laptop16" : g <= 26 ? "laptop32" : g <= 110 ? "workstation" : "server";
 S.local ||= {}; S.local.models ||= [];
 try {
   const ORGS = { Qwen: "Alibaba", google: "Google", "meta-llama": "Meta", facebook: "Meta", "deepseek-ai": "DeepSeek", mistralai: "Mistral", moonshotai: "Moonshot", "zai-org": "Z.ai", nvidia: "NVIDIA", microsoft: "Microsoft", openai: "OpenAI", "ibm-granite": "IBM", allenai: "Ai2", MiniMaxAI: "MiniMax", thinkingmachines: "Thinking Machines", amazon: "Amazon", tencent: "Tencent", LiquidAI: "Liquid AI", HuggingFaceTB: "Hugging Face" };
   const have = new Set(S.local.models.flatMap(m => [norm(m.name), lc(m.url)]));
-  const SKIP = /(gguf|awq|gptq|fp8|fp4|nvfp4|int4|int8|mlx|bnb|exl2|onnx|base|lora|adapter|draft|eagle|mtp|reward|guard|embed|rerank|vision-encoder|tokenizer)/i;
+  const SKIP = /(gguf|awq|gptq|fp8|fp4|nvfp4|int4|int8|mlx|bnb|exl2|onnx|base|lora|adapter|draft|eagle|mtp|reward|guard|embed|rerank|vision-encoder|tokenizer|docling|ocr|parse|gui|med|cell|bio|drive|robot|asr|tts|speech|voice|audio|safety|decision|research|distill|molmo|uncensor|ablit|oblit)/i;
   let cands = [];
   await Promise.all(Object.entries(ORGS).map(async ([org, labName]) => {
     try {
@@ -260,7 +264,7 @@ try {
       for (const m of list) {
         const date = isoDate(m.createdAt);
         if (!date || date < daysAgo(45) || SKIP.test(m.id) || !["text-generation", "image-text-to-text", "any-to-any"].includes(m.pipeline_tag)) continue;
-        if ((m.likes || 0) < 40) continue;
+        if ((m.likes || 0) < 150) continue;
         const url = "https://huggingface.co/" + m.id;
         if (have.has(lc(url)) || have.has(norm(m.id.split("/")[1]))) continue;
         cands.push({ id: m.id, url, date, lab: labName, likes: m.likes || 0 });
@@ -273,7 +277,10 @@ try {
       const info = JSON.parse(await get(`https://huggingface.co/api/models/${c.id}?expand[]=safetensors&expand[]=cardData`));
       const total = info.safetensors?.total;
       if (total) c.params = total >= 1e12 ? (total / 1e12).toFixed(1).replace(/\.0$/, "") + "T" : Math.round(total / 1e9) + "B";
-      if (total) c.memGB = Math.round((total / 1e9 * 0.6 + 1) * 10) / 10;
+      const named = sizeFromName(c.id);
+      if (named) c.params = named >= 1000 ? (named / 1000).toFixed(1).replace(/\.0$/, "") + "T" : named + "B";
+      const b = named || (total ? total / 1e9 : 0);
+      if (b) c.memGB = memFor(b);
       c.license = String(info.cardData?.license || "").replace(/^other$/, "custom");
     } catch (e) { log(`HF info ${c.id} failed:`, e.message); }
   }
@@ -281,14 +288,14 @@ try {
   if (cands.length) {
     const ai = await askAI(`You help pick open AI models for a beginner-friendly "run AI on your own computer" list. Today is ${TODAY}.
 Candidates from Hugging Face (JSON): ${JSON.stringify(cands.map((c, i) => ({ i, id: c.id, lab: c.lab, params: c.params, license: c.license, date: c.date })))}
-Keep only general-purpose chat or assistant models a normal person would want (skip fine-tunes, research checkpoints, small specialist models, safety classifiers, speech-only or image-only models).
+Keep only a lab's main general-purpose chat or assistant models that a normal person would download to talk to (like Qwen, Gemma, Llama, gpt-oss, Mistral, Inkling or Nemotron chat models). Drop everything else: fine-tunes, research checkpoints, specialist models (documents, OCR, screen control, medicine, biology, driving, robotics, coding-only, math-only), safety classifiers, and speech-only or image-only models. When unsure, drop it.
 Return ONLY JSON: {"items":[{"i":0,"keep":true,"name":"friendly model name","goodAt":"one plain sentence on what it is good for","active":"active parameters like 3B if it is a mixture-of-experts model and you are sure, else empty"}]}
 Never invent facts.`);
     if (!ai) log("Local models: AI unavailable, will try again next run");
     const out = Array.isArray(ai?.items) ? ai.items : [].map((c, i) => ({ i, keep: c.likes >= 150 && !/(docling|med|code|coder|ocr|vision|audio|speech|tts|asr|math|guard|safety)/i.test(c.id), name: c.id.split("/")[1], goodAt: `A new open model from ${c.lab}.`, active: "" }));
     for (const o of out) {
       const c = cands[o?.i]; if (!c || !o.keep) continue;
-      const g = c.memGB, tier = g <= 6 ? "phone" : g <= 12 ? "laptop16" : g <= 26 ? "laptop32" : g <= 110 ? "workstation" : "server";
+      const g = c.memGB, tier = tierFor(g);
       const name = clip(o.name || c.id.split("/")[1], 60);
       if (have.has(norm(name))) continue;
       const cat = S.catalog.find(x => norm(x.model) === norm(name));
@@ -298,6 +305,11 @@ Never invent facts.`);
     }
   }
   log(`Local models: ${cands.length} candidates checked`);
+  // Keep scores current: pick up Epoch scores that arrive after a model was added.
+  for (const m of S.local.models) {
+    const hit = matchName(m.name); const cat = hit && S.catalog.find(x => x.model === hit || (x.also || []).includes(hit));
+    if (cat?.eci && cat.eci !== m.eci) { m.eci = cat.eci; changes.push(`Local model score: ${m.name} ${cat.eci}`); }
+  }
 } catch (e) { log("Local models failed:", e.message); }
 
 // 2. News feeds
