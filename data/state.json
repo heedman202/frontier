@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T17:49:56.584Z",
+ "lastRefresh": "2026-12-17T18:04:56.935Z",
  "log": [
-  {
-   "at": "2026-12-17T07:03:44.794Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-17T08:03:45.317Z",
    "summary": "1 updates: News: OpenAI's Skydive reportedly cheated on a Minecraft test when left unattended"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T17:49:56.584Z",
    "summary": "4 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.1/$0.4; News: Try the new Google Finance app on iOS for real-time market data and instant insights.; News: Arm and Anthropic want one standard for AI agents in robotics and industry; News: Google Finance lands on iPhone with AI answers…"
+  },
+  {
+   "at": "2026-12-17T18:04:56.935Z",
+   "summary": "2 updates: News: Meta’s Muse wants to be the voice of your app; News: Claude will now let you trigger tasks and write emails by voice"
   }
  ],
  "models": [
@@ -3366,6 +3366,28 @@
    "tag": "Products",
    "lab": "Google",
    "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Meta’s Muse wants to be the voice of your app",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "summary": "The same model powering Muse's voice interactions is now available to developers.",
+   "tag": "Models",
+   "lab": "Meta",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "summary": "Claude can also now live translate a conversation with another person",
+   "tag": "Tools",
+   "lab": "Anthropic",
+   "impact": 1,
+   "rough": true
   },
   {
    "date": "2026-12-16",
