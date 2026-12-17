@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T17:19:55.950Z",
+ "lastRefresh": "2026-12-17T17:34:56.350Z",
  "log": [
-  {
-   "at": "2026-12-17T06:18:06.602Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
-  },
   {
    "at": "2026-12-17T06:48:44.992Z",
    "summary": "2 updates: News: Anthropic rejects UK Parliament's second request for unredacted AI safety report; News: Companies are using more AI, but the leaders are pulling further ahead, OpenAI says"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T17:19:55.950Z",
    "summary": "3 updates: News: Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents; News: Try the new Google Finance app on iOS for real-time market data and instant insights.; News: Google Finance lands on iPhone with AI answers about your portfolio"
+  },
+  {
+   "at": "2026-12-17T17:34:56.350Z",
+   "summary": "3 updates: News: NVIDIA Omniverse Integrates Frontier AI Agents for 3D Simulation Workflows; News: Google Releases EmbeddingGemma for Biomedical Applications; New release: EmbeddingGemma for Biomedicine"
   }
  ],
  "models": [
@@ -823,6 +823,14 @@
    "note": "A new AI music generation model that allows text-based editing of individual stems and song sections.",
    "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
    "open": false
+  },
+  {
+   "date": "2026-12-16",
+   "lab": "Google",
+   "model": "EmbeddingGemma for Biomedicine",
+   "note": "A specialized Gemma model variant built for private, multimodal biomedical search and classification.",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "open": true
   },
   {
    "date": "2026-12-15",
@@ -3220,25 +3228,14 @@
   },
   {
    "date": "2026-12-17",
-   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+   "title": "NVIDIA Omniverse Integrates Frontier AI Agents for 3D Simulation Workflows",
    "source": "NVIDIA",
    "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-   "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for…",
-   "tag": "Science",
+   "summary": "Developers are combining advanced AI models with NVIDIA Omniverse libraries to assemble assets, connect physics and rendering, and build simulation applications.",
+   "tag": "Tools",
    "lab": "NVIDIA",
    "impact": 2,
-   "rough": true
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-   "source": "Google",
-   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-   "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights.",
-   "tag": "Open models",
-   "lab": "Google",
-   "impact": 2,
-   "rough": true
+   "why": "It streamlines how developers create complex 3D simulations and virtual environments using AI agents."
   },
   {
    "date": "2026-12-17",
@@ -3339,17 +3336,6 @@
    "tag": "Products",
    "lab": "OpenAI",
    "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Google Finance lands on iPhone with AI answers about your portfolio",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
-   "summary": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers about your portfolio appeared first on The Decoder .",
-   "tag": "Products",
-   "lab": "Google",
-   "impact": 1,
-   "rough": true
   },
   {
    "date": "2026-12-16",
@@ -3473,6 +3459,17 @@
    "tag": "Tools",
    "lab": "OpenAI",
    "impact": 2
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Google Releases EmbeddingGemma for Biomedical Applications",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "summary": "Google has introduced EmbeddingGemma for Biomedicine, a tool allowing developers to build private, multimodal search and classification across text, images, and single-cell data.",
+   "tag": "Open models",
+   "lab": "Google",
+   "impact": 2,
+   "why": "It provides biomedical researchers with a specialized open model architecture for multimodal data classification and search."
   },
   {
    "date": "2026-12-16",
