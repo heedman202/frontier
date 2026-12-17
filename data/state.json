@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T15:34:12.997Z",
+ "lastRefresh": "2026-12-17T15:49:13.192Z",
  "log": [
-  {
-   "at": "2026-12-17T03:48:07.085Z",
-   "summary": "16 updates: News: The judgement bubble; News: AI use is accelerating. So is the gap between companies.; News: How Meesho lets AI clear low-risk pull requests; News: A more helpful creative agent in Google Flow"
-  },
   {
    "at": "2026-12-17T04:03:06.749Z",
    "summary": "2 updates: News: The free Gemini Agent begins rolling out in Gemini app today; News: How teams across MIXI build software with Codex"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T15:34:12.997Z",
    "summary": "1 updates: News: Frontier labs aren’t opening up AI chatbots for user safety testing"
+  },
+  {
+   "at": "2026-12-17T15:49:13.192Z",
+   "summary": "2 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.1/$0.4; News: Frontier labs aren’t opening up AI chatbots for user safety testing"
   }
  ],
  "models": [
@@ -314,8 +314,8 @@
    "date": "2026-10-17",
    "eci": 158.9,
    "open": true,
-   "priceOut": 0.25,
-   "priceIn": 0.045
+   "priceOut": 0.4,
+   "priceIn": 0.1
   },
   {
    "name": "Qwen 3.6 Max (Preview)",
