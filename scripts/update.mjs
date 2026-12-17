@@ -360,7 +360,12 @@ Articles:
 ${JSON.stringify(cands.map((c, i) => ({ i, source: c.source, date: c.date, title: c.title, text: c.desc })))}
 
 Return ONLY JSON: {"items":[{"i":0,"keep":true,"title":"short neutral headline in your own words","summary":"one or two plain sentences, only facts from the article","why":"for impact 2 or 3, one plain sentence on why it matters for what AI can do; else empty","status":"confirmed if it is an official announcement or a published result, reported if it rests on leaks, rumors or unverified claims","tag":"one of ${TAGS.join("|")}","lab":"company name if the story is about one company, else empty","impact":1,"release":null}]}
-"impact": 3 = a major story most people following AI would hear about, 2 = notable, 1 = niche.
+"impact": how much the story matters. Judge by the event's real size, never by its topic or how much it is being talked about.
+3 = BIG. Use it rarely: most days have no 3 at all, some days one, almost never more than two. The test: within a day or two, would nearly everyone who keeps up with AI know about this, and would they still remember it a month from now? If you hesitate, it is a 2.
+  The kind of thing that earns a 3: a new top model from a leading lab, a big jump on the hardest tests or a first-ever result, a major safety failure or security breach with real-world damage at large scale, a breakthrough that changes what AI can do. Treat these as illustrations of that scale, not a checklist: anything else of the same size can be a 3, and stories in these same areas are usually not 3s.
+  Not a 3, however hot the topic: everyday security stories (a new vulnerability, a scam or hacking technique, a warning, a report or survey), small model updates or new versions of existing models, new features, product tweaks, partnerships, benchmark results that are not a big leap, demos, rumors and leaks, and anything only one niche cares about.
+2 = notable: worth knowing for people who follow AI, but not headline news.
+1 = niche or minor.
 "release": only when the article announces that a company released a new AI model: {"model":"exact model name","open":true if anyone can download the weights,"note":"one plain sentence on what it is"}. Otherwise null.
 Never invent facts, numbers or names.`;
   const ai = await askAI(prompt);
@@ -373,7 +378,7 @@ Never invent facts, numbers or names.`;
     if (seenTitle.has(lc(title)) || seenUrl.has(c.url)) continue;
     const lab = o.lab ? String(o.lab).trim() : "";
     const item = { date: c.date, title, source: c.source, url: c.url, summary: clip(o.summary || c.desc, 320), tag: TAGS.includes(o.tag) ? o.tag : "Research", lab, impact: [1, 2, 3].includes(o.impact) ? o.impact : 1 };
-    if (ai) { if (o.why && item.impact >= 2) item.why = clip(o.why, 220); if (o.status === "reported") item.status = "reported"; } else item.rough = true;
+    if (ai) { if (o.why && item.impact >= 2) item.why = clip(o.why, 220); if (o.status === "reported") { item.status = "reported"; if (item.impact > 2) item.impact = 2; } } else item.rough = true;
     S.news.push(item);
     seenUrl.add(c.url); seenTitle.add(lc(title)); changes.push("News: " + title);
     const r = o.release;
