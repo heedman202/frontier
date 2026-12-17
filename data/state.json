@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T15:19:12.295Z",
+ "lastRefresh": "2026-12-17T15:34:12.997Z",
  "log": [
-  {
-   "at": "2026-12-17T03:33:06.558Z",
-   "summary": "15 updates: News: NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs; News: Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation; News: The judgement bubble; News: AI use is accelerating. So is the gap between companies."
-  },
   {
    "at": "2026-12-17T03:48:07.085Z",
    "summary": "16 updates: News: The judgement bubble; News: AI use is accelerating. So is the gap between companies.; News: How Meesho lets AI clear low-risk pull requests; News: A more helpful creative agent in Google Flow"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T15:19:12.295Z",
    "summary": "2 updates: News: Signal’s Meredith Whittaker warns AI could end private messaging within two years; News: Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon"
+  },
+  {
+   "at": "2026-12-17T15:34:12.997Z",
+   "summary": "1 updates: News: Frontier labs aren’t opening up AI chatbots for user safety testing"
   }
  ],
  "models": [
@@ -3304,6 +3304,17 @@
    "tag": "Robotics",
    "lab": "OpenAI",
    "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+   "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+   "tag": "Science",
+   "lab": "",
+   "impact": 1,
+   "rough": true
   },
   {
    "date": "2026-12-16",
