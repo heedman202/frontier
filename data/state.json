@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-16",
- "lastRefresh": "2026-12-17T06:48:44.992Z",
+ "asOf": "2026-12-17",
+ "lastRefresh": "2026-12-17T07:03:44.794Z",
  "log": [
   {
    "at": "2026-12-16T21:30:26.041Z",
@@ -65,6 +65,10 @@
   {
    "at": "2026-12-17T06:48:44.992Z",
    "summary": "2 updates: News: Anthropic rejects UK Parliament's second request for unredacted AI safety report; News: Companies are using more AI, but the leaders are pulling further ahead, OpenAI says"
+  },
+  {
+   "at": "2026-12-17T07:03:44.794Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -3985,27 +3989,27 @@
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2026-12-16"
+   "checked": "2026-12-17"
   }
  },
  "metr": [
