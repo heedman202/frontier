@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T13:49:13.018Z",
+ "lastRefresh": "2026-12-17T15:19:12.295Z",
  "log": [
-  {
-   "at": "2026-12-17T03:18:06.791Z",
-   "summary": "22 updates: Local model: Molmo3 8B (laptop16); News: Meta’s Muse can now make images and videos, so brace for holiday AI slop; News: Advancing frontier cyber defense with Gemini Titanium; News: You can talk to Muse on Meta’s AI smart glasses now"
-  },
   {
    "at": "2026-12-17T03:33:06.558Z",
    "summary": "15 updates: News: NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs; News: Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation; News: The judgement bubble; News: AI use is accelerating. So is the gap between companies."
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T13:49:13.018Z",
    "summary": "1 updates: News: Who’s responsible for what an AI agent does with your money? No one’s sure"
+  },
+  {
+   "at": "2026-12-17T15:19:12.295Z",
+   "summary": "2 updates: News: Signal’s Meredith Whittaker warns AI could end private messaging within two years; News: Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon"
   }
  ],
  "models": [
@@ -3283,6 +3283,26 @@
    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives,…",
    "tag": "Tools",
    "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group.",
+   "tag": "Research",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+   "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor.",
+   "tag": "Robotics",
+   "lab": "OpenAI",
    "impact": 1
   },
   {
