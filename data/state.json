@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T20:34:56.919Z",
+ "lastRefresh": "2026-12-17T20:49:56.555Z",
  "log": [
-  {
-   "at": "2026-12-17T13:49:13.018Z",
-   "summary": "1 updates: News: Who’s responsible for what an AI agent does with your money? No one’s sure"
-  },
   {
    "at": "2026-12-17T15:19:12.295Z",
    "summary": "2 updates: News: Signal’s Meredith Whittaker warns AI could end private messaging within two years; News: Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T20:34:56.919Z",
    "summary": "1 updates: News: Hugging Face updates Molmo 3 integration for vLLM"
+  },
+  {
+   "at": "2026-12-17T20:49:56.555Z",
+   "summary": "1 updates: News: Autofac applies industrial automation to metal piping production"
   }
  ],
  "models": [
@@ -3491,6 +3491,16 @@
    "summary": "Hugging Face has added segmentation and text-free pointing capabilities to vLLM for its Molmo 3 model.",
    "tag": "Open models",
    "lab": "Hugging Face",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Autofac applies industrial automation to metal piping production",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+   "summary": "Industrial hardware automation company Autofac is turning its focus to automating the manufacturing of fluid lines and metal piping.",
+   "tag": "Robotics",
+   "lab": "Autofac",
    "impact": 1
   },
   {
