@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T02:33:06.593Z",
+ "lastRefresh": "2026-12-17T03:18:06.791Z",
  "log": [
   {
    "at": "2026-12-16T21:30:26.041Z",
@@ -25,6 +25,10 @@
   {
    "at": "2026-12-17T02:33:06.593Z",
    "summary": "21 updates: News: Meta’s Muse can now make images and videos, so brace for holiday AI slop; News: Advancing frontier cyber defense with Gemini Titanium; News: You can talk to Muse on Meta’s AI smart glasses now; News: OpenAI thinks AI agents need to get simpler"
+  },
+  {
+   "at": "2026-12-17T03:18:06.791Z",
+   "summary": "22 updates: Local model: Molmo3 8B (laptop16); News: Meta’s Muse can now make images and videos, so brace for holiday AI slop; News: Advancing frontier cyber defense with Gemini Titanium; News: You can talk to Muse on Meta’s AI smart glasses now"
   }
  ],
  "models": [
@@ -1061,6 +1065,19 @@
     "tier": "server",
     "goodAt": "The highest-scoring downloadable model, but it needs data-center hardware.",
     "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+   },
+   {
+    "name": "Molmo3 8B",
+    "lab": "Ai2",
+    "date": "2026-12-02",
+    "license": "apache-2.0",
+    "params": "9B",
+    "active": "",
+    "memGB": 6.2,
+    "memEstimated": true,
+    "tier": "laptop16",
+    "goodAt": "It is a multimodal assistant good for understanding both text and images on your local computer.",
+    "url": "https://huggingface.co/allenai/Molmo3-8B"
    }
   ],
   "apps": [
@@ -3101,8 +3118,7 @@
    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
    "tag": "Products",
    "lab": "Meta",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-16",
@@ -3222,8 +3238,7 @@
    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
    "tag": "Models",
    "lab": "Google",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-16",
@@ -3233,8 +3248,7 @@
    "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
    "tag": "Products",
    "lab": "Meta",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-16",
@@ -3244,8 +3258,7 @@
    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks.…",
    "tag": "Tools",
    "lab": "OpenAI",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-16",
@@ -3255,8 +3268,7 @@
    "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to…",
    "tag": "Products",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-16",
@@ -3266,8 +3278,7 @@
    "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance.",
    "tag": "Tools",
    "lab": "OpenAI",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-16",
@@ -3277,8 +3288,7 @@
    "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own…",
    "tag": "Products",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-16",
@@ -3288,8 +3298,7 @@
    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
    "tag": "Research",
    "lab": "Google",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-16",
@@ -3299,8 +3308,7 @@
    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
    "tag": "Tools",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-16",
@@ -3310,8 +3318,7 @@
    "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
    "tag": "Tools",
    "lab": "OpenAI",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3371,8 +3378,7 @@
    "summary": "",
    "tag": "Models",
    "lab": "Google",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3382,8 +3388,7 @@
    "summary": "",
    "tag": "Science",
    "lab": "Google",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3393,8 +3398,7 @@
    "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
    "tag": "Products",
    "lab": "Google",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3404,8 +3408,7 @@
    "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.",
    "tag": "Tools",
    "lab": "Google",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3415,8 +3418,7 @@
    "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety…",
    "tag": "Research",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3426,8 +3428,7 @@
    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.",
    "tag": "Robotics",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3437,8 +3438,7 @@
    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
    "tag": "Tools",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3448,8 +3448,7 @@
    "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
    "tag": "Open models",
    "lab": "NVIDIA",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3459,8 +3458,7 @@
    "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
    "tag": "Tools",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3470,8 +3468,7 @@
    "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
    "tag": "Robotics",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3481,8 +3478,7 @@
    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
    "tag": "Tools",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-14",
