@@ -46,8 +46,9 @@ jobs:
               git push -q || { git pull --rebase --quiet && git push -q; } || echo "Push failed; will retry next round"
             fi
             echo "::endgroup::"
-            [ "$i" -lt 20 ] && sleep $(( 900 - ( $(date +%s) - start ) > 0 ? 900 - ( $(date +%s) - start ) : 0 ))
+            if [ "$i" -lt 20 ]; then sleep $(( 900 - ( $(date +%s) - start ) > 0 ? 900 - ( $(date +%s) - start ) : 0 )); fi
           done
+          true
       - name: Start the next run
         if: always()
         env:

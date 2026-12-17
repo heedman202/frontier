@@ -3,6 +3,9 @@
 // Optional env: GEMINI_API_KEY, GEMINI_MODEL, GROQ_API_KEY, GROQ_MODEL.
 // Without keys it still runs, using simple keyword rules instead of AI.
 import { readFile, writeFile } from "node:fs/promises";
+import { readFileSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 
 const root = new URL("..", import.meta.url);
 const STATE = new URL("data/state.json", root);
@@ -78,9 +81,14 @@ const LAB_WORDS = [[/\b(openai|chatgpt|gpt-\d|sora|codex)\b/i, "OpenAI"], [/\b(a
 const guessLab = s => { for (const [re, lab] of LAB_WORDS) if (re.test(s)) return lab; return ""; };
 
 /* ---------- AI ---------- */
+// A model that hit its daily free limit is skipped for 3 hours (remembered across rounds of the same run).
+const QUOTA_FILE = join(tmpdir(), "frontier-gemini-quota.json");
+const quota = (() => { try { return JSON.parse(readFileSync(QUOTA_FILE, "utf8")); } catch { return {}; } })();
+const overLimit = m => quota[m] && Date.now() - quota[m] < 3 * 3600e3;
 async function askGemini(prompt) {
   const key = process.env.GEMINI_API_KEY; if (!key) return null;
-  const models = [...new Set([process.env.GEMINI_MODEL || "gemini-flash-latest", "gemini-flash-lite-latest"])];
+  const all = [...new Set([process.env.GEMINI_MODEL || "gemini-flash-latest", "gemini-flash-lite-latest"])];
+  const models = all.filter(m => !overLimit(m)); if (!models.length) models.push(all[all.length - 1]);
   let last;
   for (const model of models) for (const wait of [0, 6000]) {
     if (wait) await new Promise(r => setTimeout(r, wait));
@@ -89,8 +97,10 @@ async function askGemini(prompt) {
       body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: "application/json", temperature: 0.2 } })
     });
     if (r.ok) { const j = await r.json(); log("Gemini model:", model); return j.candidates?.[0]?.content?.parts?.map(p => p.text).join("") || ""; }
-    last = "Gemini HTTP " + r.status + " (" + model + ") " + (await r.text()).replace(/\s+/g, " ").slice(0, 160);
+    const body = await r.text();
+    last = "Gemini HTTP " + r.status + " (" + model + ") " + body.replace(/\s+/g, " ").slice(0, 160);
     log(last);
+    if (r.status === 429 && /quota/i.test(body)) { quota[model] = Date.now(); try { writeFileSync(QUOTA_FILE, JSON.stringify(quota)); } catch {} break; }
     if (![429, 500, 503].includes(r.status)) break;
   }
   throw new Error(last);
@@ -307,7 +317,9 @@ Never invent facts.`);
   log(`Local models: ${cands.length} candidates checked`);
   // Keep scores current: pick up Epoch scores that arrive after a model was added.
   for (const m of S.local.models) {
-    const hit = matchName(m.name); const cat = hit && S.catalog.find(x => x.model === hit || (x.also || []).includes(hit));
+    // Exact catalog names only. Catalog "also" names group smaller siblings for the release timeline
+    // (gpt-oss-20b sits under gpt-oss-120b), so they must never lend their score to the small model.
+    const n = norm(m.name), cat = S.catalog.find(x => norm(x.model) === n);
     if (cat?.eci && cat.eci !== m.eci) { m.eci = cat.eci; changes.push(`Local model score: ${m.name} ${cat.eci}`); }
   }
 } catch (e) { log("Local models failed:", e.message); }
