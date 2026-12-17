@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-16",
- "lastRefresh": "2026-12-17T05:18:06.937Z",
+ "lastRefresh": "2026-12-17T06:18:06.602Z",
  "log": [
   {
    "at": "2026-12-16T21:30:26.041Z",
@@ -57,6 +57,10 @@
   {
    "at": "2026-12-17T05:18:06.937Z",
    "summary": "1 updates: Local model: Sico-GUI-4B (phone)"
+  },
+  {
+   "at": "2026-12-17T06:18:06.602Z",
+   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
   }
  ],
  "models": [
@@ -272,8 +276,8 @@
    "date": "2026-08-13",
    "eci": 155.9,
    "open": true,
-   "priceIn": 0.66,
-   "priceOut": 1.98
+   "priceIn": 1.32,
+   "priceOut": 3.96
   },
   {
    "name": "DeepSeek V4.1 Flash",
