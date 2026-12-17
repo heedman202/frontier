@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T02:18:06.348Z",
+ "lastRefresh": "2026-12-17T02:33:06.593Z",
  "log": [
   {
    "at": "2026-12-16T21:30:26.041Z",
@@ -21,6 +21,10 @@
   {
    "at": "2026-12-17T02:18:06.348Z",
    "summary": "24 updates: Test results updated: swe (top: Claude Opus 4.7 83.5%); Test results updated: fm (top: GPT-5.4 Pro 50%); METR task horizons: 48 models; News: Meta’s Muse can now make images and videos, so brace for holiday AI slop"
+  },
+  {
+   "at": "2026-12-17T02:33:06.593Z",
+   "summary": "21 updates: News: Meta’s Muse can now make images and videos, so brace for holiday AI slop; News: Advancing frontier cyber defense with Gemini Titanium; News: You can talk to Muse on Meta’s AI smart glasses now; News: OpenAI thinks AI agents need to get simpler"
   }
  ],
  "models": [
@@ -3367,7 +3371,7 @@
    "summary": "",
    "tag": "Models",
    "lab": "Google",
-   "impact": 2,
+   "impact": 1,
    "rough": true
   },
   {
