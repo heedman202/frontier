@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T09:18:45.585Z",
+ "lastRefresh": "2026-12-17T09:33:45.702Z",
  "log": [
   {
    "at": "2026-12-16T21:30:26.041Z",
@@ -77,6 +77,10 @@
   {
    "at": "2026-12-17T09:18:45.585Z",
    "summary": "1 updates: News: PerfectTed is making AI everyone’s advantage"
+  },
+  {
+   "at": "2026-12-17T09:33:45.702Z",
+   "summary": "1 updates: News: Meta launches Muse Video 2 and Muse Image 2 AI models"
   }
  ],
  "models": [
@@ -3220,6 +3224,17 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-17",
+   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+   "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder .",
+   "tag": "Products",
+   "lab": "Meta",
+   "impact": 1,
+   "rough": true
+  },
   {
    "date": "2026-12-16",
    "title": "Google unveils Gemini Titanium for cybersecurity defense",
