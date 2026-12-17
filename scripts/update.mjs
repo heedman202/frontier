@@ -154,6 +154,129 @@ try {
   log(`Epoch: ${rows.length} rows, ${added} new, ${updated} updated`);
 } catch (e) { log("Epoch failed:", e.message); }
 
+// Match a name from another source to a model name we already know.
+const norm = s => lc(s).replace(/\b(high|medium|low|xhigh|max|thinking|preview|fallback)\b/g, "").replace(/[^a-z0-9]/g, "");
+const knownNames = () => [...new Set([...S.models.map(m => m.name), ...S.catalog.map(c => c.model)])];
+function matchName(raw) {
+  const n = norm(raw); if (!n) return null;
+  const known = knownNames();
+  let hit = known.find(k => norm(k) === n);
+  if (!hit) { const n2 = n.replace(/10$/, ""); hit = known.find(k => norm(k) === n2); }
+  if (!hit) hit = known.filter(k => norm(k).length >= 6 && n.startsWith(norm(k))).sort((a, b) => norm(b).length - norm(a).length)[0];
+  return hit || null;
+}
+
+// 1b. Prices from OpenRouter's public model list
+try {
+  const list = JSON.parse(await get("https://openrouter.ai/api/v1/models")).data || [];
+  const byName = new Map();
+  for (const m of list) {
+    if (String(m.id).includes(":")) continue;
+    const name = String(m.name || "").replace(/^[^:]+:\s*/, "");
+    const pin = parseFloat(m.pricing?.prompt) * 1e6, pout = parseFloat(m.pricing?.completion) * 1e6;
+    if (!(pin > 0 && pout > 0) || pout < pin || pout / pin > 20) continue;
+    byName.set(norm(name), { pin: Math.round(pin * 1000) / 1000, pout: Math.round(pout * 1000) / 1000 });
+  }
+  let n = 0;
+  for (const m of S.models) {
+    const p = byName.get(norm(m.name)); if (!p) continue;
+    if (m.priceIn !== p.pin || m.priceOut !== p.pout) {
+      if (m.priceOut != null) changes.push(`Price: ${m.name} $${m.priceIn}/$${m.priceOut} → $${p.pin}/$${p.pout}`);
+      m.priceIn = p.pin; m.priceOut = p.pout; n++;
+    }
+  }
+  log(`Prices: ${byName.size} listed, ${n} updated`);
+} catch (e) { log("Prices failed:", e.message); }
+
+// 1c. Test results: ARC-AGI-2 and GPQA Diamond from Epoch, HLE-Diamond from Scale
+function topRows(rows, max = 12) {
+  const best = new Map();
+  for (const r of rows) {
+    const model = matchName(r.name); if (!model || !(r.score > 0)) continue;
+    const prev = best.get(model); if (!prev || r.score > prev.score) best.set(model, { model, lab: r.lab, score: Math.round(r.score * 10) / 10 });
+  }
+  return [...best.values()].sort((a, b) => b.score - a.score).slice(0, max);
+}
+function setBench(k, rows) {
+  if (rows.length < 3) return log(`Tests ${k}: too few rows, kept old results`);
+  const old = JSON.stringify(S.benchmarks[k] || []);
+  S.benchmarks[k] = rows;
+  if (JSON.stringify(rows) !== old) { const top = rows[0]; changes.push(`Test results updated: ${k} (top: ${top.model} ${top.score}%)`); }
+  log(`Tests ${k}: ${rows.length} rows`);
+}
+S.benchmarks ||= {};
+try {
+  const { execFileSync } = await import("node:child_process");
+  const { tmpdir } = await import("node:os");
+  const zip = tmpdir() + "/epoch_benchmarks.zip";
+  const r = await fetch("https://epoch.ai/data/benchmark_data.zip", { headers: { "user-agent": UA } });
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  await writeFile(zip, Buffer.from(await r.arrayBuffer()));
+  const csv = f => parseCSV(execFileSync("unzip", ["-p", zip, f], { encoding: "utf8", maxBuffer: 50e6 }));
+  const lab = r => ORG[(r.Organization || "").split(",")[0].trim()] || (r.Organization || "").split(",")[0].trim();
+  setBench("arc", topRows(csv("arc_agi_2_external.csv").map(r => ({ name: (r.Name || r["Model version"]).replace(/\s*\(.*?\)\s*$/, ""), lab: lab(r), score: parseFloat(r.Score) * 100 }))));
+  setBench("gpqa", topRows(csv("gpqa_diamond.csv").map(r => ({ name: r["Model version"].replace(/_[a-z0-9-]+$/i, "").replace(/-/g, " "), lab: lab(r), score: parseFloat(r.mean_score) * 100 }))));
+} catch (e) { log("Epoch tests failed:", e.message); }
+try {
+  const html = (await get("https://labs.scale.com/leaderboard/hle-diamond")).replace(/\\"/g, '"');
+  const LABN = { anthropic: "Anthropic", openai: "OpenAI", google: "Google", meta: "Meta", xai: "xAI", deepseek: "DeepSeek", alibaba: "Alibaba", moonshot: "Moonshot", zai: "Z.ai", mistral: "Mistral", minimax: "MiniMax", nvidia: "NVIDIA", thinkingmachines: "Thinking Machines", amazon: "Amazon" };
+  const rows = [...html.matchAll(/"model":"([^"]+)","version":"[^"]+","rank":\d+,"score":([\d.]+)[^}]*?"company":"([^"]*)"/g)]
+    .map(m => ({ name: m[1].replace(/\s+(high|medium|low|xhigh|max|thinking)$/i, ""), score: parseFloat(m[2]), lab: LABN[m[3]] || m[3] }));
+  setBench("hle", topRows(rows));
+} catch (e) { log("Scale HLE failed:", e.message); }
+
+// 1d. New open models people can run themselves, from Hugging Face
+S.local ||= {}; S.local.models ||= [];
+try {
+  const ORGS = { Qwen: "Alibaba", google: "Google", "meta-llama": "Meta", facebook: "Meta", "deepseek-ai": "DeepSeek", mistralai: "Mistral", moonshotai: "Moonshot", "zai-org": "Z.ai", nvidia: "NVIDIA", microsoft: "Microsoft", openai: "OpenAI", "ibm-granite": "IBM", allenai: "Ai2", MiniMaxAI: "MiniMax", thinkingmachines: "Thinking Machines", amazon: "Amazon", tencent: "Tencent", LiquidAI: "Liquid AI", HuggingFaceTB: "Hugging Face" };
+  const have = new Set(S.local.models.flatMap(m => [norm(m.name), lc(m.url)]));
+  const SKIP = /(gguf|awq|gptq|fp8|fp4|nvfp4|int4|int8|mlx|bnb|exl2|onnx|base|lora|adapter|draft|eagle|mtp|reward|guard|embed|rerank|vision-encoder|tokenizer)/i;
+  let cands = [];
+  await Promise.all(Object.entries(ORGS).map(async ([org, labName]) => {
+    try {
+      const list = JSON.parse(await get(`https://huggingface.co/api/models?author=${org}&sort=createdAt&direction=-1&limit=15`));
+      for (const m of list) {
+        const date = isoDate(m.createdAt);
+        if (!date || date < daysAgo(45) || SKIP.test(m.id) || !["text-generation", "image-text-to-text", "any-to-any"].includes(m.pipeline_tag)) continue;
+        if ((m.likes || 0) < 40) continue;
+        const url = "https://huggingface.co/" + m.id;
+        if (have.has(lc(url)) || have.has(norm(m.id.split("/")[1]))) continue;
+        cands.push({ id: m.id, url, date, lab: labName, likes: m.likes || 0 });
+      }
+    } catch (e) { log(`HF ${org} failed:`, e.message); }
+  }));
+  cands = cands.sort((a, b) => b.likes - a.likes).slice(0, 6);
+  for (const c of cands) {
+    try {
+      const info = JSON.parse(await get(`https://huggingface.co/api/models/${c.id}?expand[]=safetensors&expand[]=cardData`));
+      const total = info.safetensors?.total;
+      if (total) c.params = total >= 1e12 ? (total / 1e12).toFixed(1).replace(/\.0$/, "") + "T" : Math.round(total / 1e9) + "B";
+      if (total) c.memGB = Math.round((total / 1e9 * 0.6 + 1) * 10) / 10;
+      c.license = String(info.cardData?.license || "").replace(/^other$/, "custom");
+    } catch (e) { log(`HF info ${c.id} failed:`, e.message); }
+  }
+  cands = cands.filter(c => c.memGB);
+  if (cands.length) {
+    const ai = await askAI(`You help pick open AI models for a beginner-friendly "run AI on your own computer" list. Today is ${TODAY}.
+Candidates from Hugging Face (JSON): ${JSON.stringify(cands.map((c, i) => ({ i, id: c.id, lab: c.lab, params: c.params, license: c.license, date: c.date })))}
+Keep only general-purpose chat or assistant models a normal person would want (skip fine-tunes, research checkpoints, small specialist models, safety classifiers, speech-only or image-only models).
+Return ONLY JSON: {"items":[{"i":0,"keep":true,"name":"friendly model name","goodAt":"one plain sentence on what it is good for","active":"active parameters like 3B if it is a mixture-of-experts model and you are sure, else empty"}]}
+Never invent facts.`);
+    const out = Array.isArray(ai?.items) ? ai.items : cands.map((c, i) => ({ i, keep: c.likes >= 150 && !/(docling|med|code|coder|ocr|vision|audio|speech|tts|asr|math|guard|safety)/i.test(c.id), name: c.id.split("/")[1], goodAt: `A new open model from ${c.lab}.`, active: "" }));
+    for (const o of out) {
+      const c = cands[o?.i]; if (!c || !o.keep) continue;
+      const g = c.memGB, tier = g <= 6 ? "phone" : g <= 12 ? "laptop16" : g <= 26 ? "laptop32" : g <= 110 ? "workstation" : "server";
+      const name = clip(o.name || c.id.split("/")[1], 60);
+      if (have.has(norm(name))) continue;
+      const cat = S.catalog.find(x => norm(x.model) === norm(name));
+      const e = { name, lab: c.lab, date: c.date, license: clip(c.license || "", 40), params: c.params || "", active: clip(o.active || "", 12), memGB: g, memEstimated: true, tier, goodAt: clip(o.goodAt || "", 200), url: c.url };
+      if (cat?.eci) e.eci = cat.eci;
+      S.local.models.push(e); have.add(norm(name)); changes.push(`Local model: ${name} (${tier})`);
+    }
+  }
+  log(`Local models: ${cands.length} candidates checked`);
+} catch (e) { log("Local models failed:", e.message); }
+
 // 2. News feeds
 const feeds = JSON.parse(await readFile(FEEDS, "utf8"));
 const seenUrl = new Set(S.news.map(n => n.url)), seenTitle = new Set(S.news.map(n => lc(n.title)));
