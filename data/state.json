@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T03:33:06.558Z",
+ "lastRefresh": "2026-12-17T03:48:07.085Z",
  "log": [
   {
    "at": "2026-12-16T21:30:26.041Z",
@@ -33,6 +33,10 @@
   {
    "at": "2026-12-17T03:33:06.558Z",
    "summary": "15 updates: News: NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs; News: Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation; News: The judgement bubble; News: AI use is accelerating. So is the gap between companies."
+  },
+  {
+   "at": "2026-12-17T03:48:07.085Z",
+   "summary": "16 updates: News: The judgement bubble; News: AI use is accelerating. So is the gap between companies.; News: How Meesho lets AI clear low-risk pull requests; News: A more helpful creative agent in Google Flow"
   }
  ],
  "models": [
@@ -3376,72 +3380,6 @@
   },
   {
    "date": "2026-12-15",
-   "title": "The judgement bubble",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "tag": "Tools",
-   "lab": "OpenAI",
-   "impact": 2,
-   "rough": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
-   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "tag": "Tools",
-   "lab": "OpenAI",
-   "impact": 2,
-   "rough": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-   "tag": "Tools",
-   "lab": "OpenAI",
-   "impact": 2,
-   "rough": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "A more helpful creative agent in Google Flow",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-   "tag": "Tools",
-   "lab": "Google",
-   "impact": 2,
-   "rough": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "How scientists really use AI, according to new data",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
-   "tag": "Science",
-   "lab": "Google",
-   "impact": 2,
-   "rough": true
-  },
-  {
-   "date": "2026-12-15",
-   "title": "3 things we learned from 60 million AI interactions",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-   "tag": "Products",
-   "lab": "Google",
-   "impact": 2,
-   "rough": true
-  },
-  {
-   "date": "2026-12-15",
    "title": "Gemini Decision 2: A frontier decision model",
    "source": "Google DeepMind",
    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
@@ -3552,14 +3490,73 @@
   },
   {
    "date": "2026-12-15",
+   "title": "The judgement bubble",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-15",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-15",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "tag": "Tools",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-15",
+   "title": "A more helpful creative agent in Google Flow",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+   "tag": "Tools",
+   "lab": "Google",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-15",
+   "title": "How scientists really use AI, according to new data",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+   "tag": "Science",
+   "lab": "Google",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-15",
+   "title": "3 things we learned from 60 million AI interactions",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+   "tag": "Products",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-15",
    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
    "source": "Hugging Face",
    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
    "summary": "",
    "tag": "Models",
    "lab": "NVIDIA",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3569,8 +3566,7 @@
    "summary": "",
    "tag": "Robotics",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3580,8 +3576,7 @@
    "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
    "tag": "Tools",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-15",
@@ -3591,41 +3586,17 @@
    "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
    "tag": "Tools",
    "lab": "Google",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-14",
-   "title": "Preserving human understanding in the age of superintelligence",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "source": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real…",
    "tag": "Research",
-   "lab": "OpenAI",
-   "impact": 2,
-   "rough": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Is insurance the answer?",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/is-insurance-the-answer",
-   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-   "tag": "Research",
-   "lab": "OpenAI",
-   "impact": 2,
-   "rough": true
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-   "tag": "Tools",
-   "lab": "OpenAI",
-   "impact": 2,
-   "rough": true
+   "lab": "NVIDIA",
+   "impact": 2
   },
   {
    "date": "2026-12-14",
@@ -3649,14 +3620,43 @@
   },
   {
    "date": "2026-12-14",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "tag": "Research",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Is insurance the answer?",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "tag": "Research",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "tag": "Tools",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-14",
    "title": "We might be easier to clone than we think",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
    "tag": "Products",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-14",
@@ -3666,8 +3666,7 @@
    "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The…",
    "tag": "Research",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-13",
