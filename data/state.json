@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-16",
- "lastRefresh": "2026-12-16T21:38:17.901Z",
+ "asOf": "2026-12-17",
+ "lastRefresh": "2026-12-17T02:03:07.212Z",
  "log": [
   {
    "at": "2026-12-16T21:30:26.041Z",
@@ -13,6 +13,10 @@
   {
    "at": "2026-12-16T21:38:17.901Z",
    "summary": "14 updates: News: Google announces Gemini Live 1 and Gemini Live Duplex 1; New release: Gemini Live 1 and Gemini Live Duplex 1; News: Google unveils Gemini Titanium for cybersecurity defense; New release: Gemini Titanium"
+  },
+  {
+   "at": "2026-12-17T02:03:07.212Z",
+   "summary": "30 updates: Price: GPT-6 Luna $undefined/$0.5 → $0.1/$0.5; Price: Grok 4.7 $undefined/$6 → $2/$6; Price: DeepSeek V4.1 Flash 1017 $undefined/$0.7 → $0.045/$0.25; Price: Qwen4-Max $1.5/$4.5 → $1.425/$4.275"
   }
  ],
  "models": [
@@ -20,37 +24,49 @@
    "name": "Claude Opus 4.6",
    "lab": "Anthropic",
    "date": "2026-02-05",
-   "eci": 156.2
+   "eci": 156.2,
+   "priceIn": 5,
+   "priceOut": 25
   },
   {
    "name": "Claude Opus 4.7",
    "lab": "Anthropic",
    "date": "2026-04-16",
-   "eci": 157.3
+   "eci": 157.3,
+   "priceIn": 5,
+   "priceOut": 25
   },
   {
    "name": "Claude Opus 4.8",
    "lab": "Anthropic",
    "date": "2026-05-28",
-   "eci": 159.7
+   "eci": 159.7,
+   "priceIn": 5,
+   "priceOut": 25
   },
   {
    "name": "Claude Fable 5",
    "lab": "Anthropic",
    "date": "2026-06-09",
-   "eci": 163.7
+   "eci": 163.7,
+   "priceIn": 10,
+   "priceOut": 50
   },
   {
    "name": "Claude Opus 5",
    "lab": "Anthropic",
    "date": "2026-07-24",
-   "eci": 164.2
+   "eci": 164.2,
+   "priceIn": 5,
+   "priceOut": 25
   },
   {
    "name": "Claude Sonnet 5.5",
    "lab": "Anthropic",
    "date": "2026-09-28",
-   "eci": 165.7
+   "eci": 165.7,
+   "priceIn": 2,
+   "priceOut": 10
   },
   {
    "name": "Claude Fable 5.2",
@@ -64,38 +80,49 @@
    "name": "GPT-5.2 Pro",
    "lab": "OpenAI",
    "date": "2025-12-11",
-   "eci": 157.3
+   "eci": 157.3,
+   "priceIn": 21,
+   "priceOut": 168
   },
   {
    "name": "GPT-5.4 Pro",
    "lab": "OpenAI",
    "date": "2026-03-05",
-   "eci": 160.2
+   "eci": 160.2,
+   "priceIn": 30,
+   "priceOut": 180
   },
   {
    "name": "GPT-5.5 Pro",
    "lab": "OpenAI",
    "date": "2026-04-23",
-   "eci": 162.7
+   "eci": 162.7,
+   "priceIn": 30,
+   "priceOut": 180
   },
   {
    "name": "GPT-5.6 Sol",
    "lab": "OpenAI",
    "date": "2026-07-09",
-   "eci": 162.8
+   "eci": 162.8,
+   "priceIn": 5,
+   "priceOut": 30
   },
   {
    "name": "GPT-6 Sol",
    "lab": "OpenAI",
    "date": "2026-09-22",
-   "eci": 163.3
+   "eci": 163.3,
+   "priceIn": 2,
+   "priceOut": 10
   },
   {
    "name": "GPT-6 Luna",
    "lab": "OpenAI",
    "date": "2026-09-22",
    "eci": 156.7,
-   "priceOut": 0.5
+   "priceOut": 0.5,
+   "priceIn": 0.1
   },
   {
    "name": "GPT-6.2 Astra",
@@ -117,19 +144,25 @@
    "name": "Gemini 3.1 Pro",
    "lab": "Google",
    "date": "2026-02-19",
-   "eci": 156.1
+   "eci": 156.1,
+   "priceIn": 2,
+   "priceOut": 12
   },
   {
    "name": "Gemini 3.8 Flash",
    "lab": "Google",
    "date": "2026-09-02",
-   "eci": 158.6
+   "eci": 158.6,
+   "priceIn": 0.825,
+   "priceOut": 4.125
   },
   {
    "name": "Gemini 4 Argon",
    "lab": "Google",
    "date": "2026-10-13",
-   "eci": 166.1
+   "eci": 166.1,
+   "priceIn": 4,
+   "priceOut": 20
   },
   {
    "name": "Gemini 4 Carbon",
@@ -157,13 +190,17 @@
    "name": "Muse Spark 1.3",
    "lab": "Meta",
    "date": "2026-09-02",
-   "eci": 158.2
+   "eci": 158.2,
+   "priceIn": 1.25,
+   "priceOut": 4.25
   },
   {
    "name": "Muse Wonder",
    "lab": "Meta",
    "date": "2026-10-12",
-   "eci": 161.3
+   "eci": 161.3,
+   "priceIn": 4,
+   "priceOut": 20
   },
   {
    "name": "Muse Ember 1.1",
@@ -177,28 +214,35 @@
    "name": "Grok 4.6",
    "lab": "xAI",
    "date": "2026-08-12",
-   "eci": 157.7
+   "eci": 157.7,
+   "priceIn": 2,
+   "priceOut": 6
   },
   {
    "name": "Grok 4.7",
    "lab": "xAI",
    "date": "2026-09-21",
    "eci": 156.5,
-   "priceOut": 6
+   "priceOut": 6,
+   "priceIn": 2
   },
   {
    "name": "DeepSeek V4 Pro 0813",
    "lab": "DeepSeek",
    "date": "2026-08-13",
    "eci": 155.9,
-   "open": true
+   "open": true,
+   "priceIn": 1.32,
+   "priceOut": 3.96
   },
   {
    "name": "DeepSeek V4.1 Flash",
    "lab": "DeepSeek",
    "date": "2026-09-09",
    "eci": 156.8,
-   "open": true
+   "open": true,
+   "priceIn": 0.05,
+   "priceOut": 0.48
   },
   {
    "name": "DeepSeek V4.1 Flash 1017",
@@ -206,7 +250,8 @@
    "date": "2026-10-17",
    "eci": 158.9,
    "open": true,
-   "priceOut": 0.7
+   "priceOut": 0.25,
+   "priceIn": 0.045
   },
   {
    "name": "Qwen 3.6 Max (Preview)",
@@ -225,8 +270,8 @@
    "lab": "Alibaba",
    "date": "2026-11-16",
    "eci": 159.8,
-   "priceIn": 1.5,
-   "priceOut": 4.5
+   "priceIn": 1.425,
+   "priceOut": 4.275
   },
   {
    "name": "Kimi K3",
@@ -263,31 +308,41 @@
    "lab": "Amazon",
    "date": "2026-12-01",
    "eci": 157.7,
-   "open": true
+   "open": true,
+   "priceIn": 1,
+   "priceOut": 3
   },
   {
    "name": "Claude Fable 5.1",
    "lab": "Anthropic",
    "date": "2026-09-01",
-   "eci": 166.1
+   "eci": 166.1,
+   "priceIn": 10,
+   "priceOut": 50
   },
   {
    "name": "Claude Opus 5.5",
    "lab": "Anthropic",
    "date": "2026-09-22",
-   "eci": 167.9
+   "eci": 167.9,
+   "priceIn": 4,
+   "priceOut": 20
   },
   {
    "name": "GPT-6 Astra",
    "lab": "OpenAI",
    "date": "2026-09-03",
-   "eci": 168.7
+   "eci": 168.7,
+   "priceIn": 10,
+   "priceOut": 50
   },
   {
    "name": "GPT-6.1 Sol",
    "lab": "OpenAI",
    "date": "2026-09-29",
-   "eci": 168
+   "eci": 168,
+   "priceIn": 2,
+   "priceOut": 10
   },
   {
    "name": "Gemini 4 Hydrogen",
@@ -301,7 +356,9 @@
    "name": "Gemini 3.5 Flash",
    "lab": "Google",
    "date": "2026-05-19",
-   "eci": 155.3
+   "eci": 155.3,
+   "priceIn": 1.5,
+   "priceOut": 9
   },
   {
    "name": "Grok 4.3 Beta",
@@ -321,14 +378,18 @@
    "lab": "Moonshot",
    "date": "2026-01-27",
    "eci": 148.8,
-   "open": true
+   "open": true,
+   "priceIn": 0.5,
+   "priceOut": 2.5
   },
   {
    "name": "Inkling 2 Small",
    "lab": "Thinking Machines",
    "date": "2026-11-05",
    "eci": 158.9,
-   "open": true
+   "open": true,
+   "priceIn": 0.15,
+   "priceOut": 0.5
   },
   {
    "name": "GPT-6.3 Astra",
@@ -350,7 +411,9 @@
    "lab": "Mistral",
    "date": "2026-10-06",
    "eci": 153,
-   "open": true
+   "open": true,
+   "priceIn": 0.7,
+   "priceOut": 2.1
   },
   {
    "name": "Beam 1.0",
@@ -383,14 +446,14 @@
     "score": 63.2
    },
    {
-    "model": "GPT-6 Astra",
-    "lab": "OpenAI",
-    "score": 60.6
-   },
-   {
     "model": "GPT-6.2 Sol",
     "lab": "OpenAI",
     "score": 56.5
+   },
+   {
+    "model": "GPT-6.1 Sol",
+    "lab": "OpenAI",
+    "score": 53.6
    },
    {
     "model": "Claude Opus 5.5",
@@ -398,9 +461,29 @@
     "score": 53.2
    },
    {
+    "model": "Gemini 4 Argon",
+    "lab": "Google",
+    "score": 53.2
+   },
+   {
     "model": "Gemini 4 Hydrogen",
     "lab": "Google",
     "score": 53.2
+   },
+   {
+    "model": "GPT-6.1 Terra",
+    "lab": "OpenAI",
+    "score": 35.7
+   },
+   {
+    "model": "Muse Wonder",
+    "lab": "Meta",
+    "score": 34.4
+   },
+   {
+    "model": "Gemini 3.8 Flash",
+    "lab": "Google",
+    "score": 34.2
    }
   ],
   "arc": [
@@ -415,13 +498,13 @@
     "score": 95
    },
    {
-    "model": "Gemini 4 Carbon",
-    "lab": "Google",
+    "model": "GPT-6.1 Sol",
+    "lab": "OpenAI",
     "score": 94.2
    },
    {
-    "model": "GPT-6.1 Sol",
-    "lab": "OpenAI",
+    "model": "Gemini 4 Carbon",
+    "lab": "Google",
     "score": 94.2
    },
    {
@@ -433,18 +516,53 @@
     "model": "Gemini 4 Neon",
     "lab": "Google",
     "score": 93.8
+   },
+   {
+    "model": "Claude Opus 5.5",
+    "lab": "Anthropic",
+    "score": 93.3
+   },
+   {
+    "model": "GPT-5.6 Sol",
+    "lab": "OpenAI",
+    "score": 92.5
+   },
+   {
+    "model": "Gemini 4 Hydrogen",
+    "lab": "Google",
+    "score": 92.5
+   },
+   {
+    "model": "Gemini 4 Argon",
+    "lab": "Google",
+    "score": 91.3
+   },
+   {
+    "model": "Claude Opus 5",
+    "lab": "Anthropic",
+    "score": 90.4
+   },
+   {
+    "model": "Claude Fable 5.1",
+    "lab": "Anthropic",
+    "score": 90
    }
   ],
   "gpqa": [
+   {
+    "model": "Gemini 4 Hydrogen",
+    "lab": "Google",
+    "score": 96.8
+   },
    {
     "model": "GPT-6.2 Astra",
     "lab": "OpenAI",
     "score": 96.8
    },
    {
-    "model": "Gemini 4 Hydrogen",
-    "lab": "Google",
-    "score": 96.8
+    "model": "GPT-6.3 Astra",
+    "lab": "OpenAI",
+    "score": 96.5
    },
    {
     "model": "Gemini 4 Carbon",
@@ -452,9 +570,9 @@
     "score": 96.5
    },
    {
-    "model": "GPT-6.3 Astra",
-    "lab": "OpenAI",
-    "score": 96.5
+    "model": "Gemini 4 Argon",
+    "lab": "Google",
+    "score": 96.4
    },
    {
     "model": "Gemini 4 Neon",
@@ -472,9 +590,24 @@
     "score": 96
    },
    {
+    "model": "GPT-6 Astra",
+    "lab": "OpenAI",
+    "score": 95.8
+   },
+   {
     "model": "Claude Sonnet 5.5",
     "lab": "Anthropic",
     "score": 95.6
+   },
+   {
+    "model": "GPT-6.1 Sol",
+    "lab": "OpenAI",
+    "score": 95.4
+   },
+   {
+    "model": "Gemini 3.8 Flash",
+    "lab": "Google",
+    "score": 95.4
    }
   ]
  },
@@ -796,6 +929,46 @@
     "tier": "server",
     "goodAt": "The highest-scoring downloadable model, but it needs data-center hardware.",
     "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+   },
+   {
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "lab": "DeepSeek",
+    "date": "2026-12-12",
+    "license": "mit",
+    "params": "763B",
+    "active": "",
+    "memGB": 458.9,
+    "memEstimated": true,
+    "tier": "server",
+    "goodAt": "A new open model from DeepSeek.",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+   },
+   {
+    "name": "Inkling-2-Small",
+    "lab": "Thinking Machines",
+    "date": "2026-11-04",
+    "license": "apache-2.0",
+    "params": "594B",
+    "active": "",
+    "memGB": 357.4,
+    "memEstimated": true,
+    "tier": "server",
+    "goodAt": "A new open model from Thinking Machines.",
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+    "eci": 158.8
+   },
+   {
+    "name": "Molmo3-8B",
+    "lab": "Ai2",
+    "date": "2026-12-02",
+    "license": "apache-2.0",
+    "params": "9B",
+    "active": "",
+    "memGB": 6.2,
+    "memEstimated": true,
+    "tier": "laptop16",
+    "goodAt": "A new open model from Ai2.",
+    "url": "https://huggingface.co/allenai/Molmo3-8B"
    }
   ],
   "apps": [
@@ -2473,6 +2646,17 @@
  ],
  "news": [
   {
+   "date": "2026-12-17",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "tag": "Products",
+   "lab": "Meta",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-16",
    "title": "Google unveils Gemini Titanium for cybersecurity defense",
    "source": "Google DeepMind",
@@ -2564,6 +2748,17 @@
   },
   {
    "date": "2026-12-16",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "tag": "Models",
+   "lab": "Google",
+   "impact": 2,
+   "rough": true
+  },
+  {
+   "date": "2026-12-16",
    "title": "The best AI finished only 48% of tasks in a new factory-robot test",
    "source": "Koodla",
    "url": "https://koodla.co/en/feed/robodeploy-0-robot-ai-benchmark",
@@ -2581,6 +2776,94 @@
    "tag": "Tools",
    "lab": "Hugging Face",
    "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+   "tag": "Products",
+   "lab": "Meta",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks.…",
+   "tag": "Tools",
+   "lab": "OpenAI",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to…",
+   "tag": "Products",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance.",
+   "tag": "Products",
+   "lab": "OpenAI",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "AI shopping is glitchy, messy, and maybe great for business",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own…",
+   "tag": "Products",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "tag": "Research",
+   "lab": "Google",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-16",
+   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+   "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+   "tag": "Tools",
+   "lab": "OpenAI",
+   "impact": 1,
+   "rough": true
   },
   {
    "date": "2026-12-15",
@@ -2631,6 +2914,116 @@
    "tag": "Research",
    "lab": "OpenAI",
    "impact": 2
+  },
+  {
+   "date": "2026-12-15",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "summary": "",
+   "tag": "Science",
+   "lab": "Google",
+   "impact": 2,
+   "rough": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Gemini’s computer use is now free on Mac",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+   "tag": "Products",
+   "lab": "Google",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.",
+   "tag": "Tools",
+   "lab": "Google",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "AI is getting smarter — and better at hiding what it’s up to",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety…",
+   "tag": "Research",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "AI taught robots to think. Now they need to learn to move.",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.",
+   "tag": "Robotics",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+   "tag": "Open models",
+   "lab": "NVIDIA",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+   "tag": "Robotics",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-15",
+   "title": "AI agents are running into a busywork problem",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1,
+   "rough": true
   },
   {
    "date": "2026-12-14",
