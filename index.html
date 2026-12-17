@@ -49,6 +49,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 .logo i{flex:none}
 .navnews{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--mut);font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
 .navnews:hover,.newsmode .navnews{color:var(--ink);background:var(--glass2);border-color:var(--line2)}
+.navnews svg{flex:none}
 .navnews .nd{width:6px;height:6px;border-radius:50%;background:var(--lead);box-shadow:0 0 10px var(--lead)}
 @media(max-width:480px){#refresh span{display:none}#refresh{padding:0 14px}.logo{font-size:0;gap:0}.navnews{margin-left:4px}}
 .tonews{display:inline-block;padding:0;margin-top:12px;font-size:15px;font-weight:600;color:var(--mut);text-decoration:none}
@@ -62,7 +63,9 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 .ntop .art:first-child{grid-row:span 2}
 .ntop .art:first-child h3{font-size:clamp(26px,3vw,36px)}
 .ntop .art:first-child p{font-size:17px}
-.nday{margin-top:44px;padding:0}
+.nmore{font-size:22px;letter-spacing:-.02em;margin:48px 0 8px}
+details.nday{margin:0;padding:0}
+details.nday .ngrid{margin:4px 0 24px}
 .newsmode .links a.on{background:none;color:var(--mut)}
 .nday h2{font-size:22px;letter-spacing:-.02em;margin-bottom:16px;display:flex;align-items:baseline;gap:12px}
 .nday h2 small{font-size:14px;font-weight:500;color:var(--dim);letter-spacing:0}
@@ -238,6 +241,7 @@ details.yr .feed li:last-child{border-bottom:0}
 .small{font-size:13px;color:var(--dim);margin-top:10px}
 #scatter{width:100%;height:360px;display:block;margin-top:12px}
 .chartcard{padding:clamp(16px,2.4vw,28px)}
+svg,.lanes,.dot{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .chart{width:100%;height:clamp(260px,38vw,400px);display:block;margin-top:14px;touch-action:pan-y}
 .chart.short{height:clamp(220px,28vw,300px)}
 .ctrl{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
@@ -339,7 +343,7 @@ footer a{color:var(--mut)}
 <body>
 <nav>
   <div class="wrap">
-    <a class="logo" href="#top"><i></i>Frontier</a><button type="button" class="navnews" id="navnews" data-view="news"><span class="nd"></span>AI News</button>
+    <a class="logo" href="#top"><i></i>Frontier</a><button type="button" class="navnews" id="navnews"><span class="nd"></span>AI News</button>
     <div class="links">
       <a href="#progress">Progress</a><a href="#race">The race</a><a href="#week">This week</a><a href="#picks">Which AI?</a><a href="#tests">Tests &amp; prices</a><a href="#autonomy">Autonomy</a><a href="#local">Run it yourself</a><a href="#ask">Ask Claude</a>
     </div>
@@ -429,10 +433,10 @@ footer a{color:var(--mut)}
   <section id="autonomy">
     <div class="shead rv">
       <div><div class="kick">Autonomy</div><h2>How long can AI work on its own?</h2></div>
-      <p>The length of tasks, measured in how long they take a skilled person, that AI can complete by itself. From METR.</p>
+      <p>How big a job AI can finish by itself, measured by how long the same job would take a skilled person.</p>
     </div>
     <div class="card rv chartcard">
-      <div class="ctrl"><div class="tabs" id="mrel" role="tablist" aria-label="Reliability"><button type="button" class="tab" role="tab" data-m="h50" aria-selected="true">Succeeds half the time</button><button type="button" class="tab" role="tab" data-m="h80" aria-selected="false">Succeeds 80% of the time</button></div></div>
+      <div class="ctrl"><div class="tabs" id="mrel" role="tablist" aria-label="Reliability"><button type="button" class="tab" role="tab" data-m="h50" aria-selected="true">Gets it right half the time</button><button type="button" class="tab" role="tab" data-m="h80" aria-selected="false">Gets it right 8 in 10 times</button></div></div>
       <svg id="metrc" class="chart" role="img" aria-label="Chart of AI task length over time on a log scale"></svg>
       <p class="csum" id="metrsum"></p>
       <details class="cmore"><summary>What this measures, and what it doesn't</summary><p>METR gives AI agents software, research and cybersecurity tasks with clear pass/fail checks, timed against skilled professionals. The horizon is the task length at which the AI succeeds half (or 80%) of the time. It is not how long an AI can run unsupervised, and messy real-world work is usually harder than these tests. The axis doubles at each step, so a straight line means steady doubling. Data: <a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/" target="_blank" rel="noopener">METR</a>, via <a href="https://epoch.ai/benchmarks" target="_blank" rel="noopener">Epoch AI</a>.</p></details>
@@ -488,7 +492,7 @@ footer a{color:var(--mut)}
 
 <footer class="wrap">
   <div class="cols">
-    <div><b style="color:var(--ink)">Where the numbers come from</b><p style="margin-top:8px">Scores: <a href="https://epoch.ai/benchmarks">Epoch AI Benchmarking Hub</a> (Capabilities Index, ARC-AGI-2, GPQA Diamond) and <a href="https://labs.scale.com/leaderboard/hle-diamond">Scale SEAL HLE-Diamond</a>. Releases and prices: each lab's own announcements. News and new releases are gathered automatically from the labs' blogs and tech news sites every 30 minutes and summarized by AI, so they can contain mistakes; each links its source.</p></div>
+    <div><b style="color:var(--ink)">Where the numbers come from</b><p style="margin-top:8px">Scores: <a href="https://epoch.ai/benchmarks">Epoch AI Benchmarking Hub</a> (Capabilities Index, ARC-AGI-2, SWE-bench, FrontierMath, GPQA Diamond, METR time horizons) and <a href="https://labs.scale.com/leaderboard/hle-diamond">Scale SEAL HLE-Diamond</a>. Prices: <a href="https://openrouter.ai/models">OpenRouter</a>. Downloadable models: <a href="https://huggingface.co/models">Hugging Face</a>. News and new releases are gathered automatically from the labs' blogs and tech news sites every 15 minutes and summarized by AI, so they can contain mistakes; each links its source.</p></div>
     <div id="log"></div>
   </div>
 </footer>
@@ -520,7 +524,10 @@ const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:null;
 const money=v=>v<1?"$"+(+v).toFixed(2):"$"+(+v).toLocaleString();
 const tip=$("tip");
 const showTip=(h,x,y)=>{tip.innerHTML=h;tip.style.display="block";const w=tip.offsetWidth,t=tip.offsetHeight;tip.style.left=Math.min(innerWidth-w-8,Math.max(8,x+14))+"px";tip.style.top=(y-t-14<8?y+18:y-t-14)+"px"};
-const hideTip=()=>{tip.style.display="none"};
+const hideTip=()=>{tip.style.display="none";document.querySelectorAll(".hl").forEach(l=>l.style.display="none")};
+const leaveTip=e=>{if(e&&e.pointerType&&e.pointerType!=="mouse")return;hideTip()};
+document.addEventListener("pointerdown",e=>{if(tip.style.display==="block"&&!e.target.closest("svg,.dot"))hideTip()},true);
+addEventListener("scroll",()=>{if(tip.style.display==="block")hideTip()},{passive:true});
 
 let S=null,db=null,sample=null,bench="hle",tier="laptop16",newSet=new Set(),cur=null,playing=false,raf=0;
 
@@ -585,7 +592,7 @@ function setupRace(){
   $("marks").innerHTML=leadEvents(START,today()).map(ev=>`<i title="${esc(nm(ev.k))} takes the lead with ${esc(ev.m.name)}, ${esc(fD(ev.d))}" style="left:${((ev.d-START)/864e5/days*100).toFixed(2)}%;background:${cv(ev.k)}"></i>`).join("");
   $("lanes").querySelectorAll(".dot").forEach(d=>{const k=d.closest(".lane").dataset.k;
     const show=e=>{const m=bestAt(k,cur);if(!m)return;const r=d.getBoundingClientRect();showTip(`<span class="k" style="background:${cv(k)}"></span><b>${esc(m.name)}</b><br>${esc(nm(k))} · released ${esc(fD(pd(m.date)))}<br>Capability score <b>${m.eci.toFixed(1)}</b>${m.open?"<br>Free to download":""}`,e.clientX??r.right,e.clientY??r.top)};
-    d.addEventListener("pointerenter",show);d.addEventListener("pointerleave",hideTip);d.addEventListener("click",e=>{show(e);clearTimeout(d._t);d._t=setTimeout(hideTip,2600)});d.addEventListener("focus",show);d.addEventListener("blur",hideTip)});
+    d.addEventListener("pointerenter",show);d.addEventListener("pointerleave",leaveTip);d.addEventListener("click",show);d.addEventListener("focus",show);d.addEventListener("blur",hideTip)});
   drawRace(today());
 }
 function drawRace(d){
@@ -719,7 +726,7 @@ function drawScatter(){
   pts.forEach((p,i)=>{g+=`<circle data-i="${i}" cx="${X(p.priceOut)}" cy="${Y(p.eci)}" r="7" fill="${col(p.lab)}" stroke="#0b0b10" stroke-width="2" style="cursor:pointer"/>`});
   if(W>=280){const pl=[];for(const p of pts.filter(p=>lab.has(p.name))){const x=X(p.priceOut);let y=Y(p.eci)-12;const r=x>W*.6;while(pl.some(q=>Math.abs(q-y)<14))y+=14;pl.push(y);g+=`<text x="${r?x-10:x+10}" y="${y}" text-anchor="${r?"end":"start"}" font-size="12" font-weight="600" fill="#f4f4f6">${esc(p.name)}</text>`}}
   svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=g;
-  svg.querySelectorAll("circle").forEach(c=>{const p=pts[+c.dataset.i];c.addEventListener("pointerenter",e=>{c.setAttribute("r","9");showTip(`<span class="k" style="background:${col(p.lab)}"></span><b>${esc(p.name)}</b><br>${esc(labName(p.lab))}<br>Score <b>${p.eci.toFixed(1)}</b> · ${p.priceIn!=null?money(p.priceIn)+" in / ":""}${money(p.priceOut)} out per M tokens`,e.clientX,e.clientY)});c.addEventListener("pointerleave",()=>{c.setAttribute("r","7");hideTip()})});
+  svg.querySelectorAll("circle").forEach(c=>{const p=pts[+c.dataset.i];c.addEventListener("pointerenter",e=>{c.setAttribute("r","9");showTip(`<span class="k" style="background:${col(p.lab)}"></span><b>${esc(p.name)}</b><br>${esc(labName(p.lab))}<br>Score <b>${p.eci.toFixed(1)}</b> · ${p.priceIn!=null?money(p.priceIn)+" in / ":""}${money(p.priceOut)} out per M tokens`,e.clientX,e.clientY)});c.addEventListener("pointerleave",e=>{c.setAttribute("r","7");leaveTip(e)})});
 }
 
 /* ---------- local ---------- */
@@ -904,7 +911,7 @@ function hoverLayer(svg,m,W,H,pts,X,html){
   svg.insertAdjacentHTML("beforeend",`<line class="hl" x1="0" x2="0" y1="${m.t}" y2="${H-m.b}" stroke="rgba(255,255,255,.25)" stroke-dasharray="3 3" style="display:none"/><rect class="hov" x="${m.l}" y="${m.t}" width="${W-m.l-m.r}" height="${H-m.t-m.b}" fill="transparent"/>`);
   const r=svg.querySelector(".hov"),ln=svg.querySelector(".hl");
   const mv=e=>{const b=svg.getBoundingClientRect(),x=(e.clientX-b.left)*W/b.width;let best=null,bd=1e9;for(const p of pts){const dd=Math.abs(X(p.t)-x);if(dd<bd){bd=dd;best=p}}if(!best)return;ln.setAttribute("x1",X(best.t));ln.setAttribute("x2",X(best.t));ln.style.display="";showTip(html(best),e.clientX,e.clientY)};
-  r.addEventListener("pointermove",mv);r.addEventListener("pointerdown",mv);r.addEventListener("pointerleave",()=>{ln.style.display="none";hideTip()})}
+  r.addEventListener("pointermove",mv);r.addEventListener("pointerdown",mv);r.addEventListener("pointerleave",leaveTip)}
 
 /* ---------- How fast is AI advancing? ---------- */
 let hRange="all",hTrend=false;
@@ -974,9 +981,10 @@ function drawMetr(){
   if(all)g+=`<line x1="${X(x0)}" y1="${Y(2**all.f(x0/YR))}" x2="${X(ev[ev.length-1].t)}" y2="${Y(2**all.f(ev[ev.length-1].t/YR))}" stroke="#7cc4ff" stroke-width="1.5" stroke-dasharray="5 5" opacity=".7"/>`;
   const last=ev[ev.length-1];if(W>=420)g+=`<text x="${X(last.t)-8}" y="${Y(last.v)-10}" text-anchor="end" font-size="12" font-weight="600" fill="#f4f4f6">${esc(last.name)}</text>`;
   svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=g;
-  hoverLayer(svg,m,W,H,pts,X,p=>`<span class="k" style="background:${col(p.lab)}"></span><b>${esc(p.name)}</b><br>${esc(labName(p.lab))} · released ${esc(mo(new Date(p.t)))}<br>Tasks a skilled person needs <b>${fmtMin(p.v)}</b> for${mRel==="h50"&&p.lo?` <span class="mut">(likely ${fmtMin(p.lo)}–${fmtMin(p.hi)})</span>`:""}<br>${mRel==="h50"?"succeeds half the time":"succeeds 80% of the time"}`);
+  hoverLayer(svg,m,W,H,pts,X,p=>`<span class="k" style="background:${col(p.lab)}"></span><b>${esc(p.name)}</b><br>${esc(labName(p.lab))} · released ${esc(mo(new Date(p.t)))}<br>Can finish jobs that take a person <b>${fmtMin(p.v)}</b>${mRel==="h50"&&p.lo?` <span class="mut">(likely ${fmtMin(p.lo)}–${fmtMin(p.hi)})</span>`:""}<br>${mRel==="h50"?"Gets them right about half the time":"Gets them right 8 in 10 times"}`);
   const newest=pts.reduce((a,b)=>b.t>a.t?b:a);
-  $("metrsum").innerHTML=`The best AI METR has measured, <b>${esc(last.name)}</b>, can finish tasks that take a skilled person about <b>${fmtMin(last.v)}</b>, succeeding ${mRel==="h50"?"half":"80%"} of the time.`+(all?` That length has doubled about every <b>${Math.round(all.months)} months</b> since 2019${rec?`, and every <b>${Math.round(rec.months)} months</b> since 2024`:""}.`:"")+` <span class="mut">Latest measurements: ${esc(mo(new Date(newest.t)))}. Newer models haven't been measured yet.</span>`;
+  const then=atTime(ev,p=>p.v,last.t-2*YR),dm=rec||all;
+  $("metrsum").innerHTML=`The best AI tested so far, <b>${esc(last.name)}</b>, can take on a job that would keep a skilled person busy for about <b>${fmtMin(last.v)}</b>, and ${mRel==="h50"?"gets it right about <b>half the time</b>":"gets it right <b>8 times out of 10</b>"}.`+(then?` Two years earlier, the best AI could only handle jobs of about <b>${fmtMin(then)}</b>.`:"")+(dm?` The size of job AI can handle has been doubling about every <b>${Math.round(dm.months)} months</b> lately.`:"")+` <span class="mut">Tested by METR, an independent research group, mostly on coding and research tasks. Their newest results are from ${esc(fMY(new Date(newest.t)))}, so the latest models aren't included yet.</span>`;
 }
 $("mrel").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;mRel=b.dataset.m;$("mrel").querySelectorAll("[data-m]").forEach(x=>x.setAttribute("aria-selected",x===b));drawMetr()});
 
@@ -995,17 +1003,18 @@ function drawGap(){
   g+=`<text x="${X(now)-6}" y="${Y(vA(now))-8}" text-anchor="end" font-size="12" font-weight="600" fill="#f4f4f6">Best overall</text><text x="${X(now)-6}" y="${Y(vO(now))+16}" text-anchor="end" font-size="12" font-weight="600" fill="#86efac">Best downloadable</text>`;
   svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=g;
   const marks=[];for(let t=x0;t<=now;t+=YR/24)marks.push({t});marks.push({t:now});
-  hoverLayer(svg,m,W,H,marks,X,p=>{const a=fA.filter(x=>x.t<=p.t).pop(),o=fO.filter(x=>x.t<=p.t).pop();return `<b>${esc(mo(new Date(p.t)))}</b><br><span class="k" style="background:#f4f4f6"></span>Best overall: ${a?`${esc(a.name)} <b>${a.eci.toFixed(1)}</b>`:"–"}<br><span class="k" style="background:#86efac"></span>Best downloadable: ${o?`${esc(o.name)} <b>${o.eci.toFixed(1)}</b>`:"–"}`});
+  hoverLayer(svg,m,W,H,marks,X,p=>{const a=fA.filter(x=>x.t<=p.t).pop(),o=fO.filter(x=>x.t<=p.t).pop();return `<b>${esc(mo(new Date(p.t)))}</b><br><span class="k" style="background:#f4f4f6"></span>Best overall: ${a?esc(a.name):"–"}<br><span class="k" style="background:#86efac"></span>Best free: ${o?esc(o.name):"–"}${o?(()=>{const c=fA.find(x=>x.eci>=o.eci),n=c?Math.max(0,Math.round((p.t-c.t)/(YR/12))):null;return n==null?"":`<br>Free AI was <b>${n?n+(n===1?" month":" months")+" behind":"level with the best"}</b>`})():""}`});
   const o=fO[fO.length-1],caught=fA.find(p=>p.eci>=o.eci),lag=caught?Math.round((now-caught.t)/(YR/12)):null;
   const lagThen=(()=>{const t=now-YR,ov=vO(t),c=fA.find(p=>p.eci>=ov);return c?Math.round((t-c.t)/(YR/12)):null})();
-  $("gapsum").innerHTML=`The best free-to-download model, <b>${esc(o.name)}</b>, scores ${o.eci.toFixed(1)}: about where the best AI was <b>${lag} months ago</b>${lagThen!=null?` (a year ago the gap was ${lagThen} months)`:""}. Running it yourself needs a powerful computer; the list above shows what fits yours.`;
+  $("gapsum").innerHTML=`The best AI anyone can download for free, <b>${esc(o.name)}</b>, is about as capable as the best AI overall was <b>${lag} months ago</b>.`+(lagThen!=null?` A year ago, free AI was ${lagThen} months behind, so the gap is ${lag<lagThen-1?"shrinking":lag>lagThen+1?"growing":"holding steady"}.`:"")+` <span class="mut">Higher on the chart means more capable (Epoch AI's capability score, the same one used at the top of the page). The very best free models need a powerful computer; the list above shows what fits yours.</span>`;
 }
 let rsz;addEventListener("resize",()=>{clearTimeout(rsz);rsz=setTimeout(()=>{drawProgress();drawMetr();drawGap();drawScatter()},150)});
 
 /* ---------- news page ---------- */
 const NTAGS=["Models","Products","Open models","Science","Robotics","Research","Tools"];
 let ntag="all";
-const dayLabel=d=>{const t=today(),diff=Math.round((Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())-Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()))/864e5);return diff===0?"Today":diff===1?"Yesterday":d.toLocaleDateString(undefined,{weekday:"long",month:"short",day:"numeric"})};
+const notFuture=s=>{const t=iso(today());return s&&s>t?t:s};
+const dayLabel=d=>{const t=today();if(d>t)d=t;const diff=Math.round((Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())-Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()))/864e5);return diff===0?"Today":diff===1?"Yesterday":d.toLocaleDateString(undefined,{weekday:"long",month:"short",day:"numeric"})};
 const ago=iso=>{const m=(Date.now()-Date.parse(iso))/6e4;if(!(m>=0))return"";return m<2?"just now":m<60?Math.round(m)+" minutes ago":m<1440?Math.round(m/60)+(Math.round(m/60)===1?" hour ago":" hours ago"):Math.round(m/1440)+(Math.round(m/1440)===1?" day ago":" days ago")};
 function artCard(n,i,big){const u=safeUrl(n.url);const c=n.lab?col(n.lab):"var(--other)";return `<article class="card art" style="--c:${c}"><span class="halo"></span><div class="top"><span class="tg">${esc(n.tag||"News")}</span>${n.lab?`<span>${esc(labName(n.lab))}</span><span>·</span>`:""}<span>${esc(dayLabel(pd(n.date)))}</span>${big&&n.impact>=3?'<span class="big">Big story</span>':""}${n.status==="reported"?'<span class="rep" title="Based on reports, not an official announcement">Reported</span>':""}</div><h3>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n.title)}</a>`:esc(n.title)}</h3><p>${esc(n.summary||"")}</p>${n.why?`<p class="why"><b>Why it matters:</b> ${esc(n.why)}</p>`:""}<span class="src">Read at ${esc(n.source||"source")} →</span></article>`}
 function renderNewsPage(){
@@ -1023,20 +1032,28 @@ function renderNewsPage(){
   const topSet=new Set(top);
   $("ntop").innerHTML=top.map((n,i)=>artCard(n,i,true)).join("");
   $("ntop").style.display=top.length?"":"none";
-  const by={};list.filter(n=>!topSet.has(n)).forEach(n=>{(by[n.date]=by[n.date]||[]).push(n)});
-  $("ndays").innerHTML=Object.keys(by).sort().reverse().map(d=>{const rs=by[d].sort((a,b)=>(b.impact||1)-(a.impact||1));return `<section class="nday"><h2>${esc(dayLabel(pd(d)))}<small>${rs.length} ${rs.length===1?"story":"stories"}</small></h2><div class="ngrid">${rs.map((n,i)=>artCard(n,i,false)).join("")}</div></section>`}).join("");
+  const by={};list.filter(n=>!topSet.has(n)).forEach(n=>{const d=notFuture(n.date);(by[d]=by[d]||[]).push(n)});
+  const keys=Object.keys(by).sort().reverse();if(nopen===null)nopen=new Set();
+  const chev='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>';
+  $("ndays").innerHTML=`<h2 class="nmore">More stories</h2>`+keys.map(d=>{const rs=by[d].sort((a,b)=>(b.impact||1)-(a.impact||1));return `<details class="yr nday" data-d="${d}"${nopen.has(d)?" open":""}><summary><span class="y">${esc(dayLabel(pd(d)))}</span><span class="yc">${rs.length} ${rs.length===1?"story":"stories"}</span>${chev}</summary><div class="ngrid">${rs.map((n,i)=>artCard(n,i,false)).join("")}</div></details>`}).join("");
 }
+let nopen=null;
+$("ndays").addEventListener("toggle",e=>{const d=e.target.closest("details.nday");if(d&&nopen)d.open?nopen.add(d.dataset.d):nopen.delete(d.dataset.d)},true);
 $("ntabs").addEventListener("click",e=>{const b=e.target.closest("[data-n]");if(b){ntag=b.dataset.n;renderNewsPage()}});
 function setView(news,target){
   document.documentElement.classList.toggle("newsmode",news);$("newsview").hidden=!news;
+  $("navnews").innerHTML=news?'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Home':'<span class="nd"></span>AI News';
+  $("navnews").setAttribute("aria-label",news?"Back to home":"Open AI News");
   if(news){renderNewsPage();scrollTo({top:0,behavior:"instant"});document.title="AI News · Frontier"}
-  else{document.title="Frontier AI tracker";const t=target&&document.getElementById(target);requestAnimationFrame(()=>t?t.scrollIntoView():scrollTo({top:0,behavior:"instant"}))}
+  else{document.title="Frontier AI tracker";const t=target&&document.getElementById(target);requestAnimationFrame(()=>{if(S){drawProgress();drawMetr();drawGap();drawScatter()}t?t.scrollIntoView():scrollTo({top:0,behavior:"instant"})})}
   try{history.replaceState(null,"",news?"#news":(target?"#"+target:location.pathname+location.search))}catch(e){}
 }
 function route(){if(location.hash==="#news")setView(true)}
 addEventListener("hashchange",()=>{const n=location.hash==="#news";if(n!==document.documentElement.classList.contains("newsmode"))setView(n,n?null:location.hash.slice(1))});
 document.querySelectorAll("[data-view=news]").forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();setView(true)});
+$("navnews").onclick=e=>{e.preventDefault();e.stopPropagation();setView(!document.documentElement.classList.contains("newsmode"))};
 addEventListener("click",e=>{
+  if(e.target.closest("#navnews")){e.preventDefault();e.stopPropagation();setView(!document.documentElement.classList.contains("newsmode"));return}
   const v=e.target.closest("[data-view=news]");if(v){e.preventDefault();setView(true);return}
   const a=e.target.closest('a[href^="#"]');if(!a)return;const h=a.getAttribute("href").slice(1);
   if(h==="news"){e.preventDefault();setView(true)}else if(document.documentElement.classList.contains("newsmode")){e.preventDefault();setView(false,h||"top")}

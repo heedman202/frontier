@@ -11,7 +11,10 @@ const FEEDS = new URL("scripts/feeds.json", root);
 const EPOCH_CSV = "https://epoch.ai/data/eci_scores.csv";
 const UA = "Mozilla/5.0 (compatible; FrontierTracker/1.0)";
 const NOW = new Date();
-const TODAY = NOW.toISOString().slice(0, 10);
+// Dates follow Mountain Time (the site owner's zone), so a story from 8pm on the 16th isn't filed under the 17th.
+const TZ = "America/Denver";
+const mtDate = d => new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+const TODAY = mtDate(NOW);
 const TAGS = ["Models", "Products", "Open models", "Science", "Robotics", "Research", "Tools"];
 const log = (...a) => console.log("[update]", ...a);
 // Never hang a run: give up after 6 minutes and keep the last good data.
@@ -34,6 +37,7 @@ const tag = (xml, name) => { const m = xml.match(new RegExp(`<${name}(?:\\s[^>]*
 const isoDate = v => { const d = new Date(v); return isNaN(d) ? null : d.toISOString().slice(0, 10); };
 const lc = s => String(s || "").toLowerCase().trim();
 const clip = (s, n) => { s = String(s || "").trim(); return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : s; };
+const newsDate = v => { const d = new Date(v); if (isNaN(d)) return null; const s = mtDate(d); return s > TODAY ? TODAY : s; };
 const daysAgo = n => new Date(NOW - n * 864e5).toISOString().slice(0, 10);
 
 function parseFeed(xml) {
@@ -41,7 +45,7 @@ function parseFeed(xml) {
   return blocks.map(b => {
     let link = text(tag(b, "link"));
     if (!link) { const m = b.match(/<link[^>]*href="([^"]+)"[^>]*\/?>/i); link = m ? decode(m[1]) : ""; }
-    const date = isoDate(text(tag(b, "pubDate")) || text(tag(b, "published")) || text(tag(b, "updated")) || text(tag(b, "dc:date")));
+    const date = newsDate(text(tag(b, "pubDate")) || text(tag(b, "published")) || text(tag(b, "updated")) || text(tag(b, "dc:date")));
     return { title: text(tag(b, "title")), url: link, date, desc: clip(text(tag(b, "description")) || text(tag(b, "summary")) || text(tag(b, "content")), 400) };
   }).filter(x => x.title && /^https?:\/\//.test(x.url) && x.date);
 }
@@ -355,6 +359,7 @@ Never invent facts, numbers or names.`;
     }
   }
 }
+for (const n of S.news) if (n.date > TODAY) n.date = TODAY;
 S.news.sort((a, b) => b.date.localeCompare(a.date) || (b.impact || 1) - (a.impact || 1));
 S.news = S.news.slice(0, 150);
 S.releases.sort((a, b) => b.date.localeCompare(a.date));
