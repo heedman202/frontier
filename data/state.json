@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T16:04:12.537Z",
+ "lastRefresh": "2026-12-17T16:34:55.442Z",
  "log": [
-  {
-   "at": "2026-12-17T04:18:06.571Z",
-   "summary": "10 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98; News: Deutsche Telekom builds real-time AI translation into phone calls using OpenAI models; News: Brex tests OpenAI Daybreak for application security reviews; News: Hugging Face releases new tabular foundation models"
-  },
   {
    "at": "2026-12-17T04:33:06.343Z",
    "summary": "2 updates: Local model: Granite Docling v2 2B (phone); News: The free Gemini Agent begins rolling out in Gemini app today"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T16:04:12.537Z",
    "summary": "2 updates: Price: DeepSeek V4.1 Flash 1017 $0.1/$0.4 → $0.045/$0.25; News: Frontier labs aren’t opening up AI chatbots for user safety testing"
+  },
+  {
+   "at": "2026-12-17T16:34:55.442Z",
+   "summary": "3 updates: News: A look back at AI developments in 2026; News: AI uncovers 1593 Shakespeare court document; News: Hugging Face introduces SmolSwarm for collaborative learning"
   }
  ],
  "models": [
@@ -3237,6 +3237,28 @@
   },
   {
    "date": "2026-12-17",
+   "title": "A look back at AI developments in 2026",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "summary": "A retrospective highlights how AI was used throughout 2026 for major cyberattacks, solving mathematical problems, and self-improvement, while power remained concentrated among top countries and companies.",
+   "tag": "Research",
+   "lab": "",
+   "impact": 2,
+   "why": "It provides a broad overview of how AI capabilities evolved and were applied across major sectors during the year."
+  },
+  {
+   "date": "2026-12-17",
+   "title": "AI uncovers 1593 Shakespeare court document",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+   "summary": "Researchers used Claude and GPT to search thousands of lines of historical handwriting, discovering a previously unknown 1593 court document concerning William Shakespeare.",
+   "tag": "Science",
+   "lab": "",
+   "impact": 2,
+   "why": "It demonstrates how AI can drastically accelerate historical research by analyzing complex archival text."
+  },
+  {
+   "date": "2026-12-17",
    "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
    "source": "The Decoder",
    "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
@@ -3576,6 +3598,16 @@
    "summary": "Higgsfield shared insights into the video generation technology driving its startup's growth in the competitive AI video market.",
    "tag": "Products",
    "lab": "Higgsfield",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Hugging Face introduces SmolSwarm for collaborative learning",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "summary": "Hugging Face has released SmolSwarm, a technique enabling AI models to learn to collaborate through self-distillation.",
+   "tag": "Research",
+   "lab": "Hugging Face",
    "impact": 1
   },
   {
