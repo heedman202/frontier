@@ -7,13 +7,17 @@ A free, self-updating website that tracks the AI race:
 - AI you can run on your own computer
 - a daily AI News page, ranked by importance
 
-Every 30 minutes, a scheduled GitHub job updates the data:
-1. It downloads Epoch AI's capability scores (https://epoch.ai/data/eci_scores.csv).
-2. It reads the news feeds listed in `scripts/feeds.json`: the labs' blogs and tech news sites.
-3. It asks a free AI to write plain-English summaries, label topics, rank importance and drop politics.
-4. It saves the results to `data/state.json`. The website reads that file.
+Every 15 minutes, a GitHub job updates the data. It runs in a loop and restarts itself, because GitHub's own timer often skips runs. Each round:
+1. **Capability scores:** downloads Epoch AI's index, with uncertainty ranges (https://epoch.ai/data/eci_scores.csv).
+2. **Test results:**
+   - Humanity's Last Exam (Diamond) from Scale SEAL.
+   - ARC-AGI-2, GPQA Diamond, SWE-bench Verified, FrontierMath and METR's task horizons from Epoch AI's benchmark data (https://epoch.ai/data/benchmark_data.zip, CC BY).
+3. **Prices:** reads current API prices from OpenRouter's public model list.
+4. **Local models:** looks for new open models from major labs on Hugging Face, and estimates the memory each one needs.
+5. **News:** reads the feeds in `scripts/feeds.json`. Gemini (free plan) writes plain-English summaries, explains why a story matters, marks rumors as "Reported", ranks importance and drops politics and duplicates.
+6. **Safety check:** `scripts/validate.mjs` checks the new data and throws it away if anything looks broken, so the site keeps the last good version.
 
-Without an AI key, step 3 falls back to simple keyword rules. That works, but filtering and summaries are rougher.
+If a source is down, that step is skipped and its last good data stays. Without an AI key, news falls back to simple keyword rules, and new local models wait until the AI is available.
 
 ## One-time setup (about 10 minutes, all free)
 
@@ -38,14 +42,13 @@ Without an AI key, step 3 falls back to simple keyword rules. That works, but fi
    - Never put keys in the files themselves. Secrets stay private, even in a public repository.
 
 6. **Start the first update:** go to **Actions → Update data → Run workflow**.
-   - After that it runs by itself every 30 minutes.
-   - GitHub can start scheduled runs a few minutes late.
+   - After that it keeps itself running, updating every 15 minutes.
 
 ## Good to know
 
-- **Free limits:** Google's and Groq's free plans have daily limits. Each update uses one AI request, and only when there are new articles, so 48 updates a day stays well within them. On the free plans, providers may use what you send to improve their models. That's fine here, since it's all public news.
+- **Free limits:** Google's and Groq's free plans have daily limits. Each update uses one AI request, and only when there are new articles, so 96 updates a day stays well within them. On the free plans, providers may use what you send to improve their models. That's fine here, since it's all public news.
 - **Changing the AI model:** if Google renames or retires its model, open **Settings → Secrets and variables → Actions → Variables** and set `GEMINI_MODEL` to a current model name. Groq uses `GROQ_MODEL` the same way.
 - **Adding or removing news sources:** edit `scripts/feeds.json`.
 - **Installing as an app:** visitors can install the site from the browser's install button or menu: "Install" in Chrome or Edge, "Add to Home Screen" on phones.
 - **Running an update on your own computer:** `node scripts/update.mjs` (Node 20 or newer).
-- **Not included yet:** the "Ask Claude" box and the benchmark-test updates from the Claude version. The current HLE, ARC-AGI-2 and GPQA results are kept as they are.
+- **Not included:** the "Ask Claude" chat box from the Claude version.
