@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T20:04:56.638Z",
+ "lastRefresh": "2026-12-17T20:34:56.919Z",
  "log": [
-  {
-   "at": "2026-12-17T12:49:13.050Z",
-   "summary": "1 updates: News: GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption"
-  },
   {
    "at": "2026-12-17T13:49:13.018Z",
    "summary": "1 updates: News: Who’s responsible for what an AI agent does with your money? No one’s sure"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T20:04:56.638Z",
    "summary": "1 updates: News: Claude's new Quick Write feature lets you dictate into almost any desktop app"
+  },
+  {
+   "at": "2026-12-17T20:34:56.919Z",
+   "summary": "1 updates: News: Hugging Face updates Molmo 3 integration for vLLM"
   }
  ],
  "models": [
@@ -3481,6 +3481,16 @@
    "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say.",
    "tag": "Products",
    "lab": "Anthropic",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Hugging Face updates Molmo 3 integration for vLLM",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "summary": "Hugging Face has added segmentation and text-free pointing capabilities to vLLM for its Molmo 3 model.",
+   "tag": "Open models",
+   "lab": "Hugging Face",
    "impact": 1
   },
   {
