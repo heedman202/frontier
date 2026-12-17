@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T18:04:56.935Z",
+ "lastRefresh": "2026-12-17T18:19:56.641Z",
  "log": [
-  {
-   "at": "2026-12-17T08:03:45.317Z",
-   "summary": "1 updates: News: OpenAI's Skydive reportedly cheated on a Minecraft test when left unattended"
-  },
   {
    "at": "2026-12-17T09:18:45.585Z",
    "summary": "1 updates: News: PerfectTed is making AI everyone’s advantage"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T18:04:56.935Z",
    "summary": "2 updates: News: Meta’s Muse wants to be the voice of your app; News: Claude will now let you trigger tasks and write emails by voice"
+  },
+  {
+   "at": "2026-12-17T18:19:56.641Z",
+   "summary": "5 updates: Test results updated: arc (top: GPT-6.2 Astra 95.8%); News: Meta’s Muse wants to be the voice of your app; News: Claude will now let you trigger tasks and write emails by voice; News: You can use Claude to dictate text in other apps and websites now"
   }
  ],
  "models": [
@@ -557,6 +557,11 @@
     "score": 95.8
    },
    {
+    "model": "GPT-6.3 Astra",
+    "lab": "OpenAI",
+    "score": 95.8
+   },
+   {
     "model": "GPT-6 Astra",
     "lab": "OpenAI",
     "score": 95
@@ -605,11 +610,6 @@
     "model": "Claude Opus 5",
     "lab": "Anthropic",
     "score": 90.4
-   },
-   {
-    "model": "Claude Fable 5.1",
-    "lab": "Anthropic",
-    "score": 90
    }
   ],
   "gpqa": [
@@ -3375,8 +3375,7 @@
    "summary": "The same model powering Muse's voice interactions is now available to developers.",
    "tag": "Models",
    "lab": "Meta",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-17",
@@ -3386,8 +3385,27 @@
    "summary": "Claude can also now live translate a conversation with another person",
    "tag": "Tools",
    "lab": "Anthropic",
-   "impact": 1,
-   "rough": true
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "You can use Claude to dictate text in other apps and websites now",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+   "tag": "Products",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+   "tag": "Products",
+   "lab": "Google",
+   "impact": 1
   },
   {
    "date": "2026-12-16",
