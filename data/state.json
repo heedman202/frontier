@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T19:49:57.220Z",
+ "lastRefresh": "2026-12-17T20:04:56.638Z",
  "log": [
-  {
-   "at": "2026-12-17T12:34:12.725Z",
-   "summary": "2 updates: News: Open models had a moment this year: Here's what you need to know about them.; News: Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations"
-  },
   {
    "at": "2026-12-17T12:49:13.050Z",
    "summary": "1 updates: News: GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T19:49:57.220Z",
    "summary": "1 updates: News: LG announces \"AI sidekick\" software for its 2027 monitors"
+  },
+  {
+   "at": "2026-12-17T20:04:56.638Z",
+   "summary": "1 updates: News: Claude's new Quick Write feature lets you dictate into almost any desktop app"
   }
  ],
  "models": [
@@ -3471,6 +3471,16 @@
    "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
    "tag": "Tools",
    "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+   "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say.",
+   "tag": "Products",
+   "lab": "Anthropic",
    "impact": 1
   },
   {
