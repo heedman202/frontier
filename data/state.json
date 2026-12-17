@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T05:03:06.740Z",
+ "asOf": "2026-12-16",
+ "lastRefresh": "2026-12-17T05:18:06.937Z",
  "log": [
   {
    "at": "2026-12-16T21:30:26.041Z",
@@ -53,6 +53,10 @@
   {
    "at": "2026-12-17T05:03:06.740Z",
    "summary": "2 updates: Local model: DeepSeek-V4.1-Flash (server); Local model: Inkling-2-Small (server)"
+  },
+  {
+   "at": "2026-12-17T05:18:06.937Z",
+   "summary": "1 updates: Local model: Sico-GUI-4B (phone)"
   }
  ],
  "models": [
@@ -1151,6 +1155,19 @@
     "goodAt": "General-purpose conversation and everyday text tasks.",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
     "eci": 158.8
+   },
+   {
+    "name": "Sico-GUI-4B",
+    "lab": "Microsoft",
+    "date": "2026-12-04",
+    "license": "mit",
+    "params": "5B",
+    "active": "",
+    "memGB": 3.7,
+    "memEstimated": true,
+    "tier": "phone",
+    "goodAt": "General-purpose chat and assistant tasks suited for standard computer hardware.",
+    "url": "https://huggingface.co/microsoft/Sico-GUI-4B"
    }
   ],
   "apps": [
@@ -3184,16 +3201,6 @@
  ],
  "news": [
   {
-   "date": "2026-12-17",
-   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-   "tag": "Products",
-   "lab": "Meta",
-   "impact": 1
-  },
-  {
    "date": "2026-12-16",
    "title": "Google unveils Gemini Titanium for cybersecurity defense",
    "source": "Google DeepMind",
@@ -3293,6 +3300,16 @@
    "lab": "OpenAI",
    "impact": 2,
    "why": "It showcases how AI voice and language translation models are being integrated directly into telecommunications products."
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "tag": "Products",
+   "lab": "Meta",
+   "impact": 1
   },
   {
    "date": "2026-12-16",
@@ -3940,27 +3957,27 @@
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2026-12-17"
+   "checked": "2026-12-16"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2026-12-17"
+   "checked": "2026-12-16"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2026-12-17"
+   "checked": "2026-12-16"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2026-12-17"
+   "checked": "2026-12-16"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2026-12-17"
+   "checked": "2026-12-16"
   }
  },
  "metr": [
