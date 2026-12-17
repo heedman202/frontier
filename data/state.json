@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T16:49:55.514Z",
+ "lastRefresh": "2026-12-17T17:04:55.720Z",
  "log": [
-  {
-   "at": "2026-12-17T05:03:06.740Z",
-   "summary": "2 updates: Local model: DeepSeek-V4.1-Flash (server); Local model: Inkling-2-Small (server)"
-  },
   {
    "at": "2026-12-17T05:18:06.937Z",
    "summary": "1 updates: Local model: Sico-GUI-4B (phone)"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T16:49:55.514Z",
    "summary": "4 updates: Local model score: Qwen3.8 27B 151.5; Local model score: gpt-oss-120b 140.3; Local model score: DeepSeek V4.1 Flash 1017 158.8; News: Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+  },
+  {
+   "at": "2026-12-17T17:04:55.720Z",
+   "summary": "2 updates: News: Pocket says it has sold 600k devices as it preps to launch an agent for work automation; News: OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues"
   }
  ],
  "models": [
@@ -3296,6 +3296,26 @@
    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
    "tag": "Science",
    "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+   "tag": "Products",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+   "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues.",
+   "tag": "Products",
+   "lab": "OpenAI",
    "impact": 1
   },
   {
