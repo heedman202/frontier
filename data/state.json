@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T12:49:13.050Z",
+ "lastRefresh": "2026-12-17T13:49:13.018Z",
  "log": [
-  {
-   "at": "2026-12-17T02:33:06.593Z",
-   "summary": "21 updates: News: Meta’s Muse can now make images and videos, so brace for holiday AI slop; News: Advancing frontier cyber defense with Gemini Titanium; News: You can talk to Muse on Meta’s AI smart glasses now; News: OpenAI thinks AI agents need to get simpler"
-  },
   {
    "at": "2026-12-17T03:18:06.791Z",
    "summary": "22 updates: Local model: Molmo3 8B (laptop16); News: Meta’s Muse can now make images and videos, so brace for holiday AI slop; News: Advancing frontier cyber defense with Gemini Titanium; News: You can talk to Muse on Meta’s AI smart glasses now"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T12:49:13.050Z",
    "summary": "1 updates: News: GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption"
+  },
+  {
+   "at": "2026-12-17T13:49:13.018Z",
+   "summary": "1 updates: News: Who’s responsible for what an AI agent does with your money? No one’s sure"
   }
  ],
  "models": [
@@ -3273,6 +3273,16 @@
    "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it.",
    "tag": "Science",
    "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives,…",
+   "tag": "Tools",
+   "lab": "",
    "impact": 1
   },
   {
