@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T10:03:45.998Z",
+ "lastRefresh": "2026-12-17T10:18:45.774Z",
  "log": [
-  {
-   "at": "2026-12-16T21:37:37.162Z",
-   "summary": "15 updates: News: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1; News: Advancing frontier cyber defense with Gemini Titanium; News: Muse arrives on Meta AI glasses in the US; News: Cognition acquires Zellic, its second cyber acquisition in as many months"
-  },
   {
    "at": "2026-12-16T21:38:17.901Z",
    "summary": "14 updates: News: Google announces Gemini Live 1 and Gemini Live Duplex 1; New release: Gemini Live 1 and Gemini Live Duplex 1; News: Google unveils Gemini Titanium for cybersecurity defense; New release: Gemini Titanium"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T10:03:45.998Z",
    "summary": "1 updates: News: Meta launches Muse Video 2 and Muse Image 2 AI models"
+  },
+  {
+   "at": "2026-12-17T10:18:45.774Z",
+   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
   }
  ],
  "models": [
@@ -296,8 +296,8 @@
    "date": "2026-08-13",
    "eci": 155.9,
    "open": true,
-   "priceIn": 1.32,
-   "priceOut": 3.96
+   "priceIn": 0.66,
+   "priceOut": 1.98
   },
   {
    "name": "DeepSeek V4.1 Flash",
