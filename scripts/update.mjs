@@ -78,10 +78,10 @@ async function askGemini(prompt) {
   const key = process.env.GEMINI_API_KEY; if (!key) return null;
   const models = [...new Set([process.env.GEMINI_MODEL || "gemini-flash-latest", "gemini-flash-lite-latest"])];
   let last;
-  for (const model of models) for (const wait of [0, 8000, 20000]) {
+  for (const model of models) for (const wait of [0, 6000]) {
     if (wait) await new Promise(r => setTimeout(r, wait));
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-      method: "POST", signal: AbortSignal.timeout(60000), headers: { "content-type": "application/json", "x-goog-api-key": key },
+      method: "POST", signal: AbortSignal.timeout(40000), headers: { "content-type": "application/json", "x-goog-api-key": key },
       body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: "application/json", temperature: 0.2 } })
     });
     if (r.ok) { const j = await r.json(); log("Gemini model:", model); return j.candidates?.[0]?.content?.parts?.map(p => p.text).join("") || ""; }
@@ -145,7 +145,9 @@ try {
     const name = (r["Display name"] || r.Model || "").trim(), eci = Math.round(parseFloat(r.eci) * 10) / 10, date = isoDate(r.date);
     if (!name || !isFinite(eci) || !date) continue;
     const lab = epochLab(r), open = r["Accessibility group"] === "Open weights";
-    const c = cat.get(lc(name));
+    const lo = Math.round(parseFloat(r.eci_ci_low) * 10) / 10, hi = Math.round(parseFloat(r.eci_ci_high) * 10) / 10;
+    const c0 = cat.get(lc(name)); if (c0 && !c0.also && isFinite(lo) && isFinite(hi)) { c0.lo = lo; c0.hi = hi; }
+    const c = c0;
     if (!c) { const e = { date, lab, model: name, eci }; if (open) e.open = true; S.catalog.push(e); cat.set(lc(name), e); added++; changes.push(`New score: ${name} ${eci}`); }
     else if (typeof c.eci === "number" && Math.abs(c.eci - eci) >= 0.1) { c.eci = eci; updated++; }
     const m = mods.get(lc(name));
@@ -158,13 +160,13 @@ try {
 
 // Match a name from another source to a model name we already know.
 const norm = s => lc(s).replace(/\b(high|medium|low|xhigh|max|thinking|preview|fallback)\b/g, "").replace(/[^a-z0-9]/g, "");
-const knownNames = () => [...new Set([...S.models.map(m => m.name), ...S.catalog.map(c => c.model)])];
+const knownNames = () => [...new Set([...S.models.map(m => m.name), ...S.catalog.flatMap(c => [c.model, ...(c.also || [])])])];
 function matchName(raw) {
   const n = norm(raw); if (!n) return null;
   const known = knownNames();
   let hit = known.find(k => norm(k) === n);
   if (!hit) { const n2 = n.replace(/10$/, ""); hit = known.find(k => norm(k) === n2); }
-  if (!hit) hit = known.filter(k => norm(k).length >= 6 && n.startsWith(norm(k))).sort((a, b) => norm(b).length - norm(a).length)[0];
+  if (!hit) hit = known.filter(k => norm(k).length >= 8 && norm(k).length >= n.length * 0.7 && n.startsWith(norm(k))).sort((a, b) => norm(b).length - norm(a).length)[0];
   return hit || null;
 }
 
@@ -199,8 +201,10 @@ function topRows(rows, max = 12) {
   }
   return [...best.values()].sort((a, b) => b.score - a.score).slice(0, max);
 }
+const BENCH_SRC = { hle: ["Scale SEAL", "https://labs.scale.com/leaderboard/hle-diamond"], arc: ["Epoch AI (ARC Prize data)", "https://epoch.ai/benchmarks"], gpqa: ["Epoch AI", "https://epoch.ai/benchmarks/gpqa-diamond"], swe: ["Epoch AI", "https://epoch.ai/benchmarks/swe-bench-verified"], fm: ["Epoch AI", "https://epoch.ai/frontiermath"] };
 function setBench(k, rows) {
   if (rows.length < 3) return log(`Tests ${k}: too few rows, kept old results`);
+  S.benchMeta ||= {}; S.benchMeta[k] = { source: BENCH_SRC[k][0], url: BENCH_SRC[k][1], checked: TODAY };
   const old = JSON.stringify(S.benchmarks[k] || []);
   S.benchmarks[k] = rows;
   if (JSON.stringify(rows) !== old) { const top = rows[0]; changes.push(`Test results updated: ${k} (top: ${top.model} ${top.score}%)`); }
@@ -217,6 +221,18 @@ try {
   const csv = f => parseCSV(execFileSync("unzip", ["-p", zip, f], { encoding: "utf8", maxBuffer: 50e6 }));
   const lab = r => ORG[(r.Organization || "").split(",")[0].trim()] || (r.Organization || "").split(",")[0].trim();
   setBench("arc", topRows(csv("arc_agi_2_external.csv").map(r => ({ name: (r.Name || r["Model version"]).replace(/\s*\(.*?\)\s*$/, ""), lab: lab(r), score: parseFloat(r.Score) * 100 }))));
+  const clean = v => v.replace(/_[a-z0-9-]+$/i, "").replace(/-\d{4}-\d{2}-\d{2}$/, "").replace(/-(\d{8})$/, "").replace(/-/g, " ");
+  setBench("swe", topRows(csv("swe_bench_verified.csv").map(r => ({ name: clean(r["Model version"]), lab: lab(r), score: parseFloat(r.mean_score) * 100 }))));
+  setBench("fm", topRows(csv("frontiermath.csv").map(r => ({ name: clean(r["Model version"]), lab: lab(r), score: parseFloat(r.mean_score) * 100 }))));
+  // METR: how long a task (in human time) an AI can finish half the time
+  const pretty = v => clean(v).replace(/\b(gpt|o\d)\b/gi, m => m.toUpperCase()).replace(/\b([a-z])/g, m => m.toUpperCase());
+  const metr = csv("metr_time_horizons_external.csv").map(r => {
+    const h50 = parseFloat(r["Time horizon"]), date = isoDate(r["Release date"]);
+    if (!(h50 > 0) || !date) return null;
+    const name = matchName(clean(r["Model version"])) || pretty(r["Model version"]);
+    return { name, lab: lab(r), date, h50: Math.round(h50 * 10) / 10, h80: Math.round(parseFloat(r["Time Horizon (80%)"]) * 10) / 10 || null, lo: Math.round(parseFloat(r.CI_low) * 10) / 10 || null, hi: Math.round(parseFloat(r.CI_high) * 10) / 10 || null, version: r["METR version"] || "" };
+  }).filter(Boolean);
+  if (metr.length >= 10) { const before = JSON.stringify(S.metr || []); S.metr = metr.sort((a, b) => a.date.localeCompare(b.date)); if (JSON.stringify(S.metr) !== before) changes.push(`METR task horizons: ${metr.length} models`); log(`METR: ${metr.length} rows`); }
   setBench("gpqa", topRows(csv("gpqa_diamond.csv").map(r => ({ name: r["Model version"].replace(/_[a-z0-9-]+$/i, "").replace(/-/g, " "), lab: lab(r), score: parseFloat(r.mean_score) * 100 }))));
 } catch (e) { log("Epoch tests failed:", e.message); }
 try {
@@ -264,7 +280,8 @@ Candidates from Hugging Face (JSON): ${JSON.stringify(cands.map((c, i) => ({ i, 
 Keep only general-purpose chat or assistant models a normal person would want (skip fine-tunes, research checkpoints, small specialist models, safety classifiers, speech-only or image-only models).
 Return ONLY JSON: {"items":[{"i":0,"keep":true,"name":"friendly model name","goodAt":"one plain sentence on what it is good for","active":"active parameters like 3B if it is a mixture-of-experts model and you are sure, else empty"}]}
 Never invent facts.`);
-    const out = Array.isArray(ai?.items) ? ai.items : cands.map((c, i) => ({ i, keep: c.likes >= 150 && !/(docling|med|code|coder|ocr|vision|audio|speech|tts|asr|math|guard|safety)/i.test(c.id), name: c.id.split("/")[1], goodAt: `A new open model from ${c.lab}.`, active: "" }));
+    if (!ai) log("Local models: AI unavailable, will try again next run");
+    const out = Array.isArray(ai?.items) ? ai.items : [].map((c, i) => ({ i, keep: c.likes >= 150 && !/(docling|med|code|coder|ocr|vision|audio|speech|tts|asr|math|guard|safety)/i.test(c.id), name: c.id.split("/")[1], goodAt: `A new open model from ${c.lab}.`, active: "" }));
     for (const o of out) {
       const c = cands[o?.i]; if (!c || !o.keep) continue;
       const g = c.memGB, tier = g <= 6 ? "phone" : g <= 12 ? "laptop16" : g <= 26 ? "laptop32" : g <= 110 ? "workstation" : "server";
@@ -314,7 +331,7 @@ Drop a story if it covers the same event as another kept story in this list, or 
 Articles:
 ${JSON.stringify(cands.map((c, i) => ({ i, source: c.source, date: c.date, title: c.title, text: c.desc })))}
 
-Return ONLY JSON: {"items":[{"i":0,"keep":true,"title":"short neutral headline in your own words","summary":"one or two plain sentences, only facts from the article","tag":"one of ${TAGS.join("|")}","lab":"company name if the story is about one company, else empty","impact":1,"release":null}]}
+Return ONLY JSON: {"items":[{"i":0,"keep":true,"title":"short neutral headline in your own words","summary":"one or two plain sentences, only facts from the article","why":"for impact 2 or 3, one plain sentence on why it matters for what AI can do; else empty","status":"confirmed if it is an official announcement or a published result, reported if it rests on leaks, rumors or unverified claims","tag":"one of ${TAGS.join("|")}","lab":"company name if the story is about one company, else empty","impact":1,"release":null}]}
 "impact": 3 = a major story most people following AI would hear about, 2 = notable, 1 = niche.
 "release": only when the article announces that a company released a new AI model: {"model":"exact model name","open":true if anyone can download the weights,"note":"one plain sentence on what it is"}. Otherwise null.
 Never invent facts, numbers or names.`;
@@ -328,7 +345,7 @@ Never invent facts, numbers or names.`;
     if (seenTitle.has(lc(title)) || seenUrl.has(c.url)) continue;
     const lab = o.lab ? String(o.lab).trim() : "";
     const item = { date: c.date, title, source: c.source, url: c.url, summary: clip(o.summary || c.desc, 320), tag: TAGS.includes(o.tag) ? o.tag : "Research", lab, impact: [1, 2, 3].includes(o.impact) ? o.impact : 1 };
-    if (!ai) item.rough = true;
+    if (ai) { if (o.why && item.impact >= 2) item.why = clip(o.why, 220); if (o.status === "reported") item.status = "reported"; } else item.rough = true;
     S.news.push(item);
     seenUrl.add(c.url); seenTitle.add(lc(title)); changes.push("News: " + title);
     const r = o.release;

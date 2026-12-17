@@ -80,6 +80,8 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 .art:hover{transform:translateY(-2px)}
 .art:hover .src{text-decoration:underline}
 .nempty{color:var(--mut);padding:40px 0}
+.art p.why{color:var(--ink);font-size:14px;flex:none}.art p.why b{font-weight:600;color:var(--lead)}
+.art .rep{font-size:11px;font-weight:600;padding:1px 8px;border-radius:999px;border:1px dashed var(--line2);color:var(--mut)}
 @media(max-width:760px){.ntop{grid-template-columns:1fr}.ntop .art:first-child{grid-row:auto}}
 @media(max-width:1080px){nav:has(#install:not([hidden])) .links{display:none}nav:has(#install:not([hidden])) #install{margin-left:auto}}
 @media(max-width:1000px){.inapp .links{display:none}.inapp #install:not([hidden])+#refresh,.inapp #refresh{margin-left:auto}}
@@ -235,6 +237,22 @@ details.yr .feed li:last-child{border-bottom:0}
 .brow .v{text-align:end;font-weight:600;font-variant-numeric:tabular-nums}
 .small{font-size:13px;color:var(--dim);margin-top:10px}
 #scatter{width:100%;height:360px;display:block;margin-top:12px}
+.chartcard{padding:clamp(16px,2.4vw,28px)}
+.chart{width:100%;height:clamp(260px,38vw,400px);display:block;margin-top:14px;touch-action:pan-y}
+.chart.short{height:clamp(220px,28vw,300px)}
+.ctrl{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.ctrl .tabs{margin:0}
+.csum{color:var(--mut);font-size:16px;margin-top:14px;max-width:75ch}
+.csum b{color:var(--ink)}
+.ctech{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);color:var(--mut);font-size:14px;max-width:80ch}
+.ctech p+p{margin-top:8px}.ctech b{color:var(--ink)}
+.cmore{margin-top:12px;color:var(--mut);font-size:14px;max-width:80ch}
+.cmore summary{cursor:pointer;font-weight:600;color:var(--mut);min-height:36px;display:flex;align-items:center}
+.cmore summary:hover{color:var(--ink)}
+.cmore p{margin-top:6px}
+.gapcard{margin-top:22px}
+.gapcard h3{font-size:20px;letter-spacing:-.02em}
+.bsrc{font-size:12px;color:var(--dim);margin-top:10px}.bsrc a{color:var(--dim)}
 @media(max-width:600px){.brow{grid-template-columns:minmax(0,1fr) 54px}.brow .bar{grid-column:1/-1;order:3}}
 
 /* local */
@@ -323,7 +341,7 @@ footer a{color:var(--mut)}
   <div class="wrap">
     <a class="logo" href="#top"><i></i>Frontier</a><button type="button" class="navnews" id="navnews" data-view="news"><span class="nd"></span>AI News</button>
     <div class="links">
-      <a href="#race">The race</a><a href="#week">This week</a><a href="#picks">Which AI?</a><a href="#tests">Tests &amp; prices</a><a href="#local">Run it yourself</a><a href="#ask">Ask Claude</a>
+      <a href="#progress">Progress</a><a href="#race">The race</a><a href="#week">This week</a><a href="#picks">Which AI?</a><a href="#tests">Tests &amp; prices</a><a href="#autonomy">Autonomy</a><a href="#local">Run it yourself</a><a href="#ask">Ask Claude</a>
     </div>
     <button class="pill ghost" id="install" type="button" hidden><svg class="spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg><span>Install app</span></button><button class="pill ghost" id="refresh" type="button" disabled><svg class="spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 4v5h-5"/></svg><span>Check for updates</span></button>
   </div>
@@ -357,6 +375,19 @@ footer a{color:var(--mut)}
 </header>
 
 <main class="wrap">
+  <section id="progress">
+    <div class="shead rv">
+      <div><div class="kick">Progress</div><h2>How fast is AI getting smarter?</h2></div>
+      <p>The best capability score of any AI, month by month, from Epoch AI's index of dozens of tests.</p>
+    </div>
+    <div class="card rv chartcard">
+      <div class="ctrl"><div class="tabs" id="hrange" role="tablist" aria-label="Time range"><button type="button" class="tab" role="tab" data-r="all" aria-selected="true">Since 2023</button><button type="button" class="tab" role="tab" data-r="2y" aria-selected="false">2 years</button><button type="button" class="tab" role="tab" data-r="1y" aria-selected="false">1 year</button></div><button type="button" class="tab" id="htrend" aria-pressed="false">Show trend</button></div>
+      <svg id="hist" class="chart" role="img" aria-label="Line chart of the best AI capability score over time"></svg>
+      <p class="csum" id="progsum"></p>
+      <div class="ctech" id="progtechw" hidden><div id="progtech"></div></div>
+    </div>
+  </section>
+
   <section id="week">
     <div class="shead rv">
       <div><div class="kick">This week in AI</div><h2>What just shipped</h2><button type="button" class="tonews" data-view="news">All AI news →</button></div>
@@ -395,6 +426,19 @@ footer a{color:var(--mut)}
     </div>
   </section>
 
+  <section id="autonomy">
+    <div class="shead rv">
+      <div><div class="kick">Autonomy</div><h2>How long can AI work on its own?</h2></div>
+      <p>The length of tasks, measured in how long they take a skilled person, that AI can complete by itself. From METR.</p>
+    </div>
+    <div class="card rv chartcard">
+      <div class="ctrl"><div class="tabs" id="mrel" role="tablist" aria-label="Reliability"><button type="button" class="tab" role="tab" data-m="h50" aria-selected="true">Succeeds half the time</button><button type="button" class="tab" role="tab" data-m="h80" aria-selected="false">Succeeds 80% of the time</button></div></div>
+      <svg id="metrc" class="chart" role="img" aria-label="Chart of AI task length over time on a log scale"></svg>
+      <p class="csum" id="metrsum"></p>
+      <details class="cmore"><summary>What this measures, and what it doesn't</summary><p>METR gives AI agents software, research and cybersecurity tasks with clear pass/fail checks, timed against skilled professionals. The horizon is the task length at which the AI succeeds half (or 80%) of the time. It is not how long an AI can run unsupervised, and messy real-world work is usually harder than these tests. The axis doubles at each step, so a straight line means steady doubling. Data: <a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/" target="_blank" rel="noopener">METR</a>, via <a href="https://epoch.ai/benchmarks" target="_blank" rel="noopener">Epoch AI</a>.</p></details>
+    </div>
+  </section>
+
   <section id="local">
     <div class="local rv">
       <div class="kick" style="color:#7cc4ff">Run it yourself</div>
@@ -405,6 +449,11 @@ footer a{color:var(--mut)}
       <div class="lmods" id="lmods"></div>
       <div class="apps" id="apps"></div>
       <div class="ondev" id="ondev"></div>
+      <div class="card chartcard gapcard">
+        <h3>Is free AI catching up?</h3>
+        <svg id="gapc" class="chart short" role="img" aria-label="Best downloadable AI score compared with the best AI overall, over time"></svg>
+        <p class="csum" id="gapsum"></p>
+      </div>
     </div>
   </section>
 
@@ -451,7 +500,7 @@ footer a{color:var(--mut)}
 document.documentElement.classList.add("js");
 const LABS={google:"Google",anthropic:"Anthropic",openai:"OpenAI",xai:"xAI",meta:"Meta",deepseek:"DeepSeek",alibaba:"Alibaba",moonshot:"Moonshot"};
 const OTHER={zai:"Z.ai",mistral:"Mistral",minimax:"MiniMax",amazon:"Amazon",thinkingmachines:"Thinking Machines",microsoft:"Microsoft",nvidia:"NVIDIA"};
-const BENCH={hle:{n:"Hardest exam",full:"HLE-Diamond",d:"Humanity's Last Exam: expert questions across 100+ subjects that stump most PhDs. The best test left for telling the top AIs apart."},arc:{n:"Puzzles",full:"ARC-AGI-2",d:"Visual puzzles that need a brand-new rule each time, easy for people and long hard for AI. Now nearly solved."},gpqa:{n:"Science",full:"GPQA Diamond",d:"Graduate-level biology, chemistry and physics. PhD experts score about 65%; every top AI now scores above 95%."}};
+const BENCH={hle:{n:"Hardest exam",full:"Humanity's Last Exam (Diamond)",d:"Expert-level questions across 100+ subjects that stump most PhDs. The best test left for telling the top AIs apart."},arc:{n:"Puzzles",full:"ARC-AGI-2",d:"Visual puzzles that need a brand-new rule each time, easy for people and long hard for AI. Now nearly solved."},swe:{n:"Coding",full:"SWE-bench Verified",d:"Fixing real bugs in open-source software projects. A core skill for AI that helps build software, including AI itself."},fm:{n:"Research math",full:"FrontierMath",d:"Unpublished problems that take professional mathematicians hours or days. A sign of research-level reasoning."},gpqa:{n:"Science",full:"GPQA Diamond",d:"Graduate-level biology, chemistry and physics. PhD experts score about 65%; every top AI now scores above 95%."}};
 const TIERS=[{k:"phone",n:"Phone",s:"Recent iPhone or Android",gb:8,ico:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>'},{k:"laptop16",n:"Everyday laptop",s:"16 GB of memory",gb:16,ico:'<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/>'},{k:"laptop32",n:"Powerful laptop or gaming PC",s:"32 GB Mac or 24 GB graphics card",gb:32,ico:'<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/>'},{k:"workstation",n:"Workstation",s:"64–128 GB Mac Studio or multi-GPU",gb:128,ico:'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M9 6h6M9 10h6M12 17h.01"/>'}];
 const TIER_RANK={phone:0,laptop16:1,laptop32:2,workstation:3,server:4};
 const GLOSS=[["AI model","The “brain” itself, like GPT-6.3 Astra or Claude Fable 5.2. Apps like ChatGPT, Claude and Gemini let you talk to one."],["AI lab","The company that builds models: OpenAI, Anthropic, Google DeepMind, Meta, xAI, DeepSeek and others."],["Benchmark","A standard test every AI takes, like an exam, so they can be compared fairly."],["Capability score","Epoch AI's combined grade from dozens of benchmarks. Around 120 was GPT-4 in 2023; today's best are above 170."],["Open weights","A model anyone can download and run themselves, often free. The opposite is closed: only usable through the lab's app or service."],["Tokens","How AI meters text: a token is about ¾ of a word. Developers pay per million tokens, roughly 750,000 words."],["Running locally","Using an open model on your own computer instead of the cloud: private, offline and free, but usually less capable than the very best."]];
@@ -651,6 +700,7 @@ function renderBench(){
   $("bdesc").innerHTML=`<b style="color:var(--ink)">${esc(BENCH[bench].full)}.</b> ${esc(BENCH[bench].d)}`;
   const rows=S.benchmarks[bench].slice().sort((a,b)=>b.score-a.score).slice(0,8);
   $("brows").innerHTML=rows.map(r=>`<div class="brow"><div class="who">${esc(r.model)}<span>${esc(labName(r.lab))}</span></div><div class="bar"><i data-w="${r.score}" style="background:${col(r.lab)}"></i></div><div class="v">${r.score.toFixed(1)}%</div></div>`).join("")+`<p class="small">Bars show percent correct, 0 to 100.${(()=>{const g=new Set(S.benchmarks[bench].map(r=>r.model.toLowerCase()));const miss=scored().sort((x,y)=>y.eci-x.eci).slice(0,3).filter(m=>!g.has(m.name.toLowerCase())).map(m=>m.name);return miss.length?` No published result here yet for ${esc(miss.join(", "))}.`:""})()}</p>`;
+  const bm=S.benchMeta?.[bench];if(bm)$("brows").insertAdjacentHTML("beforeend",`<p class="bsrc">Source: <a href="${esc(bm.url)}" target="_blank" rel="noopener">${esc(bm.source)}</a> · checked ${esc(fD(pd(bm.checked)))}</p>`);
   requestAnimationFrame(()=>requestAnimationFrame(()=>$("brows").querySelectorAll("i[data-w]").forEach(i=>i.style.width=i.dataset.w+"%")));
 }
 $("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-b]");if(b){bench=b.dataset.b;renderBench()}});
@@ -704,7 +754,7 @@ const nio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){navLi
 ["race","week","picks","tests","local","glossary","ask"].forEach(id=>{const el=$(id);if(el)nio.observe(el)});
 const watch=()=>document.querySelectorAll(".rv:not(.in)").forEach(el=>io.observe(el));
 
-function renderAll(){if(!S)return;POOL=null;const rl=raceSet();if(rl.length&&rl.join()!==RACE.join()){RACE=rl;$("lanes").innerHTML=""}renderHero();if(!$("lanes").children.length)setupRace();else drawRace(cur&&+cur<+today()?cur:today());renderNews();renderPicks();renderBench();drawScatter();renderLocal();renderGloss();renderLog();watch();if(location.hash==="#news")renderNewsPage()}
+function renderAll(){if(!S)return;POOL=null;const rl=raceSet();if(rl.length&&rl.join()!==RACE.join()){RACE=rl;$("lanes").innerHTML=""}renderHero();if(!$("lanes").children.length)setupRace();else drawRace(cur&&+cur<+today()?cur:today());renderNews();renderPicks();renderBench();drawScatter();renderLocal();renderGloss();renderLog();watch();drawProgress();drawMetr();drawGap();if(location.hash==="#news")renderNewsPage()}
 const ro=new ResizeObserver(()=>drawScatter());ro.observe($("scatter"));
 
 /* ---------- Claude: refresh ---------- */
@@ -837,12 +887,127 @@ function drawIcon(){
   offer(await desktop.install.state().catch(()=>"unavailable"));
 })();
 
+/* ---------- shared chart helpers ---------- */
+const YR=365.25*864e5,tY=d=>+pd(d)/YR;
+function polyfit(xs0,ys,deg){const mx=xs0.reduce((a,b)=>a+b,0)/xs0.length,xs=xs0.map(x=>x-mx),n=deg+1,A=Array.from({length:n},()=>Array(n+1).fill(0));
+  for(let i=0;i<xs.length;i++)for(let r=0;r<n;r++){for(let c=0;c<n;c++)A[r][c]+=xs[i]**(r+c);A[r][n]+=ys[i]*xs[i]**r}
+  for(let c=0;c<n;c++){let p=c;for(let r=c+1;r<n;r++)if(Math.abs(A[r][c])>Math.abs(A[p][c]))p=r;[A[c],A[p]]=[A[p],A[c]];if(!A[c][c])return null;for(let r=0;r<n;r++)if(r!==c){const f=A[r][c]/A[c][c];for(let k=c;k<=n;k++)A[r][k]-=f*A[c][k]}}
+  const b=A.map((r,i)=>r[n]/r[i]);return x=>b.reduce((s,v,i)=>s+v*(x-mx)**i,0)}
+function frontierOf(list,val){let best=-Infinity;const out=[];for(const p of list.slice().sort((a,b)=>a.t-b.t)){const v=val(p);if(v>best){best=v;out.push(p)}}return out}
+const atTime=(ev,val,t)=>{let v=null;for(const p of ev)if(p.t<=t)v=val(p);return v};
+function timeTicks(x0,x1){const out=[],span=(x1-x0)/YR;const d=new Date(x0);d.setDate(1);d.setMonth(span>2.2?0:Math.floor(d.getMonth()/3)*3);
+  while(+d<=x1){if(+d>=x0)out.push(new Date(d));d.setMonth(d.getMonth()+(span>2.2?12:3))}
+  return out.map(d=>({t:+d,l:span>2.2?String(d.getFullYear()):d.toLocaleDateString(undefined,{month:"short"})+(d.getMonth()===0||span<=1.2?" "+String(d.getFullYear()).slice(2):"")}))}
+const mo=d=>d.toLocaleDateString(undefined,{month:"short",year:"numeric"});
+function tickLabels(x0,x1,X,H){let g="",last=-1e9;for(const k of timeTicks(x0,x1)){const x=X(k.t);if(x-last<46)continue;last=x;g+=`<text x="${x}" y="${H-8}" text-anchor="middle" font-size="12" fill="#62626e">${k.l}</text>`}return g}
+function hoverLayer(svg,m,W,H,pts,X,html){
+  svg.insertAdjacentHTML("beforeend",`<line class="hl" x1="0" x2="0" y1="${m.t}" y2="${H-m.b}" stroke="rgba(255,255,255,.25)" stroke-dasharray="3 3" style="display:none"/><rect class="hov" x="${m.l}" y="${m.t}" width="${W-m.l-m.r}" height="${H-m.t-m.b}" fill="transparent"/>`);
+  const r=svg.querySelector(".hov"),ln=svg.querySelector(".hl");
+  const mv=e=>{const b=svg.getBoundingClientRect(),x=(e.clientX-b.left)*W/b.width;let best=null,bd=1e9;for(const p of pts){const dd=Math.abs(X(p.t)-x);if(dd<bd){bd=dd;best=p}}if(!best)return;ln.setAttribute("x1",X(best.t));ln.setAttribute("x2",X(best.t));ln.style.display="";showTip(html(best),e.clientX,e.clientY)};
+  r.addEventListener("pointermove",mv);r.addEventListener("pointerdown",mv);r.addEventListener("pointerleave",()=>{ln.style.display="none";hideTip()})}
+
+/* ---------- How fast is AI advancing? ---------- */
+let hRange="all",hTrend=false;
+function progressStats(ev){
+  // All times in years here.
+  const val=p=>p.eci,T=p=>p.t/YR,now=+today()/YR,F=t=>atTime(ev,val,t*YR);
+  const gainLast=F(now)-F(now-1),gainPrev=F(now-1)-F(now-2);
+  const lin=polyfit(ev.map(T),ev.map(val),1),slope=lin?lin(now)-lin(now-1):0;
+  const res=ev.map(p=>val(p)-lin(T(p))),sd=Math.sqrt(res.reduce((s,v)=>s+v*v,0)/Math.max(1,res.length-2));
+  // Out-of-sample: fit on everything before the last 12 months, predict the last 12 months
+  const tr=ev.filter(p=>T(p)<now-1),te=ev.filter(p=>T(p)>=now-1);let oos=null;
+  if(tr.length>=5&&te.length>=2){const fx=tr.map(T),fy=tr.map(val),L=polyfit(fx,fy,1),Q=polyfit(fx,fy,2),E=polyfit(fx,fy.map(Math.log),1);
+    const err=f=>te.reduce((s,p)=>s+Math.abs(f(T(p))-val(p)),0)/te.length;
+    oos={lin:err(L),quad:err(Q),exp:err(t=>Math.exp(E(t))),curv:Q?Q(now+1)-2*Q(now)+Q(now-1):0,n:te.length}}
+  let verdict="steady";const ratio=gainPrev>0?gainLast/gainPrev:1;if(oos){const best=Math.min(oos.lin,oos.quad,oos.exp),curved=best<oos.lin*0.8,up=best===oos.exp||oos.curv>0;if(curved&&up&&ratio>1.15)verdict="faster";else if(curved&&!up&&ratio<0.85)verdict="slower"}
+  return {gainLast,gainPrev,slope,sd,lin,oos,verdict}
+}
+function drawProgress(){
+  const svg=$("hist"),W=svg.clientWidth,H=svg.clientHeight;if(!W||!S)return;
+  const all=pool().filter(p=>p.t>=+new Date(2023,0,1)),ev=frontierOf(all,p=>p.eci);if(ev.length<4)return;
+  const st=progressStats(ev),now=+today();
+  const x0=hRange==="all"?+new Date(2023,0,1):now-(hRange==="2y"?2:1)*YR,x1=hTrend?now+YR:now+YR*0.03;
+  const vis=all.filter(p=>p.t>=x0),vev=ev.filter(p=>p.t>=x0),startV=atTime(ev,p=>p.eci,x0)??vev[0]?.eci;
+  const proj=hTrend?[st.lin(now/YR+1)+1.645*st.sd]:[];
+  const y0=Math.floor(Math.max(Math.min(...vis.map(p=>p.eci))-2,(startV||100)-25)/5)*5,y1=Math.ceil((Math.max(...vis.map(p=>p.eci),...proj)+2)/5)*5;
+  const m={l:40,r:16,t:16,b:30},X=t=>m.l+(t-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>m.t+(y1-v)/(y1-y0)*(H-m.t-m.b);
+  let g="";const ys=(y1-y0)>45?10:5;
+  for(let v=Math.ceil(y0/ys)*ys;v<=y1;v+=ys)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(255,255,255,.06)"/><text x="${m.l-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="#62626e">${v}</text>`;
+  g+=tickLabels(x0,x1,X,H);
+  for(const p of vis)if(p.eci>=y0)g+=`<circle cx="${X(p.t)}" cy="${Y(p.eci)}" r="2.6" fill="${col(p.lab)}" opacity=".45"/>`;
+  if(hTrend){const a=Math.max(x0,ev[0].t),L=t=>st.lin(t/YR),z=1.645*st.sd;
+    g+=`<path d="M${X(now)},${Y(L(now)+z)} L${X(x1)},${Y(L(x1)+z)} L${X(x1)},${Y(L(x1)-z)} L${X(now)},${Y(L(now)-z)}Z" fill="#7cc4ff" opacity=".1"/>`;
+    g+=`<line x1="${X(a)}" y1="${Y(L(a))}" x2="${X(now)}" y2="${Y(L(now))}" stroke="#7cc4ff" stroke-width="1.5" opacity=".8"/><line x1="${X(now)}" y1="${Y(L(now))}" x2="${X(x1)}" y2="${Y(L(x1))}" stroke="#7cc4ff" stroke-width="1.5" stroke-dasharray="5 5"/>`;
+    g+=`<line x1="${X(now)}" x2="${X(now)}" y1="${m.t}" y2="${H-m.b}" stroke="rgba(255,255,255,.18)"/><text x="${X(now)+6}" y="${m.t+12}" font-size="11" fill="#7cc4ff">projection →</text>`}
+  let d="",prev=null;for(const p of vev){const x=X(p.t),y=Y(p.eci);d+=prev==null?`M${X(x0)},${Y(startV)} L${x},${Y(startV)} L${x},${y}`:` L${x},${prev} L${x},${y}`;prev=y}
+  if(prev!=null)d+=` L${X(Math.min(now,x1))},${prev}`;
+  g+=`<path d="${d}" fill="none" stroke="#f4f4f6" stroke-width="2.2" stroke-linejoin="round"/>`;
+  for(const p of vev)g+=`<circle cx="${X(p.t)}" cy="${Y(p.eci)}" r="4.5" fill="${col(p.lab)}" stroke="#0b0b10" stroke-width="2"/>`;
+  if(W>=420){const jumps=vev.map((p,i)=>({p,j:p.eci-(i?vev[i-1].eci:startV)})).sort((a,b)=>b.j-a.j).slice(0,W>800?4:2).map(x=>x.p);const last=vev[vev.length-1];if(!jumps.includes(last))jumps.push(last);
+    const placed=[];for(const p of jumps){const x=X(p.t),r=x>W*.7;let y=Y(p.eci)-10;while(placed.some(q=>Math.abs(q.y-y)<14&&Math.abs(q.x-x)<140))y-=14;placed.push({x,y});g+=`<text x="${r?x-8:x+8}" y="${y}" text-anchor="${r?"end":"start"}" font-size="12" font-weight="600" fill="#f4f4f6">${esc(p.name)}</text>`}}
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=g;
+  hoverLayer(svg,m,W,H,vev,X,p=>`<span class="k" style="background:${col(p.lab)}"></span><b>${esc(p.name)}</b><br>${esc(labName(p.lab))} · ${esc(mo(new Date(p.t)))}<br>New best score <b>${p.eci.toFixed(1)}</b>${p.lo?` <span class="mut">(likely ${p.lo}–${p.hi})</span>`:""}`);
+  // words
+  const v={steady:"looks roughly steady, with no clear sign of speeding up or slowing down",faster:"has been speeding up",slower:"has been slowing down"}[st.verdict];
+  $("progsum").innerHTML=`The best AI gained <b>${st.gainLast.toFixed(1)} points</b> in the past 12 months, after <b>${st.gainPrev.toFixed(1)}</b> the year before. On this scale, progress ${v}.`;
+  const o=st.oos;$("progtech").innerHTML=`<p>Each dot is a model scored by Epoch AI; the white line is the best score so far. A straight-line fit gives about <b>${st.slope.toFixed(1)} points a year</b> (typical miss ±${st.sd.toFixed(1)}).</p>`+
+    (o?`<p>To test which shape fits, each model was fitted on data up to a year ago and asked to predict the last 12 months (${o.n} new records). Average miss: straight line <b>${o.lin.toFixed(1)}</b>, curving line <b>${o.quad.toFixed(1)}</b>, exponential <b>${o.exp.toFixed(1)}</b> points. ${st.verdict==="steady"?"The page only calls a speed-up or slowdown when the better-predicting curve and the year-on-year gains agree; here they don't, so the fair reading is steady progress on this scale.":st.verdict==="faster"?"A curve that bends upward predicted best, which suggests acceleration.":"A curve that bends downward predicted best, which suggests a slowdown."}</p>`:"")+
+    `<p>Note the scale: Epoch's index is built so that each point means a similar step up in the difficulty of tests a model can pass. Steady gains here can still mean very rapid growth in practical ability. The projection is only a straight line continued forward, with a rough 90% range, not a forecast. <a href="https://epoch.ai/benchmarks/eci" target="_blank" rel="noopener">How Epoch builds the index</a>.</p>`;
+}
+$("hrange").addEventListener("click",e=>{const b=e.target.closest("[data-r]");if(!b)return;hRange=b.dataset.r;$("hrange").querySelectorAll("[data-r]").forEach(x=>x.setAttribute("aria-selected",x===b));drawProgress()});
+$("htrend").addEventListener("click",()=>{hTrend=!hTrend;$("htrend").setAttribute("aria-pressed",hTrend);$("htrend").textContent=hTrend?"Hide trend":"Show trend";$("progtechw").hidden=!hTrend;drawProgress()});
+
+/* ---------- How long can AI work on its own? ---------- */
+let mRel="h50";
+const fmtMin=v=>v<1?Math.round(v*60)+" sec":v<60?Math.round(v)+" min":v<1440?(v/60).toFixed(v<600?1:0).replace(/\.0$/,"")+" hr":(v/1440).toFixed(1).replace(/\.0$/,"")+" days";
+function drawMetr(){
+  const svg=$("metrc"),W=svg.clientWidth,H=svg.clientHeight;if(!W||!S?.metr?.length)return;
+  const pts=S.metr.filter(p=>p[mRel]>0).map(p=>({...p,t:+pd(p.date),v:p[mRel]}));const ev=frontierOf(pts,p=>p.v);
+  const x0=+new Date(2019,0,1),x1=+today()+YR*.05,ly0=Math.log2(Math.min(...pts.map(p=>p.v))/1.5),ly1=Math.log2(Math.max(...pts.map(p=>mRel==="h50"&&p.hi?p.hi:p.v))*1.3);
+  const m={l:58,r:16,t:16,b:30},X=t=>m.l+(t-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>m.t+(ly1-Math.log2(v))/(ly1-ly0)*(H-m.t-m.b);
+  let g="";for(const v of [1/12,1/2,2,8,30,120,480,1920,7680])if(Math.log2(v)>=ly0&&Math.log2(v)<=ly1)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(255,255,255,.06)"/><text x="${m.l-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="#62626e">${fmtMin(v)}</text>`;
+  g+=tickLabels(x0,x1,X,H);
+  for(const p of pts){if(mRel==="h50"&&p.lo&&p.hi)g+=`<line x1="${X(p.t)}" x2="${X(p.t)}" y1="${Y(p.hi)}" y2="${Y(Math.max(p.lo,2**ly0))}" stroke="${col(p.lab)}" opacity=".25"/>`;g+=`<circle cx="${X(p.t)}" cy="${Y(p.v)}" r="${ev.includes(p)?4.5:3}" fill="${col(p.lab)}" ${ev.includes(p)?'stroke="#0b0b10" stroke-width="2"':'opacity=".55"'}/>`}
+  // doubling time from frontier records
+  const dbl=list=>{if(list.length<3)return null;const f=polyfit(list.map(p=>p.t/YR),list.map(p=>Math.log2(p.v)),1);const s=f(1)-f(0);return s>0?{months:12/s,f}:null};
+  const all=dbl(ev),rec=dbl(ev.filter(p=>p.t>=+new Date(2024,0,1)));
+  if(all)g+=`<line x1="${X(x0)}" y1="${Y(2**all.f(x0/YR))}" x2="${X(ev[ev.length-1].t)}" y2="${Y(2**all.f(ev[ev.length-1].t/YR))}" stroke="#7cc4ff" stroke-width="1.5" stroke-dasharray="5 5" opacity=".7"/>`;
+  const last=ev[ev.length-1];if(W>=420)g+=`<text x="${X(last.t)-8}" y="${Y(last.v)-10}" text-anchor="end" font-size="12" font-weight="600" fill="#f4f4f6">${esc(last.name)}</text>`;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=g;
+  hoverLayer(svg,m,W,H,pts,X,p=>`<span class="k" style="background:${col(p.lab)}"></span><b>${esc(p.name)}</b><br>${esc(labName(p.lab))} · released ${esc(mo(new Date(p.t)))}<br>Tasks a skilled person needs <b>${fmtMin(p.v)}</b> for${mRel==="h50"&&p.lo?` <span class="mut">(likely ${fmtMin(p.lo)}–${fmtMin(p.hi)})</span>`:""}<br>${mRel==="h50"?"succeeds half the time":"succeeds 80% of the time"}`);
+  const newest=pts.reduce((a,b)=>b.t>a.t?b:a);
+  $("metrsum").innerHTML=`The best AI METR has measured, <b>${esc(last.name)}</b>, can finish tasks that take a skilled person about <b>${fmtMin(last.v)}</b>, succeeding ${mRel==="h50"?"half":"80%"} of the time.`+(all?` That length has doubled about every <b>${Math.round(all.months)} months</b> since 2019${rec?`, and every <b>${Math.round(rec.months)} months</b> since 2024`:""}.`:"")+` <span class="mut">Latest measurements: ${esc(mo(new Date(newest.t)))}. Newer models haven't been measured yet.</span>`;
+}
+$("mrel").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;mRel=b.dataset.m;$("mrel").querySelectorAll("[data-m]").forEach(x=>x.setAttribute("aria-selected",x===b));drawMetr()});
+
+/* ---------- Is downloadable AI catching up? ---------- */
+function drawGap(){
+  const svg=$("gapc"),W=svg.clientWidth,H=svg.clientHeight;if(!W||!S)return;
+  const x0=+new Date(2023,6,1),now=+today(),x1=now+YR*.03,all=pool().filter(p=>p.t>=x0-2*YR),open=all.filter(p=>p.open);
+  const fA=frontierOf(all,p=>p.eci),fO=frontierOf(open,p=>p.eci);if(fA.length<3||fO.length<2)return;
+  const vA=t=>atTime(fA,p=>p.eci,t),vO=t=>atTime(fO,p=>p.eci,t);
+  const y0=Math.floor((Math.min(vO(x0)??vA(x0)-20,vA(x0))-3)/10)*10,y1=Math.ceil((vA(now)+2)/10)*10;
+  const m={l:40,r:16,t:16,b:30},X=t=>m.l+(t-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>m.t+(y1-Math.max(v,y0))/(y1-y0)*(H-m.t-m.b);
+  const step=(ev,v)=>{let d=`M${X(x0)},${Y(v(x0)??ev[0].eci)}`;for(const p of ev.filter(p=>p.t>x0))d+=` L${X(p.t)},${Y(v(p.t-1))} L${X(p.t)},${Y(p.eci)}`;return d+` L${X(now)},${Y(v(now))}`};
+  let g="";for(let v=y0;v<=y1;v+=10)g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(255,255,255,.06)"/><text x="${m.l-8}" y="${Y(v)+4}" text-anchor="end" font-size="12" fill="#62626e">${v}</text>`;
+  g+=tickLabels(x0,x1,X,H);
+  g+=`<path d="${step(fA,vA)}" fill="none" stroke="#f4f4f6" stroke-width="2.2"/><path d="${step(fO,vO)}" fill="none" stroke="#86efac" stroke-width="2.2"/>`;
+  g+=`<text x="${X(now)-6}" y="${Y(vA(now))-8}" text-anchor="end" font-size="12" font-weight="600" fill="#f4f4f6">Best overall</text><text x="${X(now)-6}" y="${Y(vO(now))+16}" text-anchor="end" font-size="12" font-weight="600" fill="#86efac">Best downloadable</text>`;
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=g;
+  const marks=[];for(let t=x0;t<=now;t+=YR/24)marks.push({t});marks.push({t:now});
+  hoverLayer(svg,m,W,H,marks,X,p=>{const a=fA.filter(x=>x.t<=p.t).pop(),o=fO.filter(x=>x.t<=p.t).pop();return `<b>${esc(mo(new Date(p.t)))}</b><br><span class="k" style="background:#f4f4f6"></span>Best overall: ${a?`${esc(a.name)} <b>${a.eci.toFixed(1)}</b>`:"–"}<br><span class="k" style="background:#86efac"></span>Best downloadable: ${o?`${esc(o.name)} <b>${o.eci.toFixed(1)}</b>`:"–"}`});
+  const o=fO[fO.length-1],caught=fA.find(p=>p.eci>=o.eci),lag=caught?Math.round((now-caught.t)/(YR/12)):null;
+  const lagThen=(()=>{const t=now-YR,ov=vO(t),c=fA.find(p=>p.eci>=ov);return c?Math.round((t-c.t)/(YR/12)):null})();
+  $("gapsum").innerHTML=`The best free-to-download model, <b>${esc(o.name)}</b>, scores ${o.eci.toFixed(1)}: about where the best AI was <b>${lag} months ago</b>${lagThen!=null?` (a year ago the gap was ${lagThen} months)`:""}. Running it yourself needs a powerful computer; the list above shows what fits yours.`;
+}
+let rsz;addEventListener("resize",()=>{clearTimeout(rsz);rsz=setTimeout(()=>{drawProgress();drawMetr();drawGap();drawScatter()},150)});
+
 /* ---------- news page ---------- */
 const NTAGS=["Models","Products","Open models","Science","Robotics","Research","Tools"];
 let ntag="all";
 const dayLabel=d=>{const t=today(),diff=Math.round((Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())-Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()))/864e5);return diff===0?"Today":diff===1?"Yesterday":d.toLocaleDateString(undefined,{weekday:"long",month:"short",day:"numeric"})};
 const ago=iso=>{const m=(Date.now()-Date.parse(iso))/6e4;if(!(m>=0))return"";return m<2?"just now":m<60?Math.round(m)+" minutes ago":m<1440?Math.round(m/60)+(Math.round(m/60)===1?" hour ago":" hours ago"):Math.round(m/1440)+(Math.round(m/1440)===1?" day ago":" days ago")};
-function artCard(n,i,big){const u=safeUrl(n.url);const c=n.lab?col(n.lab):"var(--other)";return `<article class="card art" style="--c:${c}"><span class="halo"></span><div class="top"><span class="tg">${esc(n.tag||"News")}</span>${n.lab?`<span>${esc(labName(n.lab))}</span><span>·</span>`:""}<span>${esc(dayLabel(pd(n.date)))}</span>${big&&n.impact>=3?'<span class="big">Big story</span>':""}</div><h3>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n.title)}</a>`:esc(n.title)}</h3><p>${esc(n.summary||"")}</p><span class="src">Read at ${esc(n.source||"source")} →</span></article>`}
+function artCard(n,i,big){const u=safeUrl(n.url);const c=n.lab?col(n.lab):"var(--other)";return `<article class="card art" style="--c:${c}"><span class="halo"></span><div class="top"><span class="tg">${esc(n.tag||"News")}</span>${n.lab?`<span>${esc(labName(n.lab))}</span><span>·</span>`:""}<span>${esc(dayLabel(pd(n.date)))}</span>${big&&n.impact>=3?'<span class="big">Big story</span>':""}${n.status==="reported"?'<span class="rep" title="Based on reports, not an official announcement">Reported</span>':""}</div><h3>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n.title)}</a>`:esc(n.title)}</h3><p>${esc(n.summary||"")}</p>${n.why?`<p class="why"><b>Why it matters:</b> ${esc(n.why)}</p>`:""}<span class="src">Read at ${esc(n.source||"source")} →</span></article>`}
 function renderNewsPage(){
   if(!S)return;
   const all=(S.news||[]).filter(n=>n&&n.title&&okDate(n.date)).slice().sort((a,b)=>b.date.localeCompare(a.date)||(b.impact||1)-(a.impact||1));

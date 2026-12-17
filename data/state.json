@@ -929,46 +929,6 @@
     "tier": "server",
     "goodAt": "The highest-scoring downloadable model, but it needs data-center hardware.",
     "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
-   },
-   {
-    "name": "DeepSeek-V4.1-Flash-1214",
-    "lab": "DeepSeek",
-    "date": "2026-12-12",
-    "license": "mit",
-    "params": "763B",
-    "active": "",
-    "memGB": 458.9,
-    "memEstimated": true,
-    "tier": "server",
-    "goodAt": "A new open model from DeepSeek.",
-    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-   },
-   {
-    "name": "Inkling-2-Small",
-    "lab": "Thinking Machines",
-    "date": "2026-11-04",
-    "license": "apache-2.0",
-    "params": "594B",
-    "active": "",
-    "memGB": 357.4,
-    "memEstimated": true,
-    "tier": "server",
-    "goodAt": "A new open model from Thinking Machines.",
-    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-    "eci": 158.8
-   },
-   {
-    "name": "Molmo3-8B",
-    "lab": "Ai2",
-    "date": "2026-12-02",
-    "license": "apache-2.0",
-    "params": "9B",
-    "active": "",
-    "memGB": 6.2,
-    "memEstimated": true,
-    "tier": "laptop16",
-    "goodAt": "A new open model from Ai2.",
-    "url": "https://huggingface.co/allenai/Molmo3-8B"
    }
   ],
   "apps": [
