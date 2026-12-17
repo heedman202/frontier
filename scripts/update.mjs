@@ -14,6 +14,8 @@ const NOW = new Date();
 const TODAY = NOW.toISOString().slice(0, 10);
 const TAGS = ["Models", "Products", "Open models", "Science", "Robotics", "Research", "Tools"];
 const log = (...a) => console.log("[update]", ...a);
+// Never hang a run: give up after 6 minutes and keep the last good data.
+setTimeout(() => { console.log("[update] Took too long, stopping without saving"); process.exit(1); }, 6 * 60e3).unref();
 
 /* ---------- helpers ---------- */
 async function get(url, ms = 20000) {
@@ -79,7 +81,7 @@ async function askGemini(prompt) {
   for (const model of models) for (const wait of [0, 8000, 20000]) {
     if (wait) await new Promise(r => setTimeout(r, wait));
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-      method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": key },
+      method: "POST", signal: AbortSignal.timeout(60000), headers: { "content-type": "application/json", "x-goog-api-key": key },
       body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: "application/json", temperature: 0.2 } })
     });
     if (r.ok) { const j = await r.json(); log("Gemini model:", model); return j.candidates?.[0]?.content?.parts?.map(p => p.text).join("") || ""; }
@@ -93,7 +95,7 @@ async function askGroq(prompt) {
   const key = process.env.GROQ_API_KEY; if (!key) return null;
   const model = process.env.GROQ_MODEL || "llama-3.3-70b-versatile";
   const r = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-    method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + key },
+    method: "POST", signal: AbortSignal.timeout(60000), headers: { "content-type": "application/json", authorization: "Bearer " + key },
     body: JSON.stringify({ model, temperature: 0.2, response_format: { type: "json_object" }, messages: [{ role: "user", content: prompt }] })
   });
   if (!r.ok) throw new Error("Groq HTTP " + r.status + " " + (await r.text()).slice(0, 200));
@@ -209,7 +211,7 @@ try {
   const { execFileSync } = await import("node:child_process");
   const { tmpdir } = await import("node:os");
   const zip = tmpdir() + "/epoch_benchmarks.zip";
-  const r = await fetch("https://epoch.ai/data/benchmark_data.zip", { headers: { "user-agent": UA } });
+  const r = await fetch("https://epoch.ai/data/benchmark_data.zip", { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60000) });
   if (!r.ok) throw new Error("HTTP " + r.status);
   await writeFile(zip, Buffer.from(await r.arrayBuffer()));
   const csv = f => parseCSV(execFileSync("unzip", ["-p", zip, f], { encoding: "utf8", maxBuffer: 50e6 }));

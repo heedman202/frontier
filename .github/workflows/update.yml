@@ -1,12 +1,16 @@
 name: Update data
 
+# GitHub's own timer is best-effort and can skip runs for hours, so each run
+# keeps itself going: it updates every 15 minutes for about 5 hours, then
+# starts the next run. The timer below only restarts the loop if it ever stops.
 on:
   schedule:
-    - cron: "*/30 * * * *"   # every 30 minutes (GitHub may run it a few minutes late)
-  workflow_dispatch:         # lets you run it by hand from the Actions tab
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: update-data
@@ -15,24 +19,39 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Fetch new scores, releases and news
-        run: node scripts/update.mjs
+      - name: Update every 15 minutes
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
-      - name: Save changes
         run: |
           git config user.name "frontier-bot"
           git config user.email "frontier-bot@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet && exit 0
-          git commit -m "Update data"
-          git push
+          for i in $(seq 1 20); do
+            start=$(date +%s)
+            echo "::group::Update $i at $(date -u +%H:%M)"
+            git pull --rebase --quiet || true
+            node scripts/update.mjs || echo "Update failed; keeping the last good data"
+            node scripts/validate.mjs || { echo "Validation failed; discarding this update"; git checkout -- data; }
+            git add data
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Update data"
+              git push -q || { git pull --rebase --quiet && git push -q; } || echo "Push failed; will retry next round"
+            fi
+            echo "::endgroup::"
+            [ "$i" -lt 20 ] && sleep $(( 900 - ( $(date +%s) - start ) > 0 ? 900 - ( $(date +%s) - start ) : 0 ))
+          done
+      - name: Start the next run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          waiting=$(gh run list --workflow update.yml --json status --jq '[.[] | select(.status=="queued" or .status=="pending" or .status=="waiting")] | length')
+          if [ "$waiting" = "0" ]; then gh workflow run update.yml; else echo "A run is already waiting"; fi
