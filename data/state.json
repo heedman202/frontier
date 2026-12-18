@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T17:52:59.144Z",
+ "lastRefresh": "2026-12-18T18:37:58.535Z",
  "log": [
-  {
-   "at": "2026-12-18T06:20:48.464Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
-  },
   {
    "at": "2026-12-18T07:06:14.627Z",
    "summary": "0 updates:"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T17:52:59.144Z",
    "summary": "1 updates: News: GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time"
+  },
+  {
+   "at": "2026-12-18T18:37:58.535Z",
+   "summary": "1 updates: News: Google launches Gemini Helium, a fast new AI model for everyday work and AI agents"
   }
  ],
  "models": [
@@ -3411,6 +3411,17 @@
    "tag": "Models",
    "lab": "OpenAI",
    "impact": 1
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+   "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost.",
+   "tag": "Models",
+   "lab": "Anthropic",
+   "impact": 1,
+   "rough": true
   },
   {
    "date": "2026-12-17",
