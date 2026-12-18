@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T13:37:12.713Z",
+ "lastRefresh": "2026-12-18T13:52:12.375Z",
  "log": [
-  {
-   "at": "2026-12-17T23:05:13.287Z",
-   "summary": "1 updates: News: Hugging Face details guide for fine-tuning NVIDIA Nemotron 3.5 in AI agent systems"
-  },
   {
    "at": "2026-12-17T23:20:13.664Z",
    "summary": "3 updates: News: US private sector and government agencies hit by AI-powered cyberattacks; News: OpenAI introduces Skydive for real-time Mac computer control; New release: Skydive"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T13:37:12.713Z",
    "summary": "1 updates: News: AI agents struggle with social awareness in new benchmark"
+  },
+  {
+   "at": "2026-12-18T13:52:12.375Z",
+   "summary": "2 updates: News: Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’; News: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
   }
  ],
  "models": [
@@ -3307,6 +3307,17 @@
    "impact": 1
   },
   {
+   "date": "2026-12-18",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.",
+   "tag": "Science",
+   "lab": "Anthropic",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-17",
    "title": "OpenAI details Dynamic Weird Machine Programming for real-time cyberattack adaptation",
    "source": "The Decoder",
@@ -3642,6 +3653,17 @@
    "tag": "Research",
    "lab": "NVIDIA",
    "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "summary": "",
+   "tag": "Models",
+   "lab": "",
+   "impact": 1,
+   "rough": true
   },
   {
    "date": "2026-12-16",
