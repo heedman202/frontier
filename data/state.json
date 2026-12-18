@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-18T05:50:48.788Z",
+ "lastRefresh": "2026-12-18T06:20:48.464Z",
  "log": [
-  {
-   "at": "2026-12-17T17:34:56.350Z",
-   "summary": "3 updates: News: NVIDIA Omniverse Integrates Frontier AI Agents for 3D Simulation Workflows; News: Google Releases EmbeddingGemma for Biomedical Applications; New release: EmbeddingGemma for Biomedicine"
-  },
   {
    "at": "2026-12-17T17:49:56.584Z",
    "summary": "4 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.1/$0.4; News: Try the new Google Finance app on iOS for real-time market data and instant insights.; News: Arm and Anthropic want one standard for AI agents in robotics and industry; News: Google Finance lands on iPhone with AI answers…"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T05:50:48.788Z",
    "summary": "1 updates: News: Google DeepMind announces Lyria 4 music generation model"
+  },
+  {
+   "at": "2026-12-18T06:20:48.464Z",
+   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
   }
  ],
  "models": [
@@ -296,8 +296,8 @@
    "date": "2026-08-13",
    "eci": 155.9,
    "open": true,
-   "priceIn": 0.66,
-   "priceOut": 1.98
+   "priceIn": 1.32,
+   "priceOut": 3.96
   },
   {
    "name": "DeepSeek V4.1 Flash",
