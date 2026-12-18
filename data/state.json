@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T20:07:58.409Z",
+ "lastRefresh": "2026-12-18T20:52:58.345Z",
  "log": [
-  {
-   "at": "2026-12-18T10:36:15.162Z",
-   "summary": "1 updates: News: Nous Research launches Hermes agent app for mobile devices"
-  },
   {
    "at": "2026-12-18T10:51:14.621Z",
    "summary": "1 updates: News: Perplexity wades into the AI coding wars with model-agnostic agents"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T20:07:58.409Z",
    "summary": "3 updates: News: OpenAI evaluates human oversight in AI-driven research; News: Google highlights its 2026 research progress for the agentic era; News: What artists taught us about creative tools in 2026"
+  },
+  {
+   "at": "2026-12-18T20:52:58.345Z",
+   "summary": "1 updates: News: Anthropic wants to pace AI development. Wall Street is betting on acceleration."
   }
  ],
  "models": [
@@ -3481,6 +3481,17 @@
    "tag": "Research",
    "lab": "Google",
    "impact": 1
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "tag": "Research",
+   "lab": "Anthropic",
+   "impact": 1,
+   "rough": true
   },
   {
    "date": "2026-12-17",
