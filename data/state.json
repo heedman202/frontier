@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T10:06:15.002Z",
+ "lastRefresh": "2026-12-18T10:21:15.191Z",
  "log": [
-  {
-   "at": "2026-12-17T18:49:57.158Z",
-   "summary": "1 updates: News: Anthropic publishes hundreds of AI-generated biology hypotheses"
-  },
   {
    "at": "2026-12-17T19:04:56.459Z",
    "summary": "1 updates: News: People are going viral turning GPT-6.3 Astra into a surveillance machine"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T10:06:15.002Z",
    "summary": "1 updates: News: Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more"
+  },
+  {
+   "at": "2026-12-18T10:21:15.191Z",
+   "summary": "2 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98; News: Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more"
   }
  ],
  "models": [
@@ -296,8 +296,8 @@
    "date": "2026-08-13",
    "eci": 155.9,
    "open": true,
-   "priceIn": 1.32,
-   "priceOut": 3.96
+   "priceIn": 0.66,
+   "priceOut": 1.98
   },
   {
    "name": "DeepSeek V4.1 Flash",
