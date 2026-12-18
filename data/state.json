@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T20:53:19.365Z",
+ "lastRefresh": "2026-12-18T21:53:20.091Z",
  "log": [
-  {
-   "at": "2026-12-18T11:21:14.956Z",
-   "summary": "2 updates: News: Perplexity wades into the AI coding wars with model-agnostic agents; News: Meta's new voice model keeps talking while a text model does the heavy lifting"
-  },
   {
    "at": "2026-12-18T12:07:12.808Z",
    "summary": "1 updates: News: Perplexity launches coding agents for engineers"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T20:53:19.365Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-18T21:53:20.091Z",
+   "summary": "1 updates: News: Anthropic wants to pace AI development. Wall Street is betting on acceleration."
   }
  ],
  "models": [
@@ -3480,6 +3480,16 @@
    "summary": "Google reflects on a year of research advancements that shaped how people solve problems and create with AI.",
    "tag": "Research",
    "lab": "Google",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+   "tag": "Research",
+   "lab": "Anthropic",
    "impact": 1
   },
   {
