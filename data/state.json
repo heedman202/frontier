@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T19:52:58.604Z",
+ "lastRefresh": "2026-12-18T20:07:58.409Z",
  "log": [
-  {
-   "at": "2026-12-18T10:21:15.191Z",
-   "summary": "2 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98; News: Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more"
-  },
   {
    "at": "2026-12-18T10:36:15.162Z",
    "summary": "1 updates: News: Nous Research launches Hermes agent app for mobile devices"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T19:52:58.604Z",
    "summary": "2 updates: News: OpenAI details Intelligent UI framework for ChatGPT; News: OpenAI introduces ChatGPT Marketing plugin"
+  },
+  {
+   "at": "2026-12-18T20:07:58.409Z",
+   "summary": "3 updates: News: OpenAI evaluates human oversight in AI-driven research; News: Google highlights its 2026 research progress for the agentic era; News: What artists taught us about creative tools in 2026"
   }
  ],
  "models": [
@@ -3463,6 +3463,26 @@
    "impact": 1
   },
   {
+   "date": "2026-12-18",
+   "title": "OpenAI evaluates human oversight in AI-driven research",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "summary": "OpenAI is tracking how humans oversee its Codex model during experimental design and how often researchers can spot the model's choices.",
+   "tag": "Research",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Google highlights its 2026 research progress for the agentic era",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "summary": "Google reflects on a year of research advancements that shaped how people solve problems and create with AI.",
+   "tag": "Research",
+   "lab": "Google",
+   "impact": 1
+  },
+  {
    "date": "2026-12-17",
    "title": "OpenAI details Dynamic Weird Machine Programming for real-time cyberattack adaptation",
    "source": "The Decoder",
@@ -3817,6 +3837,16 @@
    "summary": "OpenAI launched a new marketing tool for ChatGPT that turns customer research into campaign briefs, on-brand emails, ads, and videos.",
    "tag": "Products",
    "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "What artists taught us about creative tools in 2026",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "summary": "Google shares four takeaways from filmmakers, musicians, and designers on what they need from creative AI tools in 2026.",
+   "tag": "Products",
+   "lab": "Google",
    "impact": 1
   },
   {
