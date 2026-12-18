@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T11:21:14.956Z",
+ "lastRefresh": "2026-12-18T12:07:12.808Z",
  "log": [
-  {
-   "at": "2026-12-17T19:49:57.220Z",
-   "summary": "1 updates: News: LG announces \"AI sidekick\" software for its 2027 monitors"
-  },
   {
    "at": "2026-12-17T20:04:56.638Z",
    "summary": "1 updates: News: Claude's new Quick Write feature lets you dictate into almost any desktop app"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T11:21:14.956Z",
    "summary": "2 updates: News: Perplexity wades into the AI coding wars with model-agnostic agents; News: Meta's new voice model keeps talking while a text model does the heavy lifting"
+  },
+  {
+   "at": "2026-12-18T12:07:12.808Z",
+   "summary": "1 updates: News: Perplexity launches coding agents for engineers"
   }
  ],
  "models": [
@@ -3238,6 +3238,17 @@
   },
   {
    "date": "2026-12-18",
+   "title": "Perplexity launches coding agents for engineers",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+   "summary": "Perplexity has introduced Perplexity for Engineering, a set of coding agents designed to assist software developers. The new tool competes directly with developer-focused systems like Claude Code and OpenAI's Codex.",
+   "tag": "Tools",
+   "lab": "Perplexity",
+   "impact": 2,
+   "why": "It gives software developers an alternative agent-based tool for writing and managing code without being locked into a single AI model."
+  },
+  {
+   "date": "2026-12-18",
    "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
    "source": "The Decoder",
    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
@@ -3245,28 +3256,6 @@
    "tag": "Tools",
    "lab": "Google",
    "impact": 1
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-   "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .",
-   "tag": "Models",
-   "lab": "OpenAI",
-   "impact": 1,
-   "rough": true
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
-   "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder .",
-   "tag": "Models",
-   "lab": "Meta",
-   "impact": 1,
-   "rough": true
   },
   {
    "date": "2026-12-17",
