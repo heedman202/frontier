@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T19:07:58.358Z",
+ "lastRefresh": "2026-12-18T19:22:59.151Z",
  "log": [
-  {
-   "at": "2026-12-18T09:06:15.170Z",
-   "summary": "1 updates: News: Google will ban AI agents from accessing its ad platforms starting in January 2027"
-  },
   {
    "at": "2026-12-18T10:06:15.002Z",
    "summary": "1 updates: News: Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T19:07:58.358Z",
    "summary": "3 updates: News: Google launches Gemini Helium for everyday tasks and AI agents; New release: Gemini Helium; News: Europe purchases Greyshark drones for underwater infrastructure protection"
+  },
+  {
+   "at": "2026-12-18T19:22:59.151Z",
+   "summary": "1 updates: News: Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks"
   }
  ],
  "models": [
@@ -3440,6 +3440,16 @@
    "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices.",
    "tag": "Models",
    "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+   "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance.",
+   "tag": "Products",
+   "lab": "Microsoft",
    "impact": 1
   },
   {
