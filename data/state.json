@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T17:07:58.471Z",
+ "lastRefresh": "2026-12-18T17:52:59.144Z",
  "log": [
-  {
-   "at": "2026-12-18T05:50:48.788Z",
-   "summary": "1 updates: News: Google DeepMind announces Lyria 4 music generation model"
-  },
   {
    "at": "2026-12-18T06:20:48.464Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T17:07:58.471Z",
    "summary": "1 updates: News: Anthropic launches $100M grant program to test biology hypotheses"
+  },
+  {
+   "at": "2026-12-18T17:52:59.144Z",
+   "summary": "1 updates: News: GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time"
   }
  ],
  "models": [
@@ -3400,6 +3400,16 @@
    "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
    "tag": "Tools",
    "lab": "Google",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-18",
+   "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+   "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices.",
+   "tag": "Models",
+   "lab": "OpenAI",
    "impact": 1
   },
   {
