@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-18T05:20:48.190Z",
+ "lastRefresh": "2026-12-18T05:50:48.788Z",
  "log": [
-  {
-   "at": "2026-12-17T17:19:55.950Z",
-   "summary": "3 updates: News: Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents; News: Try the new Google Finance app on iOS for real-time market data and instant insights.; News: Google Finance lands on iPhone with AI answers about your portfolio"
-  },
   {
    "at": "2026-12-17T17:34:56.350Z",
    "summary": "3 updates: News: NVIDIA Omniverse Integrates Frontier AI Agents for 3D Simulation Workflows; News: Google Releases EmbeddingGemma for Biomedical Applications; New release: EmbeddingGemma for Biomedicine"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T05:20:48.190Z",
    "summary": "1 updates: News: Hugging Face analyzes prompt language effects on Arabic automatic speech recognition with NVIDIA Nemotron 3.5 Transcribe"
+  },
+  {
+   "at": "2026-12-18T05:50:48.788Z",
+   "summary": "1 updates: News: Google DeepMind announces Lyria 4 music generation model"
   }
  ],
  "models": [
@@ -3916,6 +3916,17 @@
    "lab": "Hugging Face",
    "impact": 2,
    "why": "It makes generative AI tools more accessible by running client-side without requiring cloud infrastructure."
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Google DeepMind announces Lyria 4 music generation model",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "summary": "Google DeepMind has announced Lyria 4, a new music generation model designed to evolve music creation into a co-production process between humans and AI.",
+   "tag": "Models",
+   "lab": "Google",
+   "impact": 2,
+   "why": "It introduces a new capability for collaborative AI music production."
   },
   {
    "date": "2026-12-15",
