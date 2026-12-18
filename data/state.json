@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T09:06:15.170Z",
+ "lastRefresh": "2026-12-18T10:06:15.002Z",
  "log": [
-  {
-   "at": "2026-12-17T18:19:56.641Z",
-   "summary": "5 updates: Test results updated: arc (top: GPT-6.2 Astra 95.8%); News: Meta’s Muse wants to be the voice of your app; News: Claude will now let you trigger tasks and write emails by voice; News: You can use Claude to dictate text in other apps and websites now"
-  },
   {
    "at": "2026-12-17T18:49:57.158Z",
    "summary": "1 updates: News: Anthropic publishes hundreds of AI-generated biology hypotheses"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T09:06:15.170Z",
    "summary": "1 updates: News: Google will ban AI agents from accessing its ad platforms starting in January 2027"
+  },
+  {
+   "at": "2026-12-18T10:06:15.002Z",
+   "summary": "1 updates: News: Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more"
   }
  ],
  "models": [
@@ -3234,6 +3234,17 @@
    "tag": "Tools",
    "lab": "Google",
    "impact": 1
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+   "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents.",
+   "tag": "Open models",
+   "lab": "",
+   "impact": 1,
+   "rough": true
   },
   {
    "date": "2026-12-17",
