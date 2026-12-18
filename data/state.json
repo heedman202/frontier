@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T12:37:12.982Z",
+ "lastRefresh": "2026-12-18T13:37:12.713Z",
  "log": [
-  {
-   "at": "2026-12-17T20:49:56.555Z",
-   "summary": "1 updates: News: Autofac applies industrial automation to metal piping production"
-  },
   {
    "at": "2026-12-17T23:05:13.287Z",
    "summary": "1 updates: News: Hugging Face details guide for fine-tuning NVIDIA Nemotron 3.5 in AI agent systems"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T12:37:12.982Z",
    "summary": "4 updates: News: Meta releases Muse Realtime Voice model; New release: Muse Realtime Voice; News: Mistral releases Mistral 5 Flash and Nano open-weight models; New release: Mistral 5 Flash and Nano"
+  },
+  {
+   "at": "2026-12-18T13:37:12.713Z",
+   "summary": "1 updates: News: AI agents struggle with social awareness in new benchmark"
   }
  ],
  "models": [
@@ -3284,6 +3284,17 @@
    "lab": "Mistral",
    "impact": 2,
    "why": "It introduces a powerful new open model option that outperforms previous larger versions while remaining lightweight."
+  },
+  {
+   "date": "2026-12-18",
+   "title": "AI agents struggle with social awareness in new benchmark",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+   "summary": "Scale Labs introduced PSI Bench to test how AI agents manage everyday tasks across several weeks, including calendar scheduling and group chats. The highest-performing model, GPT-6.3 Astra, completed only about 52 percent of the tasks, often failing to recognize social cues or confirm actions before taking them.",
+   "tag": "Research",
+   "lab": "Scale Labs",
+   "impact": 2,
+   "why": "It highlights persistent weaknesses in how frontier AI models handle real-world tasks and social expectations over extended periods."
   },
   {
    "date": "2026-12-18",
