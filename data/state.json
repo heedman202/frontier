@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T12:22:12.439Z",
+ "lastRefresh": "2026-12-18T12:37:12.982Z",
  "log": [
-  {
-   "at": "2026-12-17T20:34:56.919Z",
-   "summary": "1 updates: News: Hugging Face updates Molmo 3 integration for vLLM"
-  },
   {
    "at": "2026-12-17T20:49:56.555Z",
    "summary": "1 updates: News: Autofac applies industrial automation to metal piping production"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T12:22:12.439Z",
    "summary": "1 updates: News: Meta's new voice model keeps talking while a text model does the heavy lifting"
+  },
+  {
+   "at": "2026-12-18T12:37:12.982Z",
+   "summary": "4 updates: News: Meta releases Muse Realtime Voice model; New release: Muse Realtime Voice; News: Mistral releases Mistral 5 Flash and Nano open-weight models; New release: Mistral 5 Flash and Nano"
   }
  ],
  "models": [
@@ -800,6 +800,22 @@
   ]
  },
  "releases": [
+  {
+   "date": "2026-12-18",
+   "lab": "Meta",
+   "model": "Muse Realtime Voice",
+   "note": "A real-time voice generation model designed to power speech features in AI agents.",
+   "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+   "open": false
+  },
+  {
+   "date": "2026-12-18",
+   "lab": "Mistral",
+   "model": "Mistral 5 Flash and Nano",
+   "note": "Two new open-weight models that outperform previous larger versions while remaining compact.",
+   "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+   "open": true
+  },
   {
    "date": "2026-12-17",
    "lab": "Hugging Face",
@@ -3249,6 +3265,28 @@
   },
   {
    "date": "2026-12-18",
+   "title": "Meta releases Muse Realtime Voice model",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+   "summary": "Meta has introduced Muse Realtime Voice, a new voice model designed to handle speech generation while a separate text model processes heavy tasks.",
+   "tag": "Models",
+   "lab": "Meta",
+   "impact": 2,
+   "why": "It gives developers a new specialized component for building responsive, real-time voice applications."
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Mistral releases Mistral 5 Flash and Nano open-weight models",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+   "summary": "Mistral has launched two new open-weight models, Mistral 5 Flash and Nano, with the Flash version scoring 40 on the Artificial Analysis Intelligence Index.",
+   "tag": "Open models",
+   "lab": "Mistral",
+   "impact": 2,
+   "why": "It introduces a powerful new open model option that outperforms previous larger versions while remaining lightweight."
+  },
+  {
+   "date": "2026-12-18",
    "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
    "source": "The Decoder",
    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
@@ -3256,17 +3294,6 @@
    "tag": "Tools",
    "lab": "Google",
    "impact": 1
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
-   "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder .",
-   "tag": "Models",
-   "lab": "Meta",
-   "impact": 1,
-   "rough": true
   },
   {
    "date": "2026-12-17",
