@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T16:22:58.688Z",
+ "lastRefresh": "2026-12-18T16:37:58.823Z",
  "log": [
-  {
-   "at": "2026-12-18T04:05:49.108Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
-  },
   {
    "at": "2026-12-18T05:20:48.190Z",
    "summary": "1 updates: News: Hugging Face analyzes prompt language effects on Arabic automatic speech recognition with NVIDIA Nemotron 3.5 Transcribe"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T16:22:58.688Z",
    "summary": "6 updates: New score: Mistral 5 Flash Preview 160.4; Local model score: Qwen4-35B-A3B 151.3; Local model score: DeepSeek V4.1 Flash 1017 159; Local model score: Kimi K3.1 Pro 161.1"
+  },
+  {
+   "at": "2026-12-18T16:37:58.823Z",
+   "summary": "2 updates: News: Introducing GPT-Live-1.2 with full-duplex video; News: Google drops AI version numbers, announces Gemini Helium as new lightweight option"
   }
  ],
  "models": [
@@ -3278,7 +3278,9 @@
    "lab": "Mistral",
    "model": "Mistral 5 Flash Preview",
    "eci": 160.4,
-   "open": true
+   "open": true,
+   "lo": 157.9,
+   "hi": 163.1
   }
  ],
  "news": [
@@ -3361,21 +3363,30 @@
   },
   {
    "date": "2026-12-18",
+   "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs.",
+   "tag": "Tools",
+   "lab": "Google",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-18",
    "title": "Introducing GPT-Live-1.2 with full-duplex video",
    "source": "OpenAI",
    "url": "https://openai.com/index/introducing-gpt-live-1-2",
    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
    "tag": "Products",
    "lab": "OpenAI",
-   "impact": 2,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-18",
-   "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-   "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs.",
+   "title": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
    "tag": "Tools",
    "lab": "Google",
    "impact": 1
