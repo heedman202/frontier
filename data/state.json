@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-18T04:05:49.108Z",
+ "lastRefresh": "2026-12-18T05:20:48.190Z",
  "log": [
-  {
-   "at": "2026-12-17T17:04:55.720Z",
-   "summary": "2 updates: News: Pocket says it has sold 600k devices as it preps to launch an agent for work automation; News: OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues"
-  },
   {
    "at": "2026-12-17T17:19:55.950Z",
    "summary": "3 updates: News: Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents; News: Try the new Google Finance app on iOS for real-time market data and instant insights.; News: Google Finance lands on iPhone with AI answers about your portfolio"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T04:05:49.108Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
+  },
+  {
+   "at": "2026-12-18T05:20:48.190Z",
+   "summary": "1 updates: News: Hugging Face analyzes prompt language effects on Arabic automatic speech recognition with NVIDIA Nemotron 3.5 Transcribe"
   }
  ],
  "models": [
@@ -3550,6 +3550,16 @@
    "summary": "Hugging Face published a technical guide on fine-tuning the NVIDIA Nemotron 3.5 model to manage model handoffs in multi-agent workflows.",
    "tag": "Tools",
    "lab": "Hugging Face",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Hugging Face analyzes prompt language effects on Arabic automatic speech recognition with NVIDIA Nemotron 3.5 Transcribe",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "summary": "Hugging Face published an analysis examining how prompt language impacts Arabic automatic speech recognition performance using the NVIDIA Nemotron 3.5 Transcribe model.",
+   "tag": "Research",
+   "lab": "NVIDIA",
    "impact": 1
   },
   {
