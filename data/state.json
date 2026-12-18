@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-17T23:20:13.664Z",
+ "lastRefresh": "2026-12-18T01:20:13.386Z",
  "log": [
-  {
-   "at": "2026-12-17T15:49:13.192Z",
-   "summary": "2 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.1/$0.4; News: Frontier labs aren’t opening up AI chatbots for user safety testing"
-  },
   {
    "at": "2026-12-17T16:04:12.537Z",
    "summary": "2 updates: Price: DeepSeek V4.1 Flash 1017 $0.1/$0.4 → $0.045/$0.25; News: Frontier labs aren’t opening up AI chatbots for user safety testing"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-17T23:20:13.664Z",
    "summary": "3 updates: News: US private sector and government agencies hit by AI-powered cyberattacks; News: OpenAI introduces Skydive for real-time Mac computer control; New release: Skydive"
+  },
+  {
+   "at": "2026-12-18T01:20:13.386Z",
+   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
   }
  ],
  "models": [
@@ -296,8 +296,8 @@
    "date": "2026-08-13",
    "eci": 155.9,
    "open": true,
-   "priceIn": 0.66,
-   "priceOut": 1.98
+   "priceIn": 1.32,
+   "priceOut": 3.96
   },
   {
    "name": "DeepSeek V4.1 Flash",
