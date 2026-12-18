@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-18T01:35:13.746Z",
+ "lastRefresh": "2026-12-18T03:50:49.016Z",
  "log": [
-  {
-   "at": "2026-12-17T16:34:55.442Z",
-   "summary": "3 updates: News: A look back at AI developments in 2026; News: AI uncovers 1593 Shakespeare court document; News: Hugging Face introduces SmolSwarm for collaborative learning"
-  },
   {
    "at": "2026-12-17T16:49:55.514Z",
    "summary": "4 updates: Local model score: Qwen3.8 27B 151.5; Local model score: gpt-oss-120b 140.3; Local model score: DeepSeek V4.1 Flash 1017 158.8; News: Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T01:35:13.746Z",
    "summary": "2 updates: News: Thinking Machines launches real-time AI model; New release: Thinking Machines Real-Time AI Model"
+  },
+  {
+   "at": "2026-12-18T03:50:49.016Z",
+   "summary": "1 updates: Price: Amazon Ergo $1/$3 → $0.78/$2.34"
   }
  ],
  "models": [
@@ -373,8 +373,8 @@
    "date": "2026-12-01",
    "eci": 157.7,
    "open": true,
-   "priceIn": 1,
-   "priceOut": 3
+   "priceIn": 0.78,
+   "priceOut": 2.34
   },
   {
    "name": "Claude Fable 5.1",
