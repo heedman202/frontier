@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T16:07:12.651Z",
+ "lastRefresh": "2026-12-18T16:22:58.688Z",
  "log": [
-  {
-   "at": "2026-12-18T03:50:49.016Z",
-   "summary": "1 updates: Price: Amazon Ergo $1/$3 → $0.78/$2.34"
-  },
   {
    "at": "2026-12-18T04:05:49.108Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T16:07:12.651Z",
    "summary": "2 updates: News: OpenAI updates ChatGPT with live video chat; New release: GPT-Live-1.2"
+  },
+  {
+   "at": "2026-12-18T16:22:58.688Z",
+   "summary": "6 updates: New score: Mistral 5 Flash Preview 160.4; Local model score: Qwen4-35B-A3B 151.3; Local model score: DeepSeek V4.1 Flash 1017 159; Local model score: Kimi K3.1 Pro 161.1"
   }
  ],
  "models": [
@@ -104,7 +104,7 @@
    "name": "Claude Opus 4.8",
    "lab": "Anthropic",
    "date": "2026-05-28",
-   "eci": 159.7,
+   "eci": 159.8,
    "priceIn": 5,
    "priceOut": 25
   },
@@ -112,7 +112,7 @@
    "name": "Claude Fable 5",
    "lab": "Anthropic",
    "date": "2026-06-09",
-   "eci": 163.7,
+   "eci": 164,
    "priceIn": 10,
    "priceOut": 50
   },
@@ -120,7 +120,7 @@
    "name": "Claude Opus 5",
    "lab": "Anthropic",
    "date": "2026-07-24",
-   "eci": 164.2,
+   "eci": 164.4,
    "priceIn": 5,
    "priceOut": 25
   },
@@ -128,7 +128,7 @@
    "name": "Claude Sonnet 5.5",
    "lab": "Anthropic",
    "date": "2026-09-28",
-   "eci": 165.7,
+   "eci": 166,
    "priceIn": 2,
    "priceOut": 10
   },
@@ -136,7 +136,7 @@
    "name": "Claude Fable 5.2",
    "lab": "Anthropic",
    "date": "2026-11-09",
-   "eci": 172.1,
+   "eci": 172.5,
    "priceIn": 8,
    "priceOut": 40
   },
@@ -152,7 +152,7 @@
    "name": "GPT-5.4 Pro",
    "lab": "OpenAI",
    "date": "2026-03-05",
-   "eci": 160.2,
+   "eci": 160.3,
    "priceIn": 30,
    "priceOut": 180
   },
@@ -160,7 +160,7 @@
    "name": "GPT-5.5 Pro",
    "lab": "OpenAI",
    "date": "2026-04-23",
-   "eci": 162.7,
+   "eci": 162.8,
    "priceIn": 30,
    "priceOut": 180
   },
@@ -168,7 +168,7 @@
    "name": "GPT-5.6 Sol",
    "lab": "OpenAI",
    "date": "2026-07-09",
-   "eci": 162.8,
+   "eci": 163,
    "priceIn": 5,
    "priceOut": 30
   },
@@ -176,7 +176,7 @@
    "name": "GPT-6 Sol",
    "lab": "OpenAI",
    "date": "2026-09-22",
-   "eci": 163.3,
+   "eci": 163.6,
    "priceIn": 2,
    "priceOut": 10
   },
@@ -192,7 +192,7 @@
    "name": "GPT-6.2 Astra",
    "lab": "OpenAI",
    "date": "2026-11-17",
-   "eci": 170.6,
+   "eci": 170.9,
    "priceIn": 8,
    "priceOut": 40
   },
@@ -200,7 +200,7 @@
    "name": "GPT-6.2 Sol",
    "lab": "OpenAI",
    "date": "2026-11-17",
-   "eci": 168.2,
+   "eci": 168.5,
    "priceIn": 2,
    "priceOut": 10
   },
@@ -208,7 +208,7 @@
    "name": "Gemini 3.1 Pro",
    "lab": "Google",
    "date": "2026-02-19",
-   "eci": 156.1,
+   "eci": 156.3,
    "priceIn": 2,
    "priceOut": 12
   },
@@ -216,7 +216,7 @@
    "name": "Gemini 3.8 Flash",
    "lab": "Google",
    "date": "2026-09-02",
-   "eci": 158.6,
+   "eci": 159,
    "priceIn": 0.825,
    "priceOut": 4.125
   },
@@ -224,7 +224,7 @@
    "name": "Gemini 4 Argon",
    "lab": "Google",
    "date": "2026-10-13",
-   "eci": 166.1,
+   "eci": 166.5,
    "priceIn": 4,
    "priceOut": 20
   },
@@ -232,7 +232,7 @@
    "name": "Gemini 4 Carbon",
    "lab": "Google",
    "date": "2026-11-10",
-   "eci": 168.6,
+   "eci": 169.1,
    "priceIn": 4,
    "priceOut": 20
   },
@@ -254,7 +254,7 @@
    "name": "Muse Spark 1.3",
    "lab": "Meta",
    "date": "2026-09-02",
-   "eci": 158.2,
+   "eci": 158.3,
    "priceIn": 1.25,
    "priceOut": 4.25
   },
@@ -262,7 +262,7 @@
    "name": "Muse Wonder",
    "lab": "Meta",
    "date": "2026-10-12",
-   "eci": 161.3,
+   "eci": 161.5,
    "priceIn": 4,
    "priceOut": 20
   },
@@ -270,7 +270,7 @@
    "name": "Muse Ember 1.1",
    "lab": "Meta",
    "date": "2026-12-08",
-   "eci": 160.3,
+   "eci": 160.6,
    "priceIn": 0.07,
    "priceOut": 0.35
   },
@@ -278,7 +278,7 @@
    "name": "Grok 4.6",
    "lab": "xAI",
    "date": "2026-08-12",
-   "eci": 157.7,
+   "eci": 157.8,
    "priceIn": 2,
    "priceOut": 6
   },
@@ -327,7 +327,7 @@
    "name": "Qwen 3.8 Max",
    "lab": "Alibaba",
    "date": "2026-08-02",
-   "eci": 157.4
+   "eci": 157.6
   },
   {
    "name": "Qwen4-Max",
@@ -348,14 +348,14 @@
    "name": "Kimi K3.1 Pro",
    "lab": "Moonshot",
    "date": "2026-10-23",
-   "eci": 160.8,
+   "eci": 161.1,
    "open": true
   },
   {
    "name": "GLM-5.4",
    "lab": "Z.ai",
    "date": "2026-11-23",
-   "eci": 156.7,
+   "eci": 157.2,
    "priceIn": 1.4,
    "priceOut": 4.4
   },
@@ -371,7 +371,7 @@
    "name": "Amazon Ergo",
    "lab": "Amazon",
    "date": "2026-12-01",
-   "eci": 157.7,
+   "eci": 157.2,
    "open": true,
    "priceIn": 0.78,
    "priceOut": 2.34
@@ -380,7 +380,7 @@
    "name": "Claude Fable 5.1",
    "lab": "Anthropic",
    "date": "2026-09-01",
-   "eci": 166.1,
+   "eci": 166.4,
    "priceIn": 10,
    "priceOut": 50
   },
@@ -388,7 +388,7 @@
    "name": "Claude Opus 5.5",
    "lab": "Anthropic",
    "date": "2026-09-22",
-   "eci": 167.9,
+   "eci": 168.2,
    "priceIn": 4,
    "priceOut": 20
   },
@@ -396,7 +396,7 @@
    "name": "GPT-6 Astra",
    "lab": "OpenAI",
    "date": "2026-09-03",
-   "eci": 168.7,
+   "eci": 169.1,
    "priceIn": 10,
    "priceOut": 50
   },
@@ -404,7 +404,7 @@
    "name": "GPT-6.1 Sol",
    "lab": "OpenAI",
    "date": "2026-09-29",
-   "eci": 168,
+   "eci": 168.3,
    "priceIn": 2,
    "priceOut": 10
   },
@@ -412,7 +412,7 @@
    "name": "Gemini 4 Hydrogen",
    "lab": "Google",
    "date": "2026-11-12",
-   "eci": 165.6,
+   "eci": 165.9,
    "priceIn": 1.5,
    "priceOut": 7.5
   },
@@ -459,7 +459,7 @@
    "name": "GPT-6.3 Astra",
    "lab": "OpenAI",
    "date": "2026-12-11",
-   "eci": 175.1,
+   "eci": 174.7,
    "priceIn": 8,
    "priceOut": 40
   },
@@ -467,7 +467,7 @@
    "name": "Tencent Hy4",
    "lab": "Tencent",
    "date": "2026-11-04",
-   "eci": 160.6,
+   "eci": 160.8,
    "open": true
   },
   {
@@ -483,8 +483,34 @@
    "name": "Beam 1.0",
    "lab": "Reflection",
    "date": "2026-10-05",
-   "eci": 151.2,
+   "eci": 151,
    "open": true
+  },
+  {
+   "name": "Mistral 5 Flash Preview",
+   "lab": "Mistral",
+   "date": "2026-12-17",
+   "eci": 160.4,
+   "open": true,
+   "priceIn": 0.084,
+   "priceOut": 0.24
+  },
+  {
+   "name": "Muse Ember",
+   "lab": "Meta",
+   "date": "2026-11-09",
+   "eci": 158.3,
+   "priceIn": 0.1,
+   "priceOut": 0.5
+  },
+  {
+   "name": "GLM-5.3-Flash",
+   "lab": "Z.ai",
+   "date": "2026-08-20",
+   "eci": 153.7,
+   "open": true,
+   "priceIn": 0.042,
+   "priceOut": 0.184
   }
  ],
  "benchmarks": {
@@ -1143,7 +1169,7 @@
     "license": "Apache 2.0",
     "params": "35B",
     "active": "3B",
-    "eci": 151.2,
+    "eci": 151.3,
     "memGB": 22,
     "tier": "laptop32",
     "goodAt": "This month's popular pick: fast for its size, reads images and video, 1M-token memory.",
@@ -1169,7 +1195,7 @@
     "license": "MIT",
     "params": "552B",
     "active": "16B",
-    "eci": 158.8,
+    "eci": 159,
     "memGB": 331,
     "memEstimated": true,
     "tier": "server",
@@ -1183,7 +1209,7 @@
     "license": "Restricted open",
     "params": "2.8T",
     "active": "104B",
-    "eci": 160.8,
+    "eci": 161.1,
     "memGB": 1680,
     "memEstimated": true,
     "tier": "server",
@@ -1216,7 +1242,7 @@
     "tier": "server",
     "goodAt": "General-purpose conversation and everyday text tasks.",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-    "eci": 158.8
+    "eci": 159
    }
   ],
   "apps": [
@@ -1325,7 +1351,7 @@
    "date": "2023-02-24",
    "lab": "Meta",
    "model": "LLaMA-65B",
-   "eci": 102,
+   "eci": 101.8,
    "open": true,
    "also": [
     "LLaMA-33B",
@@ -1340,8 +1366,8 @@
    "model": "GPT-4 (Mar 2023)",
    "eci": 121.6,
    "note": "A big jump that set the bar for 2023.",
-   "lo": 118,
-   "hi": 124.9
+   "lo": 117.8,
+   "hi": 125
   },
   {
    "date": "2023-03-14",
@@ -1353,10 +1379,10 @@
    "date": "2023-03-20",
    "lab": "Cerebras Systems",
    "model": "Cerebras-GPT-13B",
-   "eci": 50.6,
+   "eci": 50,
    "open": true,
-   "lo": 29.3,
-   "hi": 69.4
+   "lo": 27.2,
+   "hi": 68.7
   },
   {
    "date": "2023-03-21",
@@ -1368,43 +1394,43 @@
    "date": "2023-04-11",
    "lab": "Databricks",
    "model": "Dolly 2.0-12b",
-   "eci": 57.1,
+   "eci": 56.6,
    "open": true,
-   "lo": 37.2,
-   "hi": 74.3
+   "lo": 36.5,
+   "hi": 73.8
   },
   {
    "date": "2023-04-12",
    "lab": "LMSYS",
    "model": "vicuna-13b-v1.1",
-   "eci": 77.1,
-   "lo": 62.9,
-   "hi": 89.7
+   "eci": 76.7,
+   "lo": 61.5,
+   "hi": 89.5
   },
   {
    "date": "2023-04-24",
    "lab": "TII",
    "model": "Falcon-7B",
-   "eci": 74.4,
+   "eci": 73.8,
    "open": true,
-   "lo": 60.5,
+   "lo": 58.9,
    "hi": 86.5
   },
   {
    "date": "2023-05-04",
    "lab": "Together AI",
    "model": "RedPajama-INCITE-7B-Base",
-   "eci": 59.2,
-   "lo": 40.4,
-   "hi": 75.5
+   "eci": 58.7,
+   "lo": 38.5,
+   "hi": 75.2
   },
   {
    "date": "2023-05-05",
    "lab": "Databricks",
    "model": "MPT-7B",
-   "eci": 74.6,
+   "eci": 74.1,
    "open": true,
-   "lo": 60.5,
+   "lo": 59.6,
    "hi": 86.8
   },
   {
@@ -1421,18 +1447,18 @@
    "date": "2023-05-25",
    "lab": "TII",
    "model": "Falcon-40B",
-   "eci": 91.6,
+   "eci": 91.2,
    "open": true,
-   "lo": 81.5,
-   "hi": 100.7
+   "lo": 80.6,
+   "hi": 100.3
   },
   {
    "date": "2023-06-07",
    "lab": "OpenLM Research",
    "model": "open_llama_7b",
-   "eci": 65.7,
-   "lo": 48.6,
-   "hi": 80.6
+   "eci": 65.1,
+   "lo": 46.5,
+   "hi": 79.9
   },
   {
    "date": "2023-06-13",
@@ -1447,43 +1473,43 @@
    "date": "2023-06-22",
    "lab": "Databricks",
    "model": "MPT-30B",
-   "eci": 86.1,
+   "eci": 85.8,
    "open": true,
-   "lo": 74.2,
-   "hi": 95.9
+   "lo": 74.3,
+   "hi": 95.8
   },
   {
    "date": "2023-06-24",
    "lab": "Z.ai",
    "model": "chatglm2-6b",
-   "eci": 74.9,
-   "lo": 59.8,
-   "hi": 87.7
+   "eci": 74.4,
+   "lo": 58.3,
+   "hi": 87.5
   },
   {
    "date": "2023-06-27",
    "lab": "Salesforce",
    "model": "XGen-7B",
-   "eci": 71.5,
+   "eci": 71,
    "open": true,
-   "lo": 56,
-   "hi": 84.8
+   "lo": 53.5,
+   "hi": 84.9
   },
   {
    "date": "2023-07-05",
    "lab": "Shanghai AI Lab",
    "model": "internlm-7b",
-   "eci": 85.5,
-   "lo": 73.6,
-   "hi": 95.7
+   "eci": 85.2,
+   "lo": 72.8,
+   "hi": 95.3
   },
   {
    "date": "2023-07-11",
    "lab": "Anthropic",
    "model": "Claude 2",
    "eci": 117.4,
-   "lo": 113.4,
-   "hi": 121.3
+   "lo": 113.1,
+   "hi": 121.2
   },
   {
    "date": "2023-07-18",
@@ -1502,95 +1528,95 @@
    "date": "2023-07-20",
    "lab": "Stability AI",
    "model": "Stable Beluga 2",
-   "eci": 109.9,
+   "eci": 109.6,
    "open": true,
-   "lo": 102.7,
-   "hi": 116.4
+   "lo": 102,
+   "hi": 116.3
   },
   {
    "date": "2023-08-09",
    "lab": "Anthropic",
    "model": "Claude Instant",
-   "eci": 114.5,
-   "lo": 107.9,
-   "hi": 120.4
+   "eci": 114.3,
+   "lo": 107.5,
+   "hi": 120.3
   },
   {
    "date": "2023-09-06",
    "lab": "TII",
    "model": "Falcon-180B",
-   "eci": 107.5,
+   "eci": 107.2,
    "open": true,
-   "lo": 98.6,
-   "hi": 115.4
+   "lo": 98.5,
+   "hi": 115.3
   },
   {
    "date": "2023-09-06",
    "lab": "Baichuan",
    "model": "Baichuan2-13B",
-   "eci": 92.5,
+   "eci": 92.2,
    "open": true,
-   "lo": 82.1,
-   "hi": 101.5
+   "lo": 80.9,
+   "hi": 101.4
   },
   {
    "date": "2023-09-11",
    "lab": "Microsoft",
    "model": "Phi-1.5",
-   "eci": 69.7,
+   "eci": 69.2,
    "open": true,
-   "lo": 53,
-   "hi": 84.2
+   "lo": 50.7,
+   "hi": 83.8
   },
   {
    "date": "2023-09-18",
    "lab": "Shanghai AI Lab",
    "model": "internlm-20b",
-   "eci": 99.4,
-   "lo": 90.1,
-   "hi": 107.6
+   "eci": 99.3,
+   "lo": 89.6,
+   "hi": 107.3
   },
   {
    "date": "2023-09-20",
    "lab": "Baichuan",
    "model": "Baichuan 2-7B",
-   "eci": 84.3,
+   "eci": 84.1,
    "open": true,
-   "lo": 71.9,
-   "hi": 95
+   "lo": 71,
+   "hi": 94.7
   },
   {
    "date": "2023-09-24",
    "lab": "Alibaba",
    "model": "Qwen-14B",
-   "eci": 102.3,
+   "eci": 102,
    "open": true,
-   "lo": 94.1,
-   "hi": 109.7
+   "lo": 93.3,
+   "hi": 109.5
   },
   {
    "date": "2023-09-27",
    "lab": "Mistral",
    "model": "Mistral 7B v0.1",
-   "eci": 103.3,
+   "eci": 102.9,
    "open": true,
-   "lo": 96.1,
-   "hi": 109.8
+   "lo": 95.1,
+   "hi": 109.5
   },
   {
    "date": "2023-09-28",
    "lab": "Alibaba",
    "model": "Qwen-7B",
-   "eci": 89.9,
+   "eci": 89.6,
    "open": true,
-   "lo": 79,
-   "hi": 99.3
+   "lo": 78.4,
+   "hi": 99
   },
   {
    "date": "2023-11-02",
    "lab": "DeepSeek",
    "model": "DeepSeek Coder 33B",
-   "eci": 77.5,
+   "eci": 77,
    "open": true,
    "also": [
     "DeepSeek Coder 6.7B"
@@ -1607,25 +1633,25 @@
    "lab": "OpenAI",
    "model": "GPT-3.5 Turbo (Nov 2023)",
    "eci": 112.8,
-   "lo": 107.8,
-   "hi": 117.2
+   "lo": 107.3,
+   "hi": 117.3
   },
   {
    "date": "2023-11-22",
    "lab": "01.AI",
    "model": "Yi 6B",
-   "eci": 94.9,
+   "eci": 94.7,
    "open": true,
-   "lo": 85,
-   "hi": 103.7
+   "lo": 84.9,
+   "hi": 103.2
   },
   {
    "date": "2023-11-30",
    "lab": "Alibaba",
    "model": "Qwen-1_8B",
-   "eci": 61.2,
-   "lo": 42.5,
-   "hi": 76.9
+   "eci": 60.6,
+   "lo": 40.7,
+   "hi": 76.8
   },
   {
    "date": "2023-12-06",
@@ -1637,26 +1663,26 @@
    "date": "2023-12-11",
    "lab": "Mistral",
    "model": "Mixtral 8x7B",
-   "eci": 113.4,
+   "eci": 113.3,
    "open": true,
    "note": "Small open model that rivaled GPT-3.5.",
-   "lo": 108.9,
-   "hi": 117.6
+   "lo": 108.5,
+   "hi": 117.5
   },
   {
    "date": "2023-12-12",
    "lab": "Microsoft",
    "model": "Phi-2",
-   "eci": 96.8,
+   "eci": 96.6,
    "open": true,
-   "lo": 87.5,
-   "hi": 104.8
+   "lo": 86.9,
+   "hi": 104.6
   },
   {
    "date": "2024-01-25",
    "lab": "OpenAI",
    "model": "GPT-4 Turbo (Nov 2023)",
-   "eci": 124.9,
+   "eci": 124.8,
    "also": [
     "GPT-3.5 Turbo (Jan 2024)"
    ]
@@ -1665,7 +1691,7 @@
    "date": "2024-02-20",
    "lab": "Hugging Face",
    "model": "StarCoder 2 15B",
-   "eci": 96.6,
+   "eci": 96.3,
    "open": true,
    "also": [
     "StarCoder 2 7B"
@@ -1675,7 +1701,7 @@
    "date": "2024-02-21",
    "lab": "Google",
    "model": "Gemma 7B",
-   "eci": 103.8,
+   "eci": 103.4,
    "open": true,
    "also": [
     "Gemma 2B"
@@ -1685,26 +1711,26 @@
    "date": "2024-02-22",
    "lab": "Hugging Face",
    "model": "StarCoder 2 3B",
-   "eci": 67.8,
+   "eci": 67.5,
    "open": true,
-   "lo": 50.4,
-   "hi": 83.1
+   "lo": 49.1,
+   "hi": 82.7
   },
   {
    "date": "2024-02-26",
    "lab": "Mistral",
    "model": "Mistral Large",
    "eci": 120.1,
-   "lo": 116.2,
+   "lo": 116,
    "hi": 123.6
   },
   {
    "date": "2024-02-26",
    "lab": "NVIDIA",
    "model": "Nemotron-4 15B",
-   "eci": 99.8,
-   "lo": 90.8,
-   "hi": 107.7
+   "eci": 99.5,
+   "lo": 90.3,
+   "hi": 107.2
   },
   {
    "date": "2024-02-29",
@@ -1720,16 +1746,16 @@
    "date": "2024-03-01",
    "lab": "01.AI",
    "model": "Yi-9B",
-   "eci": 102.6,
-   "lo": 92,
-   "hi": 112.2
+   "eci": 102.4,
+   "lo": 91.5,
+   "hi": 112
   },
   {
    "date": "2024-03-07",
    "lab": "Anthropic",
    "model": "Claude 3 Haiku",
    "eci": 118,
-   "lo": 113.9,
+   "lo": 113.7,
    "hi": 121.7
   },
   {
@@ -1737,16 +1763,16 @@
    "lab": "OpenAI",
    "model": "GPT-4 Turbo (Apr 2024)",
    "eci": 126,
-   "lo": 123,
-   "hi": 128.6
+   "lo": 122.9,
+   "hi": 128.7
   },
   {
    "date": "2024-04-15",
    "lab": "Alibaba",
    "model": "CodeQwen1.5-7B",
-   "eci": 76.1,
-   "lo": 60.3,
-   "hi": 89.2
+   "eci": 75.6,
+   "lo": 59,
+   "hi": 88.9
   },
   {
    "date": "2024-04-17",
@@ -1754,8 +1780,8 @@
    "model": "Mixtral 8x22B",
    "eci": 118.9,
    "open": true,
-   "lo": 114.8,
-   "hi": 122.4
+   "lo": 114.6,
+   "hi": 122.6
   },
   {
    "date": "2024-04-18",
@@ -1771,7 +1797,7 @@
    "date": "2024-04-23",
    "lab": "Microsoft",
    "model": "phi-3-small 7.4B",
-   "eci": 116.5,
+   "eci": 116.3,
    "open": true,
    "also": [
     "phi-3-medium 14B",
@@ -1785,16 +1811,16 @@
    "eci": 120.9,
    "open": true,
    "lo": 114.1,
-   "hi": 127.8
+   "hi": 127.6
   },
   {
    "date": "2024-05-09",
    "lab": "TII",
    "model": "Falcon 2 11B",
-   "eci": 100,
+   "eci": 99.4,
    "open": true,
-   "lo": 89.4,
-   "hi": 109.2
+   "lo": 88.5,
+   "hi": 108.8
   },
   {
    "date": "2024-05-13",
@@ -1810,7 +1836,7 @@
    "lab": "Google",
    "model": "Gemini 1.5 Pro (May 2024)",
    "eci": 125.5,
-   "lo": 122.5,
+   "lo": 122.3,
    "hi": 128.4
   },
   {
@@ -1818,7 +1844,7 @@
    "lab": "Google",
    "model": "Gemini 1.5 Flash (May 2024)",
    "eci": 120.8,
-   "lo": 117,
+   "lo": 116.9,
    "hi": 124.2
   },
   {
@@ -1827,7 +1853,7 @@
    "model": "Qwen2-72B",
    "eci": 122.5,
    "open": true,
-   "lo": 119.1,
+   "lo": 119,
    "hi": 125.7
   },
   {
@@ -1835,8 +1861,8 @@
    "lab": "DeepSeek",
    "model": "DeepSeek-Coder-V2-Lite-Base",
    "eci": 100,
-   "lo": 90.1,
-   "hi": 109.2
+   "lo": 89.6,
+   "hi": 109.3
   },
   {
    "date": "2024-06-20",
@@ -1860,8 +1886,8 @@
    "lab": "OpenAI",
    "model": "GPT-4o mini",
    "eci": 124,
-   "lo": 120.7,
-   "hi": 126.9
+   "lo": 120.8,
+   "hi": 126.8
   },
   {
    "date": "2024-07-18",
@@ -1889,7 +1915,7 @@
    "model": "Mistral Large 2 (Jul 2024)",
    "eci": 126.5,
    "open": true,
-   "lo": 123.5,
+   "lo": 123.4,
    "hi": 129.4
   },
   {
@@ -1897,7 +1923,7 @@
    "lab": "OpenAI",
    "model": "GPT-4o (Aug 2024)",
    "eci": 127.2,
-   "lo": 124.5,
+   "lo": 124.3,
    "hi": 129.8
   },
   {
@@ -1914,7 +1940,7 @@
    "date": "2024-09-18",
    "lab": "Alibaba",
    "model": "Qwen2.5-Coder-32B",
-   "eci": 119,
+   "eci": 118.7,
    "open": true,
    "also": [
     "Qwen2.5-Coder-14B",
@@ -1930,8 +1956,8 @@
    "model": "Qwen2.5-72B",
    "eci": 127.3,
    "open": true,
-   "lo": 124.6,
-   "hi": 129.9
+   "lo": 124.4,
+   "hi": 129.8
   },
   {
    "date": "2024-09-24",
@@ -1966,15 +1992,15 @@
    "model": "GPT-4o (Nov 2024)",
    "eci": 128.8,
    "lo": 126.2,
-   "hi": 131.2
+   "hi": 131.3
   },
   {
    "date": "2024-11-29",
    "lab": "Prime Intellect",
    "model": "INTELLECT-1",
-   "eci": 84.3,
-   "lo": 72.3,
-   "hi": 94.9
+   "eci": 83.8,
+   "lo": 71,
+   "hi": 94.7
   },
   {
    "date": "2024-12-06",
@@ -1982,15 +2008,15 @@
    "model": "Llama 3.3 70B",
    "eci": 126.3,
    "open": true,
-   "lo": 123.4,
-   "hi": 128.8
+   "lo": 123.3,
+   "hi": 129.1
   },
   {
    "date": "2024-12-12",
    "lab": "xAI",
    "model": "Grok-2 (Dec 2024)",
    "eci": 129.8,
-   "lo": 127.2,
+   "lo": 127.1,
    "hi": 132.3
   },
   {
@@ -2000,15 +2026,15 @@
    "eci": 129.3,
    "open": true,
    "lo": 126.4,
-   "hi": 132
+   "hi": 132.2
   },
   {
    "date": "2024-12-17",
    "lab": "OpenAI",
    "model": "o1",
-   "eci": 141.2,
-   "lo": 139.6,
-   "hi": 142.8
+   "eci": 141.3,
+   "lo": 139.7,
+   "hi": 142.9
   },
   {
    "date": "2024-12-26",
@@ -2028,7 +2054,7 @@
    "open": true,
    "note": "Open reasoning model that rivaled o1 and shook markets.",
    "lo": 136.8,
-   "hi": 140.4
+   "hi": 140.5
   },
   {
    "date": "2025-01-21",
@@ -2042,16 +2068,16 @@
    "date": "2025-01-25",
    "lab": "Alibaba",
    "model": "Qwen2.5-Max",
-   "eci": 131.3,
-   "lo": 128.7,
-   "hi": 133.6
+   "eci": 131.2,
+   "lo": 128.5,
+   "hi": 133.7
   },
   {
    "date": "2025-01-31",
    "lab": "OpenAI",
    "model": "o3-mini",
    "eci": 140.8,
-   "lo": 139.1,
+   "lo": 139.2,
    "hi": 142.4
   },
   {
@@ -2095,7 +2121,7 @@
    "eci": 127.8,
    "open": true,
    "lo": 124.8,
-   "hi": 130.4
+   "hi": 130.5
   },
   {
    "date": "2025-03-24",
@@ -2103,8 +2129,8 @@
    "model": "DeepSeek-V3 (Mar 2025)",
    "eci": 135.3,
    "open": true,
-   "lo": 133.2,
-   "hi": 137.4
+   "lo": 133.3,
+   "hi": 137.3
   },
   {
    "date": "2025-03-31",
@@ -2119,10 +2145,10 @@
    "date": "2025-04-05",
    "lab": "Meta",
    "model": "Llama 4 Scout",
-   "eci": 127.8,
+   "eci": 128,
    "open": true,
-   "lo": 125,
-   "hi": 130.3
+   "lo": 125.2,
+   "hi": 130.6
   },
   {
    "date": "2025-04-06",
@@ -2137,15 +2163,15 @@
    "date": "2025-04-09",
    "lab": "xAI",
    "model": "Grok 3",
-   "eci": 137.6,
-   "lo": 135.8,
-   "hi": 139.5
+   "eci": 137.8,
+   "lo": 136,
+   "hi": 139.6
   },
   {
    "date": "2025-04-14",
    "lab": "OpenAI",
    "model": "GPT-4.1",
-   "eci": 136.2,
+   "eci": 136.3,
    "also": [
     "GPT-4.1 mini",
     "GPT-4.1 nano"
@@ -2166,7 +2192,7 @@
    "model": "Gemini 2.5 Flash (Apr 2025)",
    "eci": 140.8,
    "lo": 138.5,
-   "hi": 143
+   "hi": 143.1
   },
   {
    "date": "2025-04-28",
@@ -2194,8 +2220,8 @@
    "lab": "Google",
    "model": "Gemini 2.5 Pro (May 2025)",
    "eci": 140.6,
-   "lo": 138.3,
-   "hi": 142.9
+   "lo": 138.2,
+   "hi": 143
   },
   {
    "date": "2025-05-07",
@@ -2203,7 +2229,7 @@
    "model": "Mistral Medium 3",
    "eci": 132.9,
    "lo": 130.4,
-   "hi": 135.2
+   "hi": 135.3
   },
   {
    "date": "2025-05-20",
@@ -2211,7 +2237,7 @@
    "model": "Gemini 2.5 Flash (May 2025)",
    "eci": 141.6,
    "lo": 139.4,
-   "hi": 143.6
+   "hi": 143.7
   },
   {
    "date": "2025-05-22",
@@ -2228,7 +2254,7 @@
    "model": "DeepSeek-R1 (May 2025)",
    "eci": 140.8,
    "open": true,
-   "lo": 139,
+   "lo": 139.1,
    "hi": 142.5
   },
   {
@@ -2236,7 +2262,7 @@
    "lab": "Google",
    "model": "Gemini 2.5 Pro (Jun 2025)",
    "eci": 144.9,
-   "lo": 143.6,
+   "lo": 143.5,
    "hi": 146.3
   },
   {
@@ -2244,7 +2270,7 @@
    "lab": "OpenAI",
    "model": "o3-pro",
    "eci": 147.4,
-   "lo": 145.6,
+   "lo": 145.5,
    "hi": 149.3
   },
   {
@@ -2261,15 +2287,15 @@
    "lab": "xAI",
    "model": "Grok-3 mini",
    "eci": 140,
-   "lo": 138.2,
-   "hi": 141.7
+   "lo": 138.3,
+   "hi": 141.9
   },
   {
    "date": "2025-07-09",
    "lab": "xAI",
    "model": "Grok 4",
    "eci": 146.9,
-   "lo": 145.5,
+   "lo": 145.4,
    "hi": 148.3
   },
   {
@@ -2279,7 +2305,7 @@
    "eci": 141.2,
    "open": true,
    "lo": 138.2,
-   "hi": 144.1
+   "hi": 144
   },
   {
    "date": "2025-07-25",
@@ -2297,8 +2323,8 @@
    "model": "Qwen3-30B-A3B-Instruct (Jul 2025)",
    "eci": 135,
    "open": true,
-   "lo": 132.3,
-   "hi": 137.7
+   "lo": 132.2,
+   "hi": 137.6
   },
   {
    "date": "2025-07-30",
@@ -2351,9 +2377,9 @@
    "date": "2025-09-19",
    "lab": "xAI",
    "model": "Grok 4 Fast",
-   "eci": 144.3,
+   "eci": 144.2,
    "lo": 142.2,
-   "hi": 146.4
+   "hi": 146.2
   },
   {
    "date": "2025-09-24",
@@ -2361,7 +2387,7 @@
    "model": "Qwen3-Max",
    "eci": 142.5,
    "lo": 140.5,
-   "hi": 144.3
+   "hi": 144.4
   },
   {
    "date": "2025-09-25",
@@ -2385,16 +2411,16 @@
    "model": "DeepSeek-V3.2-Exp",
    "eci": 144.4,
    "open": true,
-   "lo": 142.2,
-   "hi": 146.7
+   "lo": 142.1,
+   "hi": 146.9
   },
   {
    "date": "2025-10-07",
    "lab": "OpenAI",
    "model": "GPT-5 Pro",
    "eci": 151.4,
-   "lo": 149.5,
-   "hi": 153.3
+   "lo": 149.4,
+   "hi": 153.4
   },
   {
    "date": "2025-10-15",
@@ -2410,8 +2436,8 @@
    "model": "Kimi K2 Thinking",
    "eci": 145.5,
    "open": true,
-   "lo": 143.7,
-   "hi": 147.3
+   "lo": 143.9,
+   "hi": 147.2
   },
   {
    "date": "2025-11-13",
@@ -2419,7 +2445,7 @@
    "model": "GPT-5.1",
    "eci": 150.9,
    "lo": 149.4,
-   "hi": 152.5
+   "hi": 152.4
   },
   {
    "date": "2025-11-18",
@@ -2435,14 +2461,14 @@
    "lab": "Anthropic",
    "model": "Claude Opus 4.5",
    "eci": 151.7,
-   "lo": 150.2,
-   "hi": 153.2
+   "lo": 150.1,
+   "hi": 153.3
   },
   {
    "date": "2025-12-01",
    "lab": "DeepSeek",
    "model": "DeepSeek-V3.2",
-   "eci": 146.3,
+   "eci": 146.2,
    "open": true,
    "lo": 144.8,
    "hi": 147.7
@@ -2468,9 +2494,9 @@
    "date": "2025-12-18",
    "lab": "ByteDance",
    "model": "Doubao Seed 1.8",
-   "eci": 145.7,
+   "eci": 145.8,
    "lo": 142.8,
-   "hi": 148.9
+   "hi": 148.8
   },
   {
    "date": "2025-12-22",
@@ -2478,7 +2504,7 @@
    "model": "GLM-4.7",
    "eci": 143.4,
    "open": true,
-   "lo": 141.5,
+   "lo": 141.6,
    "hi": 145.3
   },
   {
@@ -2487,7 +2513,7 @@
    "model": "Kimi K2.5",
    "eci": 148.8,
    "open": true,
-   "lo": 147.4,
+   "lo": 147.3,
    "hi": 150.3
   },
   {
@@ -2495,8 +2521,8 @@
    "lab": "Anthropic",
    "model": "Claude Opus 4.6",
    "eci": 156.1,
-   "lo": 154.5,
-   "hi": 158
+   "lo": 154.6,
+   "hi": 158.1
   },
   {
    "date": "2026-02-11",
@@ -2504,8 +2530,8 @@
    "model": "GLM-5",
    "eci": 146.5,
    "open": true,
-   "lo": 144.9,
-   "hi": 148.1
+   "lo": 145,
+   "hi": 148
   },
   {
    "date": "2026-02-13",
@@ -2522,31 +2548,31 @@
    "model": "Qwen 3.5 Plus (hosted 397B-A17B)",
    "eci": 147.3,
    "lo": 145.5,
-   "hi": 149.2
+   "hi": 149.1
   },
   {
    "date": "2026-02-17",
    "lab": "Anthropic",
    "model": "Claude Sonnet 4.6",
-   "eci": 152.8,
-   "lo": 151.2,
-   "hi": 154.5
+   "eci": 152.7,
+   "lo": 151.1,
+   "hi": 154.4
   },
   {
    "date": "2026-02-17",
    "lab": "xAI",
    "model": "Grok 4.20",
    "eci": 152.2,
-   "lo": 150.6,
+   "lo": 150.5,
    "hi": 153.9
   },
   {
    "date": "2026-02-19",
    "lab": "Google",
    "model": "Gemini 3.1 Pro",
-   "eci": 156,
-   "lo": 154.4,
-   "hi": 157.8
+   "eci": 156.3,
+   "lo": 154.6,
+   "hi": 158.1
   },
   {
    "date": "2026-02-24",
@@ -2564,7 +2590,7 @@
    "model": "Qwen 3.5 Flash (hosted 35B-A3B)",
    "eci": 144,
    "lo": 142.1,
-   "hi": 145.8
+   "hi": 145.9
   },
   {
    "date": "2026-03-03",
@@ -2572,13 +2598,13 @@
    "model": "Gemini 3.1 Flash-Lite",
    "eci": 144.6,
    "lo": 142.7,
-   "hi": 146.6
+   "hi": 146.7
   },
   {
    "date": "2026-03-05",
    "lab": "OpenAI",
    "model": "GPT-5.4 Pro",
-   "eci": 160.2,
+   "eci": 160.3,
    "also": [
     "GPT-5.4"
    ]
@@ -2597,8 +2623,8 @@
    "lab": "Alibaba",
    "model": "Qwen 3.6 Plus",
    "eci": 148.9,
-   "lo": 147,
-   "hi": 150.9
+   "lo": 147.1,
+   "hi": 151
   },
   {
    "date": "2026-04-02",
@@ -2617,15 +2643,15 @@
    "eci": 150.7,
    "open": true,
    "lo": 148.8,
-   "hi": 152.6
+   "hi": 152.7
   },
   {
    "date": "2026-04-08",
    "lab": "Meta",
    "model": "Muse Spark",
    "eci": 153.1,
-   "lo": 151.1,
-   "hi": 155.2
+   "lo": 150.9,
+   "hi": 155.3
   },
   {
    "date": "2026-04-14",
@@ -2634,23 +2660,23 @@
    "eci": 144.2,
    "open": true,
    "lo": 142.4,
-   "hi": 146
+   "hi": 146.1
   },
   {
    "date": "2026-04-16",
    "lab": "Anthropic",
    "model": "Claude Opus 4.7",
    "eci": 157.3,
-   "lo": 155.5,
-   "hi": 159.2
+   "lo": 155.6,
+   "hi": 159.4
   },
   {
    "date": "2026-04-17",
    "lab": "xAI",
    "model": "Grok 4.3 Beta",
    "eci": 150,
-   "lo": 148.2,
-   "hi": 151.9
+   "lo": 148.1,
+   "hi": 152
   },
   {
    "date": "2026-04-20",
@@ -2659,7 +2685,7 @@
    "eci": 151.8,
    "open": true,
    "lo": 150.2,
-   "hi": 153.6
+   "hi": 153.7
   },
   {
    "date": "2026-04-20",
@@ -2667,7 +2693,7 @@
    "model": "Qwen 3.6 Max (Preview)",
    "eci": 149.8,
    "lo": 147.9,
-   "hi": 151.9
+   "hi": 151.8
   },
   {
    "date": "2026-04-22",
@@ -2676,13 +2702,13 @@
    "eci": 146.9,
    "open": true,
    "lo": 144.9,
-   "hi": 148.9
+   "hi": 149
   },
   {
    "date": "2026-04-23",
    "lab": "OpenAI",
    "model": "GPT-5.5 Pro",
-   "eci": 162.6,
+   "eci": 162.8,
    "also": [
     "GPT-5.5"
    ]
@@ -2709,9 +2735,9 @@
    "date": "2026-04-28",
    "lab": "Mistral",
    "model": "Mistral Medium 3.5",
-   "eci": 140.3,
+   "eci": 140.2,
    "open": true,
-   "lo": 137.4,
+   "lo": 137.3,
    "hi": 143
   },
   {
@@ -2719,8 +2745,8 @@
    "lab": "Google",
    "model": "Gemini 3.5 Flash",
    "eci": 155.3,
-   "lo": 153.5,
-   "hi": 157.2
+   "lo": 153.6,
+   "hi": 157.3
   },
   {
    "date": "2026-05-19",
@@ -2728,15 +2754,15 @@
    "model": "Qwen3.7-Max",
    "eci": 154.4,
    "lo": 152.6,
-   "hi": 156.3
+   "hi": 156.5
   },
   {
    "date": "2026-05-28",
    "lab": "Anthropic",
    "model": "Claude Opus 4.8",
-   "eci": 159.6,
-   "lo": 157.7,
-   "hi": 161.7
+   "eci": 159.8,
+   "lo": 157.8,
+   "hi": 162.1
   },
   {
    "date": "2026-06-01",
@@ -2745,15 +2771,15 @@
    "eci": 148.8,
    "open": true,
    "lo": 146.8,
-   "hi": 150.8
+   "hi": 150.9
   },
   {
    "date": "2026-06-02",
    "lab": "Alibaba",
    "model": "Qwen3.7-Plus",
    "eci": 148,
-   "lo": 146,
-   "hi": 150
+   "lo": 146.1,
+   "hi": 150.1
   },
   {
    "date": "2026-06-04",
@@ -2762,7 +2788,7 @@
    "eci": 147.3,
    "open": true,
    "lo": 145.4,
-   "hi": 149.4
+   "hi": 149.3
   },
   {
    "date": "2026-06-05",
@@ -2777,9 +2803,9 @@
    "date": "2026-06-09",
    "lab": "Anthropic",
    "model": "Claude Fable 5",
-   "eci": 163.7,
-   "lo": 161.4,
-   "hi": 166.2
+   "eci": 164,
+   "lo": 161.7,
+   "hi": 166.6
   },
   {
    "date": "2026-06-12",
@@ -2797,15 +2823,15 @@
    "eci": 153.1,
    "open": true,
    "lo": 151.5,
-   "hi": 154.9
+   "hi": 154.8
   },
   {
    "date": "2026-06-30",
    "lab": "Anthropic",
    "model": "Claude Sonnet 5",
-   "eci": 156.7,
-   "lo": 154.8,
-   "hi": 158.8
+   "eci": 156.8,
+   "lo": 154.9,
+   "hi": 158.9
   },
   {
    "date": "2026-07-08",
@@ -2819,7 +2845,7 @@
    "date": "2026-07-09",
    "lab": "OpenAI",
    "model": "GPT-5.6 Sol",
-   "eci": 162.8,
+   "eci": 163,
    "also": [
     "GPT-5.6 Terra",
     "GPT-5.6 Luna"
@@ -2831,7 +2857,7 @@
    "model": "Muse Spark 1.1",
    "eci": 154.8,
    "lo": 152.3,
-   "hi": 157.4
+   "hi": 157.5
   },
   {
    "date": "2026-07-15",
@@ -2847,10 +2873,10 @@
    "date": "2026-07-16",
    "lab": "Moonshot",
    "model": "Kimi K3",
-   "eci": 158.3,
+   "eci": 158.5,
    "open": true,
    "lo": 156.6,
-   "hi": 160.4
+   "hi": 160.5
   },
   {
    "date": "2026-07-21",
@@ -2865,9 +2891,9 @@
    "date": "2026-07-24",
    "lab": "Anthropic",
    "model": "Claude Opus 5",
-   "eci": 164.1,
-   "lo": 161.8,
-   "hi": 166.8
+   "eci": 164.4,
+   "lo": 162,
+   "hi": 167.1
   },
   {
    "date": "2026-07-31",
@@ -2875,40 +2901,40 @@
    "model": "DeepSeek V4 Flash 0731",
    "eci": 154.3,
    "open": true,
-   "lo": 152.6,
-   "hi": 156.2
+   "lo": 152.5,
+   "hi": 156.3
   },
   {
    "date": "2026-08-02",
    "lab": "Alibaba",
    "model": "Qwen 3.8 Max",
-   "eci": 157.4,
-   "lo": 155.4,
-   "hi": 159.5
+   "eci": 157.6,
+   "lo": 155.5,
+   "hi": 159.8
   },
   {
    "date": "2026-08-05",
    "lab": "Meta",
    "model": "Muse Spark 1.2",
-   "eci": 154.8,
+   "eci": 155.1,
    "lo": 152.8,
-   "hi": 157.3
+   "hi": 157.5
   },
   {
    "date": "2026-08-12",
    "lab": "xAI",
    "model": "Grok 4.6",
-   "eci": 157.7,
-   "lo": 155.8,
-   "hi": 159.7
+   "eci": 157.8,
+   "lo": 156,
+   "hi": 159.9
   },
   {
    "date": "2026-08-13",
    "lab": "Google",
    "model": "Gemini 3.7 Flash",
-   "eci": 158.1,
-   "lo": 156.2,
-   "hi": 160.2
+   "eci": 158.3,
+   "lo": 156.3,
+   "hi": 160.4
   },
   {
    "date": "2026-08-13",
@@ -2917,16 +2943,16 @@
    "eci": 155.8,
    "open": true,
    "lo": 154.1,
-   "hi": 157.7
+   "hi": 157.9
   },
   {
    "date": "2026-08-14",
    "lab": "Z.ai",
    "model": "GLM-5.3",
-   "eci": 156.9,
+   "eci": 157.1,
    "open": true,
    "lo": 155.1,
-   "hi": 159.1
+   "hi": 159.2
   },
   {
    "date": "2026-08-14",
@@ -2934,7 +2960,7 @@
    "model": "Qwen 3.8 27B",
    "eci": 151.5,
    "open": true,
-   "lo": 149.8,
+   "lo": 149.7,
    "hi": 153.2
   },
   {
@@ -2944,47 +2970,47 @@
    "eci": 153.7,
    "open": true,
    "lo": 152,
-   "hi": 155.4
+   "hi": 155.5
   },
   {
    "date": "2026-09-01",
    "lab": "Anthropic",
    "model": "Claude Fable 5.1",
-   "eci": 166.1,
-   "lo": 163.7,
-   "hi": 168.8
+   "eci": 166.4,
+   "lo": 163.8,
+   "hi": 169.2
   },
   {
    "date": "2026-09-01",
    "lab": "Alibaba",
    "model": "Qwen3.8 Max (0902)",
    "eci": 155.9,
-   "lo": 154,
-   "hi": 157.9
+   "lo": 154.1,
+   "hi": 158.1
   },
   {
    "date": "2026-09-02",
    "lab": "Google",
    "model": "Gemini 3.8 Flash",
-   "eci": 158.6,
-   "lo": 156.7,
-   "hi": 160.5
+   "eci": 159,
+   "lo": 157.1,
+   "hi": 161.2
   },
   {
    "date": "2026-09-02",
    "lab": "Meta",
    "model": "Muse Spark 1.3",
-   "eci": 158.2,
-   "lo": 156.3,
-   "hi": 160.3
+   "eci": 158.3,
+   "lo": 156.4,
+   "hi": 160.6
   },
   {
    "date": "2026-09-03",
    "lab": "OpenAI",
    "model": "GPT-6 Astra",
-   "eci": 168.7,
-   "lo": 166,
-   "hi": 171.8
+   "eci": 169.1,
+   "lo": 166.4,
+   "hi": 172.2
   },
   {
    "date": "2026-09-09",
@@ -2992,30 +3018,30 @@
    "model": "DeepSeek V4.1 Flash",
    "eci": 156.8,
    "open": true,
-   "lo": 155,
-   "hi": 158.8
+   "lo": 155.1,
+   "hi": 158.9
   },
   {
    "date": "2026-09-21",
    "lab": "xAI",
    "model": "Grok 4.7",
-   "eci": 156.4,
-   "lo": 154.7,
+   "eci": 156.6,
+   "lo": 154.8,
    "hi": 158.5
   },
   {
    "date": "2026-09-22",
    "lab": "Anthropic",
    "model": "Claude Opus 5.5",
-   "eci": 167.8,
-   "lo": 165.2,
-   "hi": 170.7
+   "eci": 168.2,
+   "lo": 165.5,
+   "hi": 171.2
   },
   {
    "date": "2026-09-22",
    "lab": "OpenAI",
    "model": "GPT-6 Sol",
-   "eci": 163.4,
+   "eci": 163.6,
    "also": [
     "GPT-6 Luna"
    ]
@@ -3024,17 +3050,17 @@
    "date": "2026-09-28",
    "lab": "Anthropic",
    "model": "Claude Sonnet 5.5",
-   "eci": 165.7,
-   "lo": 163.2,
-   "hi": 168.6
+   "eci": 166,
+   "lo": 163.6,
+   "hi": 168.9
   },
   {
    "date": "2026-09-29",
    "lab": "OpenAI",
    "model": "GPT-6.1 Sol",
-   "eci": 167.9,
-   "lo": 165.3,
-   "hi": 170.9
+   "eci": 168.3,
+   "lo": 165.6,
+   "hi": 171.3
   },
   {
    "date": "2026-10-05",
@@ -3042,8 +3068,8 @@
    "model": "Beam 1.0",
    "eci": 151.1,
    "open": true,
-   "lo": 149,
-   "hi": 153.3
+   "lo": 148.9,
+   "hi": 153.2
   },
   {
    "date": "2026-10-06",
@@ -3058,25 +3084,25 @@
    "date": "2026-10-07",
    "lab": "Anthropic",
    "model": "Claude Haiku 5.5",
-   "eci": 160,
-   "lo": 158,
-   "hi": 162.4
+   "eci": 160.3,
+   "lo": 158.2,
+   "hi": 162.6
   },
   {
    "date": "2026-10-12",
    "lab": "Meta",
    "model": "Muse Wonder",
-   "eci": 161.3,
-   "lo": 159.2,
-   "hi": 163.6
+   "eci": 161.5,
+   "lo": 159.3,
+   "hi": 163.9
   },
   {
    "date": "2026-10-13",
    "lab": "Google",
    "model": "Gemini 4 Argon",
-   "eci": 166.1,
-   "lo": 163.6,
-   "hi": 168.9
+   "eci": 166.5,
+   "lo": 163.9,
+   "hi": 169.3
   },
   {
    "date": "2026-10-15",
@@ -3084,34 +3110,34 @@
    "model": "Muse Spark Open",
    "eci": 155.5,
    "open": true,
-   "lo": 153.7,
+   "lo": 153.6,
    "hi": 157.7
   },
   {
    "date": "2026-10-17",
    "lab": "DeepSeek",
    "model": "DeepSeek V4.1 Flash 1017",
-   "eci": 158.8,
+   "eci": 159,
    "open": true,
-   "lo": 156.8,
-   "hi": 161.1
+   "lo": 157,
+   "hi": 161.4
   },
   {
    "date": "2026-10-23",
    "lab": "Moonshot",
    "model": "Kimi K3.1 Pro",
-   "eci": 160.8,
+   "eci": 161.1,
    "open": true,
-   "lo": 158.8,
-   "hi": 163.2
+   "lo": 159,
+   "hi": 163.5
   },
   {
    "date": "2026-10-26",
    "lab": "OpenAI",
    "model": "GPT-6.1 Terra",
-   "eci": 166.8,
-   "lo": 164.2,
-   "hi": 169.7
+   "eci": 167.1,
+   "lo": 164.4,
+   "hi": 170.1
   },
   {
    "date": "2026-10-29",
@@ -3120,71 +3146,71 @@
    "eci": 154.9,
    "open": true,
    "lo": 152.5,
-   "hi": 157.4
+   "hi": 157.5
   },
   {
    "date": "2026-11-04",
    "lab": "Tencent",
    "model": "Tencent Hy4",
-   "eci": 160.6,
+   "eci": 160.8,
    "open": true,
-   "lo": 158.2,
-   "hi": 163.1
+   "lo": 158.5,
+   "hi": 163.3
   },
   {
    "date": "2026-11-05",
    "lab": "Thinking Machines",
    "model": "Inkling 2 Small",
-   "eci": 158.8,
+   "eci": 159,
    "open": true,
-   "lo": 156.4,
-   "hi": 161.5
+   "lo": 156.7,
+   "hi": 161.6
   },
   {
    "date": "2026-11-09",
    "lab": "Anthropic",
    "model": "Claude Fable 5.2",
-   "eci": 172.1,
-   "lo": 169,
-   "hi": 175.6
+   "eci": 172.5,
+   "lo": 169.3,
+   "hi": 176.1
   },
   {
    "date": "2026-11-09",
    "lab": "Meta",
    "model": "Muse Ember",
-   "eci": 158.2,
-   "lo": 156,
-   "hi": 160.5
+   "eci": 158.3,
+   "lo": 156.2,
+   "hi": 160.6
   },
   {
    "date": "2026-11-10",
    "lab": "Google",
    "model": "Gemini 4 Carbon",
-   "eci": 168.6,
-   "lo": 165.8,
-   "hi": 171.8
+   "eci": 169.1,
+   "lo": 166.2,
+   "hi": 172.2
   },
   {
    "date": "2026-11-12",
    "lab": "Google",
    "model": "Gemini 4 Hydrogen",
-   "eci": 165.6,
-   "lo": 163.1,
-   "hi": 168.4
+   "eci": 165.9,
+   "lo": 163.4,
+   "hi": 168.7
   },
   {
    "date": "2026-11-16",
    "lab": "Alibaba",
    "model": "Qwen4-Max",
    "eci": 159.8,
-   "lo": 157.6,
-   "hi": 162.1
+   "lo": 157.8,
+   "hi": 162.3
   },
   {
    "date": "2026-11-17",
    "lab": "OpenAI",
    "model": "GPT-6.2 Astra",
-   "eci": 170.6,
+   "eci": 170.9,
    "also": [
     "GPT-6.2 Sol"
    ]
@@ -3194,8 +3220,8 @@
    "lab": "Google",
    "model": "Gemini 4 Neon",
    "eci": 170.4,
-   "lo": 167.4,
-   "hi": 174
+   "lo": 167.6,
+   "hi": 173.8
   },
   {
    "date": "2026-11-20",
@@ -3210,42 +3236,49 @@
    "date": "2026-11-23",
    "lab": "Z.ai",
    "model": "GLM-5.4",
-   "eci": 156.7,
-   "lo": 154.6,
-   "hi": 158.8
+   "eci": 157.2,
+   "lo": 155.1,
+   "hi": 159.4
   },
   {
    "date": "2026-12-01",
    "lab": "Amazon",
    "model": "Amazon Ergo",
-   "eci": 157.7,
+   "eci": 157.2,
    "open": true,
-   "lo": 155.5,
-   "hi": 160.2
+   "lo": 155.1,
+   "hi": 159.4
   },
   {
    "date": "2026-12-04",
    "lab": "Alibaba",
    "model": "Qwen4-35B-A3B",
-   "eci": 151.2,
-   "lo": 149.2,
-   "hi": 153.3
+   "eci": 151.3,
+   "lo": 149.3,
+   "hi": 153.4
   },
   {
    "date": "2026-12-08",
    "lab": "Meta",
    "model": "Muse Ember 1.1",
-   "eci": 160.3,
-   "lo": 157.8,
-   "hi": 163
+   "eci": 160.6,
+   "lo": 158.1,
+   "hi": 163.2
   },
   {
    "date": "2026-12-11",
    "lab": "OpenAI",
    "model": "GPT-6.3 Astra",
-   "eci": 175.1,
-   "lo": 171.1,
-   "hi": 179.6
+   "eci": 174.7,
+   "lo": 171,
+   "hi": 178.9
+  },
+  {
+   "date": "2026-12-17",
+   "lab": "Mistral",
+   "model": "Mistral 5 Flash Preview",
+   "eci": 160.4,
+   "open": true
   }
  ],
  "news": [
@@ -3325,6 +3358,17 @@
    "lab": "OpenAI",
    "impact": 2,
    "why": "It brings real-time visual understanding and conversational video capabilities to a widely used assistant."
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "tag": "Products",
+   "lab": "OpenAI",
+   "impact": 2,
+   "rough": true
   },
   {
    "date": "2026-12-18",
