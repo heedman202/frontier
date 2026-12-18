@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T18:37:58.535Z",
+ "lastRefresh": "2026-12-18T19:07:58.358Z",
  "log": [
-  {
-   "at": "2026-12-18T07:06:14.627Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-18T09:06:15.170Z",
    "summary": "1 updates: News: Google will ban AI agents from accessing its ad platforms starting in January 2027"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T18:37:58.535Z",
    "summary": "1 updates: News: Google launches Gemini Helium, a fast new AI model for everyday work and AI agents"
+  },
+  {
+   "at": "2026-12-18T19:07:58.358Z",
+   "summary": "3 updates: News: Google launches Gemini Helium for everyday tasks and AI agents; New release: Gemini Helium; News: Europe purchases Greyshark drones for underwater infrastructure protection"
   }
  ],
  "models": [
@@ -848,6 +848,14 @@
    "model": "GPT-Live-1.2",
    "note": "A new model powering real-time live video chat in ChatGPT.",
    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "open": false
+  },
+  {
+   "date": "2026-12-18",
+   "lab": "Google",
+   "model": "Gemini Helium",
+   "note": "Google has launched Gemini Helium, a faster and cheaper AI model designed for coding, everyday workflows, and parallel AI agents.",
+   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
    "open": false
   },
   {
@@ -3374,6 +3382,28 @@
   },
   {
    "date": "2026-12-18",
+   "title": "Google launches Gemini Helium for everyday tasks and AI agents",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+   "summary": "Google has released Gemini Helium, a faster and cheaper AI model designed for coding, everyday workflows, and parallel AI agents.",
+   "tag": "Models",
+   "lab": "Google",
+   "impact": 2,
+   "why": "It offers top-tier reasoning capabilities at a fraction of the cost, making advanced AI agents more practical to run."
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Europe purchases Greyshark drones for underwater infrastructure protection",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+   "summary": "Europe has bought Greyshark drones capable of using specialized acoustic communication to protect subsea internet cables and map naval mines.",
+   "tag": "Robotics",
+   "lab": "",
+   "impact": 2,
+   "why": "It shows advanced acoustic communication techniques being deployed for autonomous underwater defense and monitoring tasks."
+  },
+  {
+   "date": "2026-12-18",
    "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
    "source": "The Decoder",
    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
@@ -3411,17 +3441,6 @@
    "tag": "Models",
    "lab": "OpenAI",
    "impact": 1
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-   "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost.",
-   "tag": "Models",
-   "lab": "Anthropic",
-   "impact": 1,
-   "rough": true
   },
   {
    "date": "2026-12-17",
