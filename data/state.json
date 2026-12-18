@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T23:08:19.654Z",
+ "lastRefresh": "2026-12-18T23:53:19.368Z",
  "log": [
-  {
-   "at": "2026-12-18T12:22:12.439Z",
-   "summary": "1 updates: News: Meta's new voice model keeps talking while a text model does the heavy lifting"
-  },
   {
    "at": "2026-12-18T12:37:12.982Z",
    "summary": "4 updates: News: Meta releases Muse Realtime Voice model; New release: Muse Realtime Voice; News: Mistral releases Mistral 5 Flash and Nano open-weight models; New release: Mistral 5 Flash and Nano"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T23:08:19.654Z",
    "summary": "2 updates: News: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension; News: From better models to faster inference with Etched"
+  },
+  {
+   "at": "2026-12-18T23:53:19.368Z",
+   "summary": "2 updates: News: a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse; News: Qodo reviews code 1.5x as fast with 50% fewer tokens"
   }
  ],
  "models": [
@@ -3503,6 +3503,17 @@
    "impact": 1
   },
   {
+   "date": "2026-12-18",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-17",
    "title": "OpenAI details Dynamic Weird Machine Programming for real-time cyberattack adaptation",
    "source": "The Decoder",
@@ -3608,6 +3619,17 @@
    "tag": "Tools",
    "lab": "OpenAI",
    "impact": 2
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "tag": "Models",
+   "lab": "OpenAI",
+   "impact": 2,
+   "rough": true
   },
   {
    "date": "2026-12-17",
