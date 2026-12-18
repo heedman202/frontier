@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T12:07:12.808Z",
+ "lastRefresh": "2026-12-18T12:22:12.439Z",
  "log": [
-  {
-   "at": "2026-12-17T20:04:56.638Z",
-   "summary": "1 updates: News: Claude's new Quick Write feature lets you dictate into almost any desktop app"
-  },
   {
    "at": "2026-12-17T20:34:56.919Z",
    "summary": "1 updates: News: Hugging Face updates Molmo 3 integration for vLLM"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T12:07:12.808Z",
    "summary": "1 updates: News: Perplexity launches coding agents for engineers"
+  },
+  {
+   "at": "2026-12-18T12:22:12.439Z",
+   "summary": "1 updates: News: Meta's new voice model keeps talking while a text model does the heavy lifting"
   }
  ],
  "models": [
@@ -3256,6 +3256,17 @@
    "tag": "Tools",
    "lab": "Google",
    "impact": 1
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+   "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder .",
+   "tag": "Models",
+   "lab": "Meta",
+   "impact": 1,
+   "rough": true
   },
   {
    "date": "2026-12-17",
