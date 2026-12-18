@@ -1,11 +1,7 @@
 {
- "asOf": "2026-12-17",
- "lastRefresh": "2026-12-18T06:20:48.464Z",
+ "asOf": "2026-12-18",
+ "lastRefresh": "2026-12-18T07:06:14.627Z",
  "log": [
-  {
-   "at": "2026-12-17T17:49:56.584Z",
-   "summary": "4 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.1/$0.4; News: Try the new Google Finance app on iOS for real-time market data and instant insights.; News: Arm and Anthropic want one standard for AI agents in robotics and industry; News: Google Finance lands on iPhone with AI answers…"
-  },
   {
    "at": "2026-12-17T18:04:56.935Z",
    "summary": "2 updates: News: Meta’s Muse wants to be the voice of your app; News: Claude will now let you trigger tasks and write emails by voice"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T06:20:48.464Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
+  },
+  {
+   "at": "2026-12-18T07:06:14.627Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -4424,27 +4424,27 @@
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2026-12-17"
+   "checked": "2026-12-18"
   }
  },
  "metr": [
