@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T10:51:14.621Z",
+ "lastRefresh": "2026-12-18T11:21:14.956Z",
  "log": [
-  {
-   "at": "2026-12-17T19:34:56.928Z",
-   "summary": "1 updates: News: LG announces \"AI sidekick\" software for its 2027 monitors"
-  },
   {
    "at": "2026-12-17T19:49:57.220Z",
    "summary": "1 updates: News: LG announces \"AI sidekick\" software for its 2027 monitors"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T10:51:14.621Z",
    "summary": "1 updates: News: Perplexity wades into the AI coding wars with model-agnostic agents"
+  },
+  {
+   "at": "2026-12-18T11:21:14.956Z",
+   "summary": "2 updates: News: Perplexity wades into the AI coding wars with model-agnostic agents; News: Meta's new voice model keeps talking while a text model does the heavy lifting"
   }
  ],
  "models": [
@@ -3254,6 +3254,17 @@
    "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .",
    "tag": "Models",
    "lab": "OpenAI",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-18",
+   "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+   "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder .",
+   "tag": "Models",
+   "lab": "Meta",
    "impact": 1,
    "rough": true
   },
