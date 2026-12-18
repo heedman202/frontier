@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T10:21:15.191Z",
+ "lastRefresh": "2026-12-18T10:36:15.162Z",
  "log": [
-  {
-   "at": "2026-12-17T19:04:56.459Z",
-   "summary": "1 updates: News: People are going viral turning GPT-6.3 Astra into a surveillance machine"
-  },
   {
    "at": "2026-12-17T19:19:56.464Z",
    "summary": "4 updates: News: Hugging Face releases Granite Switch 4.1.2; New release: Granite Switch 4.1.2; News: Mistral releases two new open-weight AI models; New release: Mistral open models"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T10:21:15.191Z",
    "summary": "2 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98; News: Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more"
+  },
+  {
+   "at": "2026-12-18T10:36:15.162Z",
+   "summary": "1 updates: News: Nous Research launches Hermes agent app for mobile devices"
   }
  ],
  "models": [
@@ -3227,6 +3227,17 @@
  "news": [
   {
    "date": "2026-12-18",
+   "title": "Nous Research launches Hermes agent app for mobile devices",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+   "summary": "Nous Research released Hermes Mobile, an official app for iPhone, iPad, and Android. The app allows users to interact with the open-source Hermes agent through voice conversations, automated routines, and multi-agent group chats.",
+   "tag": "Products",
+   "lab": "Nous Research",
+   "impact": 2,
+   "why": "It brings open-source AI agent capabilities, including voice interactions and multi-agent discussions, directly to mobile platforms."
+  },
+  {
+   "date": "2026-12-18",
    "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
    "source": "The Decoder",
    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
@@ -3234,17 +3245,6 @@
    "tag": "Tools",
    "lab": "Google",
    "impact": 1
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
-   "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents.",
-   "tag": "Open models",
-   "lab": "",
-   "impact": 1,
-   "rough": true
   },
   {
    "date": "2026-12-17",
