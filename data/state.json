@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T14:22:12.528Z",
+ "lastRefresh": "2026-12-18T14:52:13.060Z",
  "log": [
-  {
-   "at": "2026-12-18T01:20:13.386Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
-  },
   {
    "at": "2026-12-18T01:35:13.746Z",
    "summary": "2 updates: News: Thinking Machines launches real-time AI model; New release: Thinking Machines Real-Time AI Model"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T14:22:12.528Z",
    "summary": "1 updates: News: Anthropic offers grants for scientists to test AI biology discoveries"
+  },
+  {
+   "at": "2026-12-18T14:52:13.060Z",
+   "summary": "1 updates: News: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
   }
  ],
  "models": [
@@ -3652,6 +3652,16 @@
    "summary": "Hugging Face published an analysis examining how prompt language impacts Arabic automatic speech recognition performance using the NVIDIA Nemotron 3.5 Transcribe model.",
    "tag": "Research",
    "lab": "NVIDIA",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "summary": "",
+   "tag": "Models",
+   "lab": "",
    "impact": 1
   },
   {
