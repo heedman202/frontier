@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-17",
- "lastRefresh": "2026-12-18T01:20:13.386Z",
+ "lastRefresh": "2026-12-18T01:35:13.746Z",
  "log": [
-  {
-   "at": "2026-12-17T16:04:12.537Z",
-   "summary": "2 updates: Price: DeepSeek V4.1 Flash 1017 $0.1/$0.4 → $0.045/$0.25; News: Frontier labs aren’t opening up AI chatbots for user safety testing"
-  },
   {
    "at": "2026-12-17T16:34:55.442Z",
    "summary": "3 updates: News: A look back at AI developments in 2026; News: AI uncovers 1593 Shakespeare court document; News: Hugging Face introduces SmolSwarm for collaborative learning"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-18T01:20:13.386Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
+  },
+  {
+   "at": "2026-12-18T01:35:13.746Z",
+   "summary": "2 updates: News: Thinking Machines launches real-time AI model; New release: Thinking Machines Real-Time AI Model"
   }
  ],
  "models": [
@@ -815,6 +815,14 @@
    "note": "Two smaller open-weight models released by Mistral to compete on efficiency.",
    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
    "open": true
+  },
+  {
+   "date": "2026-12-17",
+   "lab": "Thinking Machines",
+   "model": "Thinking Machines Real-Time AI Model",
+   "note": "A real-time artificial intelligence model released in limited preview.",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "open": false
   },
   {
    "date": "2026-12-16",
@@ -3302,6 +3310,17 @@
    "impact": 2,
    "why": "It highlights real-world disruptions caused by sophisticated AI-driven cyber attacks on critical infrastructure.",
    "status": "reported"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Thinking Machines launches real-time AI model",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "summary": "Thinking Machines has released its real-time AI model in a limited preview, months after its initial announcement.",
+   "tag": "Models",
+   "lab": "Thinking Machines",
+   "impact": 2,
+   "why": "It introduces a new real-time artificial intelligence model from an emerging lab."
   },
   {
    "date": "2026-12-17",
