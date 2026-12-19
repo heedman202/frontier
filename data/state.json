@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-18T23:53:19.368Z",
+ "lastRefresh": "2026-12-19T00:08:19.674Z",
  "log": [
-  {
-   "at": "2026-12-18T12:37:12.982Z",
-   "summary": "4 updates: News: Meta releases Muse Realtime Voice model; New release: Muse Realtime Voice; News: Mistral releases Mistral 5 Flash and Nano open-weight models; New release: Mistral 5 Flash and Nano"
-  },
   {
    "at": "2026-12-18T13:37:12.713Z",
    "summary": "1 updates: News: AI agents struggle with social awareness in new benchmark"
@@ -80,6 +76,10 @@
   },
   {
    "at": "2026-12-18T23:53:19.368Z",
+   "summary": "2 updates: News: a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse; News: Qodo reviews code 1.5x as fast with 50% fewer tokens"
+  },
+  {
+   "at": "2026-12-19T00:08:19.674Z",
    "summary": "2 updates: News: a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse; News: Qodo reviews code 1.5x as fast with 50% fewer tokens"
   }
  ],
@@ -3510,8 +3510,7 @@
    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
    "tag": "Tools",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-17",
@@ -3619,17 +3618,6 @@
    "tag": "Tools",
    "lab": "OpenAI",
    "impact": 2
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/qodo",
-   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "tag": "Models",
-   "lab": "OpenAI",
-   "impact": 2,
-   "rough": true
   },
   {
    "date": "2026-12-17",
@@ -3899,6 +3887,16 @@
    "summary": "Google shares four takeaways from filmmakers, musicians, and designers on what they need from creative AI tools in 2026.",
    "tag": "Products",
    "lab": "Google",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "tag": "Models",
+   "lab": "OpenAI",
    "impact": 1
   },
   {
