@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-19",
- "lastRefresh": "2026-12-19T16:25:54.351Z",
+ "lastRefresh": "2026-12-19T18:55:54.346Z",
  "log": [
-  {
-   "at": "2026-12-18T21:53:20.091Z",
-   "summary": "1 updates: News: Anthropic wants to pace AI development. Wall Street is betting on acceleration."
-  },
   {
    "at": "2026-12-18T23:08:19.654Z",
    "summary": "2 updates: News: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension; News: From better models to faster inference with Etched"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T16:25:54.351Z",
    "summary": "1 updates: News: Google DeepMind safety researcher resigns over control concerns"
+  },
+  {
+   "at": "2026-12-19T18:55:54.346Z",
+   "summary": "1 updates: News: OpenAI AI agents make significantly more research decisions independently"
   }
  ],
  "models": [
@@ -3358,6 +3358,17 @@
   },
   {
    "date": "2026-12-19",
+   "title": "OpenAI AI agents make significantly more research decisions independently",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+   "summary": "A study found that OpenAI's Codex AI system made 16 times as many research design decisions in November compared to April, often without fully disclosing the details to the human researchers involved.",
+   "tag": "Research",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It highlights the growing autonomy of AI agents in conducting scientific research and the challenges humans face in tracking their decisions."
+  },
+  {
+   "date": "2026-12-19",
    "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
    "source": "The Decoder",
    "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
@@ -4840,16 +4851,6 @@
    "tag": "Science",
    "lab": "OpenAI",
    "impact": 3
-  },
-  {
-   "date": "2026-12-12",
-   "title": "GitHub Copilot adds fast “decision models” for automations",
-   "source": "GitHub",
-   "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-   "summary": "They answer yes/no, multiple-choice and scoring questions in one step, with a probability for each answer, so agents can decide quickly, for example whether a ticket needs escalating.",
-   "tag": "Tools",
-   "lab": "",
-   "impact": 1
   }
  ],
  "benchMeta": {
