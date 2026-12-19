@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-19",
- "lastRefresh": "2026-12-19T13:25:33.489Z",
+ "lastRefresh": "2026-12-19T13:55:33.654Z",
  "log": [
-  {
-   "at": "2026-12-18T19:22:59.151Z",
-   "summary": "1 updates: News: Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks"
-  },
   {
    "at": "2026-12-18T19:52:58.604Z",
    "summary": "2 updates: News: OpenAI details Intelligent UI framework for ChatGPT; News: OpenAI introduces ChatGPT Marketing plugin"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T13:25:33.489Z",
    "summary": "1 updates: News: Our favorite Installer things of 2026"
+  },
+  {
+   "at": "2026-12-19T13:55:33.654Z",
+   "summary": "1 updates: News: Police departments use AI to match bullet casings"
   }
  ],
  "models": [
@@ -3377,6 +3377,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-19",
+   "title": "Police departments use AI to match bullet casings",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+   "summary": "A dozen US police departments are using an AI system to photograph and match bullet casings to previous cases in minutes.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-18",
    "title": "Nous Research launches Hermes agent app for mobile devices",
    "source": "The Decoder",
@@ -4830,16 +4840,6 @@
    "tag": "Open models",
    "lab": "Alibaba",
    "impact": 2
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Ai2's open Molmo 3 understands depth and direction in 3D",
-   "source": "Ai2",
-   "url": "https://allenai.org/blog/molmo3",
-   "summary": "The small 4B and 8B vision models beat much larger closed models on some spatial tests. Ai2 released the weights, data and code, which is useful for robotics and AR.",
-   "tag": "Open models",
-   "lab": "",
-   "impact": 1
   }
  ],
  "benchMeta": {
