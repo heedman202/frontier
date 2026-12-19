@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-19",
- "lastRefresh": "2026-12-19T13:55:33.654Z",
+ "lastRefresh": "2026-12-19T14:25:33.676Z",
  "log": [
-  {
-   "at": "2026-12-18T19:52:58.604Z",
-   "summary": "2 updates: News: OpenAI details Intelligent UI framework for ChatGPT; News: OpenAI introduces ChatGPT Marketing plugin"
-  },
   {
    "at": "2026-12-18T20:07:58.409Z",
    "summary": "3 updates: News: OpenAI evaluates human oversight in AI-driven research; News: Google highlights its 2026 research progress for the agentic era; News: What artists taught us about creative tools in 2026"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T13:55:33.654Z",
    "summary": "1 updates: News: Police departments use AI to match bullet casings"
+  },
+  {
+   "at": "2026-12-19T14:25:33.676Z",
+   "summary": "2 updates: News: Anthropic releases Rattle to verify code safety; New release: Rattle"
   }
  ],
  "models": [
@@ -835,6 +835,14 @@
    "note": "A 30-billion-parameter open model designed to run locally on a single 24GB graphics card.",
    "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
    "open": true
+  },
+  {
+   "date": "2026-12-19",
+   "lab": "Anthropic",
+   "model": "Rattle",
+   "note": "A Rust-inspired programming language designed to formally verify code down to machine level.",
+   "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+   "open": false
   },
   {
    "date": "2026-12-18",
@@ -3328,6 +3336,17 @@
   },
   {
    "date": "2026-12-19",
+   "title": "Anthropic releases Rattle to verify code safety",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+   "summary": "Anthropic has introduced Rattle, a programming language inspired by Rust that aims to formally verify code correctness all the way down to machine code. The experimental project is designed for a future where AI models generate the majority of code and safety requires provable guarantees.",
+   "tag": "Research",
+   "lab": "Anthropic",
+   "impact": 2,
+   "why": "It explores technical foundations for proving code written by AI is safe and correct."
+  },
+  {
+   "date": "2026-12-19",
    "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
    "source": "The Decoder",
    "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
@@ -4829,16 +4848,6 @@
    "summary": "Meta's smallest model improves at multi-step tool use and coding, and now costs $0.07 / $0.35 per million tokens.",
    "tag": "Models",
    "lab": "Meta",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Alibaba's open Qwen4 model runs on a 24 GB Mac",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qwen4",
-   "summary": "Qwen4-35B-A3B, the first Qwen4 model, understands images and video, reads up to a million tokens and is free to download under the Apache 2.0 license.",
-   "tag": "Open models",
-   "lab": "Alibaba",
    "impact": 2
   }
  ],
