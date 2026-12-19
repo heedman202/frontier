@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-19T00:08:19.674Z",
+ "lastRefresh": "2026-12-19T00:23:20.104Z",
  "log": [
-  {
-   "at": "2026-12-18T13:37:12.713Z",
-   "summary": "1 updates: News: AI agents struggle with social awareness in new benchmark"
-  },
   {
    "at": "2026-12-18T13:52:12.375Z",
    "summary": "2 updates: News: Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’; News: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T00:08:19.674Z",
    "summary": "2 updates: News: a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse; News: Qodo reviews code 1.5x as fast with 50% fewer tokens"
+  },
+  {
+   "at": "2026-12-19T00:23:20.104Z",
+   "summary": "1 updates: News: OpenAI brings Skydive voice control to Windows"
   }
  ],
  "models": [
@@ -349,7 +349,9 @@
    "lab": "Moonshot",
    "date": "2026-10-23",
    "eci": 161.1,
-   "open": true
+   "open": true,
+   "priceIn": 1.35,
+   "priceOut": 6.75
   },
   {
    "name": "GLM-5.4",
@@ -3401,6 +3403,17 @@
    "lab": "",
    "impact": 2,
    "why": "It shows advanced acoustic communication techniques being deployed for autonomous underwater defense and monitoring tasks."
+  },
+  {
+   "date": "2026-12-18",
+   "title": "OpenAI brings Skydive voice control to Windows",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "summary": "OpenAI expanded its Skydive voice control feature from macOS to the ChatGPT desktop app for Windows, while temporarily opening access to more affordable subscription tiers.",
+   "tag": "Products",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It brings advanced real-time voice control capabilities to a broader desktop audience."
   },
   {
    "date": "2026-12-18",
