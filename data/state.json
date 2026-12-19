@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-19",
- "lastRefresh": "2026-12-19T18:55:54.346Z",
+ "lastRefresh": "2026-12-19T20:10:54.804Z",
  "log": [
-  {
-   "at": "2026-12-18T23:08:19.654Z",
-   "summary": "2 updates: News: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension; News: From better models to faster inference with Etched"
-  },
   {
    "at": "2026-12-18T23:53:19.368Z",
    "summary": "2 updates: News: a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse; News: Qodo reviews code 1.5x as fast with 50% fewer tokens"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T18:55:54.346Z",
    "summary": "1 updates: News: OpenAI AI agents make significantly more research decisions independently"
+  },
+  {
+   "at": "2026-12-19T20:10:54.804Z",
+   "summary": "1 updates: News: Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
   }
  ],
  "models": [
@@ -3458,6 +3458,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-19",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "tag": "Research",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-18",
    "title": "Nous Research launches Hermes agent app for mobile devices",
    "source": "The Decoder",
@@ -4841,16 +4851,6 @@
    "tag": "Research",
    "lab": "",
    "impact": 1
-  },
-  {
-   "date": "2026-12-12",
-   "title": "OpenAI posts 12 papers claiming proofs of famous math problems",
-   "source": "OpenAI on GitHub",
-   "url": "https://github.com/openai/math/blob/main/history.md",
-   "summary": "The manuscripts propose proofs for long-open questions including the extended Riemann hypothesis and the abc conjecture. Mathematicians have not yet checked them.",
-   "tag": "Science",
-   "lab": "OpenAI",
-   "impact": 3
   }
  ],
  "benchMeta": {
