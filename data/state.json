@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-19",
- "lastRefresh": "2026-12-19T14:25:33.676Z",
+ "lastRefresh": "2026-12-19T14:40:33.605Z",
  "log": [
-  {
-   "at": "2026-12-18T20:07:58.409Z",
-   "summary": "3 updates: News: OpenAI evaluates human oversight in AI-driven research; News: Google highlights its 2026 research progress for the agentic era; News: What artists taught us about creative tools in 2026"
-  },
   {
    "at": "2026-12-18T20:52:58.345Z",
    "summary": "1 updates: News: Anthropic wants to pace AI development. Wall Street is betting on acceleration."
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T14:25:33.676Z",
    "summary": "2 updates: News: Anthropic releases Rattle to verify code safety; New release: Rattle"
+  },
+  {
+   "at": "2026-12-19T14:40:33.605Z",
+   "summary": "2 updates: News: Of course AI can’t make GTA VI; News: OpenAI launches Skydive to let ChatGPT control computers via live video"
   }
  ],
  "models": [
@@ -3406,6 +3406,26 @@
    "impact": 1
   },
   {
+   "date": "2026-12-19",
+   "title": "Of course AI can’t make GTA VI",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make…",
+   "tag": "Products",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-19",
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+   "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen.",
+   "tag": "Products",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
    "date": "2026-12-18",
    "title": "Nous Research launches Hermes agent app for mobile devices",
    "source": "The Decoder",
@@ -4828,26 +4848,6 @@
    "summary": "Duet checks connected tools like your email and calendar and picks up tasks without being asked. It is available on paid plans in more than 150 countries.",
    "tag": "Products",
    "lab": "Anthropic",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Amazon's open Ergo model reaches Bedrock, with new tools to manage AI agents",
-   "source": "eCommerceNews",
-   "url": "https://ecommercenews.co.nz/story/aws-launches-ergo-model-greenlight-for-ai-agents",
-   "summary": "Ergo is a free-to-download model for coding and agent work that companies can also run on their own servers. AWS also announced Greenlight for governing agents, plus spending controls.",
-   "tag": "Open models",
-   "lab": "Amazon",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Meta's Muse Ember 1.1 gets better at agent work and 30% cheaper",
-   "source": "Meta",
-   "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
-   "summary": "Meta's smallest model improves at multi-step tool use and coding, and now costs $0.07 / $0.35 per million tokens.",
-   "tag": "Models",
-   "lab": "Meta",
    "impact": 2
   }
  ],
