@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-19",
- "lastRefresh": "2026-12-19T20:10:54.804Z",
+ "lastRefresh": "2026-12-19T20:56:11.066Z",
  "log": [
-  {
-   "at": "2026-12-18T23:53:19.368Z",
-   "summary": "2 updates: News: a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse; News: Qodo reviews code 1.5x as fast with 50% fewer tokens"
-  },
   {
    "at": "2026-12-19T00:08:19.674Z",
    "summary": "2 updates: News: a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse; News: Qodo reviews code 1.5x as fast with 50% fewer tokens"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T20:10:54.804Z",
    "summary": "1 updates: News: Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+  },
+  {
+   "at": "2026-12-19T20:56:11.066Z",
+   "summary": "1 updates: News: FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
   }
  ],
  "models": [
@@ -3468,6 +3468,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-19",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-18",
    "title": "Nous Research launches Hermes agent app for mobile devices",
    "source": "The Decoder",
@@ -4840,16 +4850,6 @@
    "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
    "tag": "Products",
    "lab": "Google",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-13",
-   "title": "Tetris can slow down AI hacking agents, researchers find",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "summary": "In a controlled security test by Tracebit, planted video games made AI agents finish 21% fewer goals and take 2.7× as long, though some top models ignored the distraction.",
-   "tag": "Research",
-   "lab": "",
    "impact": 1
   }
  ],
