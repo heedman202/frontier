@@ -1,11 +1,7 @@
 {
- "asOf": "2026-12-18",
- "lastRefresh": "2026-12-19T00:38:20.131Z",
+ "asOf": "2026-12-19",
+ "lastRefresh": "2026-12-19T07:09:15.878Z",
  "log": [
-  {
-   "at": "2026-12-18T14:22:12.528Z",
-   "summary": "1 updates: News: Anthropic offers grants for scientists to test AI biology discoveries"
-  },
   {
    "at": "2026-12-18T14:52:13.060Z",
    "summary": "1 updates: News: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T00:38:20.131Z",
    "summary": "1 updates: News: How a small wealth firm puts ChatGPT, Codex, and dots to work"
+  },
+  {
+   "at": "2026-12-19T07:09:15.878Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -4784,27 +4784,27 @@
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2026-12-18"
+   "checked": "2026-12-19"
   }
  },
  "metr": [
