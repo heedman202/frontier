@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-19",
- "lastRefresh": "2026-12-19T11:09:15.934Z",
+ "lastRefresh": "2026-12-19T11:55:33.580Z",
  "log": [
-  {
-   "at": "2026-12-18T16:37:58.823Z",
-   "summary": "2 updates: News: Introducing GPT-Live-1.2 with full-duplex video; News: Google drops AI version numbers, announces Gemini Helium as new lightweight option"
-  },
   {
    "at": "2026-12-18T17:07:58.471Z",
    "summary": "1 updates: News: Anthropic launches $100M grant program to test biology hypotheses"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T11:09:15.934Z",
    "summary": "2 updates: News: Meta releases Muse Glimmer 1.5 open model; New release: Muse Glimmer 1.5"
+  },
+  {
+   "at": "2026-12-19T11:55:33.580Z",
+   "summary": "1 updates: Local model: Nemotron-Labs Cascade-3 30B (laptop32)"
   }
  ],
  "models": [
@@ -1261,6 +1261,19 @@
     "goodAt": "General-purpose conversation and everyday text tasks.",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
     "eci": 159
+   },
+   {
+    "name": "Nemotron-Labs Cascade-3 30B",
+    "lab": "NVIDIA",
+    "date": "2026-12-18",
+    "license": "custom",
+    "params": "30B",
+    "active": "3B",
+    "memGB": 19,
+    "memEstimated": true,
+    "tier": "laptop32",
+    "goodAt": "A general-purpose conversational assistant model by NVIDIA for everyday chat and tasks.",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
    }
   ],
   "apps": [
