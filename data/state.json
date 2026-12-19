@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-19",
- "lastRefresh": "2026-12-19T12:10:34.287Z",
+ "lastRefresh": "2026-12-19T12:40:33.722Z",
  "log": [
-  {
-   "at": "2026-12-18T17:52:59.144Z",
-   "summary": "1 updates: News: GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time"
-  },
   {
    "at": "2026-12-18T18:37:58.535Z",
    "summary": "1 updates: News: Google launches Gemini Helium, a fast new AI model for everyday work and AI agents"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T12:10:34.287Z",
    "summary": "1 updates: News: Anthropic to block Claude users from AI pretraining research while exempting its own labs"
+  },
+  {
+   "at": "2026-12-19T12:40:33.722Z",
+   "summary": "1 updates: News: Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race"
   }
  ],
  "models": [
@@ -3344,6 +3344,16 @@
    "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training.",
    "tag": "Research",
    "lab": "Anthropic",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+   "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay…",
+   "tag": "Research",
+   "lab": "OpenAI",
    "impact": 1
   },
   {
