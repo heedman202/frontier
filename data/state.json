@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-18",
- "lastRefresh": "2026-12-19T00:23:20.104Z",
+ "lastRefresh": "2026-12-19T00:38:20.131Z",
  "log": [
-  {
-   "at": "2026-12-18T13:52:12.375Z",
-   "summary": "2 updates: News: Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’; News: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
-  },
   {
    "at": "2026-12-18T14:22:12.528Z",
    "summary": "1 updates: News: Anthropic offers grants for scientists to test AI biology discoveries"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T00:23:20.104Z",
    "summary": "1 updates: News: OpenAI brings Skydive voice control to Windows"
+  },
+  {
+   "at": "2026-12-19T00:38:20.131Z",
+   "summary": "1 updates: News: How a small wealth firm puts ChatGPT, Codex, and dots to work"
   }
  ],
  "models": [
@@ -3629,6 +3629,16 @@
    "url": "https://openai.com/index/faster-inference-with-etched",
    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
    "tag": "Tools",
+   "lab": "OpenAI",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-17",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "source": "OpenAI",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "tag": "Research",
    "lab": "OpenAI",
    "impact": 2
   },
