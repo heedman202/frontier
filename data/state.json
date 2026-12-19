@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-19",
- "lastRefresh": "2026-12-19T15:10:33.829Z",
+ "lastRefresh": "2026-12-19T16:25:54.351Z",
  "log": [
-  {
-   "at": "2026-12-18T20:53:19.365Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-18T21:53:20.091Z",
    "summary": "1 updates: News: Anthropic wants to pace AI development. Wall Street is betting on acceleration."
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T15:10:33.829Z",
    "summary": "1 updates: News: The year AI got better, and the backlash got worse"
+  },
+  {
+   "at": "2026-12-19T16:25:54.351Z",
+   "summary": "1 updates: News: Google DeepMind safety researcher resigns over control concerns"
   }
  ],
  "models": [
@@ -3347,6 +3347,17 @@
   },
   {
    "date": "2026-12-19",
+   "title": "Google DeepMind safety researcher resigns over control concerns",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+   "summary": "Neel Nanda, head of Google DeepMind's interpretability team, has stepped down, warning that models doing reasoning internally will soon outpace current chain-of-thought monitoring methods.",
+   "tag": "Research",
+   "lab": "Google DeepMind",
+   "impact": 2,
+   "why": "Highlights the growing technical challenges in monitoring advanced AI reasoning and safety as models become more autonomous."
+  },
+  {
+   "date": "2026-12-19",
    "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
    "source": "The Decoder",
    "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
@@ -4839,16 +4850,6 @@
    "tag": "Tools",
    "lab": "",
    "impact": 1
-  },
-  {
-   "date": "2026-12-11",
-   "title": "GPT-6.3 Astra understands video and sound directly",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-   "summary": "OpenAI's new flagship takes in audio and video natively instead of as still frames and transcripts, and a new persistent mode can keep working on one request for hours. The price is unchanged.",
-   "tag": "Models",
-   "lab": "OpenAI",
-   "impact": 3
   }
  ],
  "benchMeta": {
