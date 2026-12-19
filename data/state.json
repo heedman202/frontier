@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-19",
- "lastRefresh": "2026-12-19T11:55:33.580Z",
+ "lastRefresh": "2026-12-19T12:10:34.287Z",
  "log": [
-  {
-   "at": "2026-12-18T17:07:58.471Z",
-   "summary": "1 updates: News: Anthropic launches $100M grant program to test biology hypotheses"
-  },
   {
    "at": "2026-12-18T17:52:59.144Z",
    "summary": "1 updates: News: GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T11:55:33.580Z",
    "summary": "1 updates: Local model: Nemotron-Labs Cascade-3 30B (laptop32)"
+  },
+  {
+   "at": "2026-12-19T12:10:34.287Z",
+   "summary": "1 updates: News: Anthropic to block Claude users from AI pretraining research while exempting its own labs"
   }
  ],
  "models": [
@@ -3334,6 +3334,16 @@
    "summary": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs.",
    "tag": "Models",
    "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+   "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training.",
+   "tag": "Research",
+   "lab": "Anthropic",
    "impact": 1
   },
   {
