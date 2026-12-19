@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-19",
- "lastRefresh": "2026-12-19T12:40:33.722Z",
+ "lastRefresh": "2026-12-19T12:55:33.536Z",
  "log": [
-  {
-   "at": "2026-12-18T18:37:58.535Z",
-   "summary": "1 updates: News: Google launches Gemini Helium, a fast new AI model for everyday work and AI agents"
-  },
   {
    "at": "2026-12-18T19:07:58.358Z",
    "summary": "3 updates: News: Google launches Gemini Helium for everyday tasks and AI agents; New release: Gemini Helium; News: Europe purchases Greyshark drones for underwater infrastructure protection"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T12:40:33.722Z",
    "summary": "1 updates: News: Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race"
+  },
+  {
+   "at": "2026-12-19T12:55:33.536Z",
+   "summary": "1 updates: News: Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows"
   }
  ],
  "models": [
@@ -3357,6 +3357,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-19",
+   "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+   "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day.",
+   "tag": "Research",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-18",
    "title": "Nous Research launches Hermes agent app for mobile devices",
    "source": "The Decoder",
@@ -4830,16 +4840,6 @@
    "tag": "Science",
    "lab": "Google",
    "impact": 1
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Gemini 4 Live starts answering out loud in 0.39 seconds",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-   "summary": "Google says the new voice model is over 3× faster than before. Live Translate covers 70+ languages in the Gemini app and Google Translate.",
-   "tag": "Products",
-   "lab": "Google",
-   "impact": 2
   }
  ],
  "benchMeta": {
