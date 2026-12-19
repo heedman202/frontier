@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-19",
- "lastRefresh": "2026-12-19T12:55:33.536Z",
+ "lastRefresh": "2026-12-19T13:25:33.489Z",
  "log": [
-  {
-   "at": "2026-12-18T19:07:58.358Z",
-   "summary": "3 updates: News: Google launches Gemini Helium for everyday tasks and AI agents; New release: Gemini Helium; News: Europe purchases Greyshark drones for underwater infrastructure protection"
-  },
   {
    "at": "2026-12-18T19:22:59.151Z",
    "summary": "1 updates: News: Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T12:55:33.536Z",
    "summary": "1 updates: News: Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows"
+  },
+  {
+   "at": "2026-12-19T13:25:33.489Z",
+   "summary": "1 updates: News: Our favorite Installer things of 2026"
   }
  ],
  "models": [
@@ -3367,6 +3367,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-19",
+   "title": "Our favorite Installer things of 2026",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "summary": "Hi, friends! Welcome to Installer No.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-18",
    "title": "Nous Research launches Hermes agent app for mobile devices",
    "source": "The Decoder",
@@ -4829,16 +4839,6 @@
    "summary": "The small 4B and 8B vision models beat much larger closed models on some spatial tests. Ai2 released the weights, data and code, which is useful for robotics and AR.",
    "tag": "Open models",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Google releases MedGemma 2, an open model for health apps",
-   "source": "Google Research",
-   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-   "summary": "Google's most capable open health model for developers, with a 31% gain over Gemma 4 on a task working with electronic health records.",
-   "tag": "Science",
-   "lab": "Google",
    "impact": 1
   }
  ],
