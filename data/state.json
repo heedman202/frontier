@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-20",
- "lastRefresh": "2026-12-20T11:28:31.702Z",
+ "lastRefresh": "2026-12-20T12:28:31.716Z",
  "log": [
-  {
-   "at": "2026-12-19T11:55:33.580Z",
-   "summary": "1 updates: Local model: Nemotron-Labs Cascade-3 30B (laptop32)"
-  },
   {
    "at": "2026-12-19T12:10:34.287Z",
    "summary": "1 updates: News: Anthropic to block Claude users from AI pretraining research while exempting its own labs"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-20T11:28:31.702Z",
    "summary": "1 updates: News: OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics"
+  },
+  {
+   "at": "2026-12-20T12:28:31.716Z",
+   "summary": "1 updates: News: OpenAI announces an AI model solved a Millennium Prize math problem"
   }
  ],
  "models": [
@@ -3336,6 +3336,18 @@
   },
   {
    "date": "2026-12-20",
+   "title": "OpenAI announces an AI model solved a Millennium Prize math problem",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "summary": "OpenAI states that its internal AI has successfully solved one of mathematics' major unsolved problems, a challenge that has baffled human mathematicians for decades.",
+   "tag": "Science",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "Solving a major historical mathematics problem demonstrates a profound leap in AI's advanced logical and reasoning capabilities.",
+   "status": "reported"
+  },
+  {
+   "date": "2026-12-20",
    "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
    "source": "The Decoder",
    "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
@@ -4840,16 +4852,6 @@
    "url": "https://openai.com/business/customer-stories/mixi-codex",
    "summary": "Software teams at MIXI are utilizing Codex to test mobile games and prototype internal tools across departments, helping non-coders build simple projects.",
    "tag": "Tools",
-   "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-14",
-   "title": "OpenAI and NORAD launch holiday-themed AI activities",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "summary": "OpenAI partnered with NORAD to release interactive holiday activities in a Holiday Workshop, letting users dress up elves, design toys, and rewrite stories.",
-   "tag": "Products",
    "lab": "OpenAI",
    "impact": 1
   }
