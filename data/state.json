@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-19",
- "lastRefresh": "2026-12-19T20:56:11.066Z",
+ "lastRefresh": "2026-12-20T00:11:10.529Z",
  "log": [
-  {
-   "at": "2026-12-19T00:08:19.674Z",
-   "summary": "2 updates: News: a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse; News: Qodo reviews code 1.5x as fast with 50% fewer tokens"
-  },
   {
    "at": "2026-12-19T00:23:20.104Z",
    "summary": "1 updates: News: OpenAI brings Skydive voice control to Windows"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-19T20:56:11.066Z",
    "summary": "1 updates: News: FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
+  },
+  {
+   "at": "2026-12-20T00:11:10.529Z",
+   "summary": "2 updates: Price: DeepSeek V4.1 Flash 1017 $0.1/$0.4 → $0.098/$0.294; Price: Kimi K2.5 $0.5/$2.5 → $0.6/$3"
   }
  ],
  "models": [
@@ -314,8 +314,8 @@
    "date": "2026-10-17",
    "eci": 158.9,
    "open": true,
-   "priceOut": 0.4,
-   "priceIn": 0.1
+   "priceOut": 0.294,
+   "priceIn": 0.098
   },
   {
    "name": "Qwen 3.6 Max (Preview)",
@@ -445,8 +445,8 @@
    "date": "2026-01-27",
    "eci": 148.8,
    "open": true,
-   "priceIn": 0.5,
-   "priceOut": 2.5
+   "priceIn": 0.6,
+   "priceOut": 3
   },
   {
    "name": "Inkling 2 Small",
