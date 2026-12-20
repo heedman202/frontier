@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-20",
- "lastRefresh": "2026-12-20T10:11:47.823Z",
+ "lastRefresh": "2026-12-20T10:26:47.812Z",
  "log": [
-  {
-   "at": "2026-12-19T08:54:15.575Z",
-   "summary": "1 updates: News: GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation"
-  },
   {
    "at": "2026-12-19T10:09:16.075Z",
    "summary": "1 updates: News: Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-20T10:11:47.823Z",
    "summary": "1 updates: News: Simple AI agents outperform complex analysis tools at detecting software logic bugs"
+  },
+  {
+   "at": "2026-12-20T10:26:47.812Z",
+   "summary": "1 updates: News: Simple AI agents beat traditional tools at finding software bugs"
   }
  ],
  "models": [
@@ -3325,14 +3325,14 @@
  "news": [
   {
    "date": "2026-12-20",
-   "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+   "title": "Simple AI agents beat traditional tools at finding software bugs",
    "source": "The Decoder",
    "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-   "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra chip security…",
+   "summary": "Anthropic researchers showed that basic AI agents powered by Claude can detect software logic errors better than specialized analysis tools. The AI discovered previously unknown vulnerabilities in major software, including macOS, the Linux kernel, and the Rust compiler.",
    "tag": "Research",
    "lab": "Anthropic",
-   "impact": 1,
-   "rough": true
+   "impact": 2,
+   "why": "This demonstrates that general-purpose AI agents can find critical security flaws in foundational software that standard automated tools miss."
   },
   {
    "date": "2026-12-19",
