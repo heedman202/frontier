@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-20",
- "lastRefresh": "2026-12-20T13:43:32.005Z",
+ "lastRefresh": "2026-12-20T14:13:31.649Z",
  "log": [
-  {
-   "at": "2026-12-19T13:25:33.489Z",
-   "summary": "1 updates: News: Our favorite Installer things of 2026"
-  },
   {
    "at": "2026-12-19T13:55:33.654Z",
    "summary": "1 updates: News: Police departments use AI to match bullet casings"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-20T13:43:32.005Z",
    "summary": "1 updates: News: Meta turns your Muse AI chats into personalized Instagram and Facebook ads"
+  },
+  {
+   "at": "2026-12-20T14:13:31.649Z",
+   "summary": "1 updates: News: OpenAI models write optimized chip code without prior training"
   }
  ],
  "models": [
@@ -3348,6 +3348,17 @@
   },
   {
    "date": "2026-12-20",
+   "title": "OpenAI models write optimized chip code without prior training",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+   "summary": "OpenAI demonstrated that its models could write inference code for unfamiliar Etched chip architectures in 28 hours. The generated code achieved up to 97 percent of the hardware's estimated performance ceiling and accelerated Deepseek-V3.1 output speeds by up to 116 percent.",
+   "tag": "Research",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It shows AI systems can independently optimize and program software for new computer chips without being trained on them first."
+  },
+  {
+   "date": "2026-12-20",
    "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
    "source": "The Decoder",
    "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
@@ -4843,16 +4854,6 @@
    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
    "tag": "Research",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-   "tag": "Tools",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
