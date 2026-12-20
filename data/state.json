@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-20",
- "lastRefresh": "2026-12-20T12:58:32.138Z",
+ "lastRefresh": "2026-12-20T13:28:31.320Z",
  "log": [
-  {
-   "at": "2026-12-19T12:40:33.722Z",
-   "summary": "1 updates: News: Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race"
-  },
   {
    "at": "2026-12-19T12:55:33.536Z",
    "summary": "1 updates: News: Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-20T12:58:32.138Z",
    "summary": "1 updates: News: AI researcher says machines can handle most abstract logical thinking"
+  },
+  {
+   "at": "2026-12-20T13:28:31.320Z",
+   "summary": "1 updates: News: Maybe your AI setup doesn't need a whole team of agents after all"
   }
  ],
  "models": [
@@ -3367,6 +3367,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-20",
+   "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+   "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested.",
+   "tag": "Research",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-19",
    "title": "Meta releases Muse Glimmer 1.5 open model",
    "source": "The Decoder",
@@ -4842,16 +4852,6 @@
    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here.",
    "tag": "Products",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The…",
-   "tag": "Research",
    "lab": "",
    "impact": 1
   }
