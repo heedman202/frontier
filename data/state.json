@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-20",
- "lastRefresh": "2026-12-20T17:28:58.541Z",
+ "lastRefresh": "2026-12-20T17:43:58.450Z",
  "log": [
-  {
-   "at": "2026-12-19T15:10:33.829Z",
-   "summary": "1 updates: News: The year AI got better, and the backlash got worse"
-  },
   {
    "at": "2026-12-19T16:25:54.351Z",
    "summary": "1 updates: News: Google DeepMind safety researcher resigns over control concerns"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-20T17:28:58.541Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-20T17:43:58.450Z",
+   "summary": "3 updates: News: Timothée Chalamet closes SNL with a plea for AI guardrails; News: a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld; News: Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense"
   }
  ],
  "models": [
@@ -3408,6 +3408,36 @@
    "impact": 1
   },
   {
+   "date": "2026-12-20",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-20",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "tag": "Science",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+   "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone.",
+   "tag": "Products",
+   "lab": "DeepSeek",
+   "impact": 1
+  },
+  {
    "date": "2026-12-19",
    "title": "Meta releases Muse Glimmer 1.5 open model",
    "source": "The Decoder",
@@ -4825,16 +4855,6 @@
    "tag": "Research",
    "lab": "NVIDIA",
    "impact": 2
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Nvidia researchers use AI agents to shrink bloated code",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-   "summary": "The experimental Nanolize method rewrote nine open-source libraries from scratch, making them about 45% smaller on average while keeping them working the same way.",
-   "tag": "Research",
-   "lab": "NVIDIA",
-   "impact": 1
   }
  ],
  "benchMeta": {
