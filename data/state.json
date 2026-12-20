@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-20",
- "lastRefresh": "2026-12-20T12:28:31.716Z",
+ "lastRefresh": "2026-12-20T12:58:32.138Z",
  "log": [
-  {
-   "at": "2026-12-19T12:10:34.287Z",
-   "summary": "1 updates: News: Anthropic to block Claude users from AI pretraining research while exempting its own labs"
-  },
   {
    "at": "2026-12-19T12:40:33.722Z",
    "summary": "1 updates: News: Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-20T12:28:31.716Z",
    "summary": "1 updates: News: OpenAI announces an AI model solved a Millennium Prize math problem"
+  },
+  {
+   "at": "2026-12-20T12:58:32.138Z",
+   "summary": "1 updates: News: AI researcher says machines can handle most abstract logical thinking"
   }
  ],
  "models": [
@@ -3357,6 +3357,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-20",
+   "title": "AI researcher says machines can handle most abstract logical thinking",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+   "summary": "Cambridge AI researcher Neil Lawrence noted that modern AI systems are now capable of handling nearly all types of abstract deductive and logical thinking. He emphasized that the remaining major challenges are improving social intelligence and applying AI effectively to real-world fields like healthcare and education.",
+   "tag": "Research",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-19",
    "title": "Meta releases Muse Glimmer 1.5 open model",
    "source": "The Decoder",
@@ -4843,16 +4853,6 @@
    "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The…",
    "tag": "Research",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-14",
-   "title": "MIXI uses Codex to test mobile games and build internal tools",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "summary": "Software teams at MIXI are utilizing Codex to test mobile games and prototype internal tools across departments, helping non-coders build simple projects.",
-   "tag": "Tools",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
