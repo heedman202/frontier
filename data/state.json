@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-20",
- "lastRefresh": "2026-12-20T15:58:59.069Z",
+ "lastRefresh": "2026-12-20T17:13:58.785Z",
  "log": [
-  {
-   "at": "2026-12-19T14:25:33.676Z",
-   "summary": "2 updates: News: Anthropic releases Rattle to verify code safety; New release: Rattle"
-  },
   {
    "at": "2026-12-19T14:40:33.605Z",
    "summary": "2 updates: News: Of course AI can’t make GTA VI; News: OpenAI launches Skydive to let ChatGPT control computers via live video"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-20T15:58:59.069Z",
    "summary": "1 updates: News: Tech companies are using terms of service to block independent AI tests"
+  },
+  {
+   "at": "2026-12-20T17:13:58.785Z",
+   "summary": "2 updates: News: a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld; News: Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense"
   }
  ],
  "models": [
@@ -3408,6 +3408,28 @@
    "impact": 1
   },
   {
+   "date": "2026-12-20",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "tag": "Science",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+   "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone.",
+   "tag": "Products",
+   "lab": "DeepSeek",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-19",
    "title": "Meta releases Muse Glimmer 1.5 open model",
    "source": "The Decoder",
@@ -4834,26 +4856,6 @@
    "summary": "The experimental Nanolize method rewrote nine open-source libraries from scratch, making them about 45% smaller on average while keeping them working the same way.",
    "tag": "Research",
    "lab": "NVIDIA",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Black Forest Labs buys mimic Robotics to bring image AI to factories",
-   "source": "The Neuron",
-   "url": "https://theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/",
-   "summary": "The company behind the FLUX image models plans to use visual AI to teach robots manufacturing tasks.",
-   "tag": "Robotics",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-14",
-   "title": "Preserving human understanding in the age of superintelligence",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "tag": "Research",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
