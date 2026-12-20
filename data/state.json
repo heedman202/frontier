@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-20",
- "lastRefresh": "2026-12-20T11:13:31.592Z",
+ "lastRefresh": "2026-12-20T11:28:31.702Z",
  "log": [
-  {
-   "at": "2026-12-19T11:09:15.934Z",
-   "summary": "2 updates: News: Meta releases Muse Glimmer 1.5 open model; New release: Muse Glimmer 1.5"
-  },
   {
    "at": "2026-12-19T11:55:33.580Z",
    "summary": "1 updates: Local model: Nemotron-Labs Cascade-3 30B (laptop32)"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-20T11:13:31.592Z",
    "summary": "1 updates: Price: Kimi K2.5 $0.6/$3 → $0.5/$2.5"
+  },
+  {
+   "at": "2026-12-20T11:28:31.702Z",
+   "summary": "1 updates: News: OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics"
   }
  ],
  "models": [
@@ -3335,6 +3335,16 @@
    "why": "This demonstrates that general-purpose AI agents can find critical security flaws in foundational software that standard automated tools miss."
   },
   {
+   "date": "2026-12-20",
+   "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+   "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof hasn't been…",
+   "tag": "Science",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
    "date": "2026-12-19",
    "title": "Meta releases Muse Glimmer 1.5 open model",
    "source": "The Decoder",
@@ -4840,16 +4850,6 @@
    "url": "https://openai.com/index/norad-tracks-santa-2026",
    "summary": "OpenAI partnered with NORAD to release interactive holiday activities in a Holiday Workshop, letting users dress up elves, design toys, and rewrite stories.",
    "tag": "Products",
-   "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-14",
-   "title": "CodeRabbit designer builds software to production using Codex",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "summary": "A designer at CodeRabbit used Codex to take software ideas from initial pull requests all the way to customer-facing animations.",
-   "tag": "Tools",
    "lab": "OpenAI",
    "impact": 1
   }
