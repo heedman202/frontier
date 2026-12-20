@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-20",
- "lastRefresh": "2026-12-20T09:56:47.285Z",
+ "lastRefresh": "2026-12-20T10:11:47.823Z",
  "log": [
-  {
-   "at": "2026-12-19T07:09:15.878Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-19T08:54:15.575Z",
    "summary": "1 updates: News: GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-20T09:56:47.285Z",
    "summary": "1 updates: Price: Amazon Ergo $0.78/$2.34 → $1/$3"
+  },
+  {
+   "at": "2026-12-20T10:11:47.823Z",
+   "summary": "1 updates: News: Simple AI agents outperform complex analysis tools at detecting software logic bugs"
   }
  ],
  "models": [
@@ -3324,6 +3324,17 @@
  ],
  "news": [
   {
+   "date": "2026-12-20",
+   "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+   "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra chip security…",
+   "tag": "Research",
+   "lab": "Anthropic",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-19",
    "title": "Meta releases Muse Glimmer 1.5 open model",
    "source": "The Decoder",
@@ -4840,16 +4851,6 @@
    "summary": "A designer at CodeRabbit used Codex to take software ideas from initial pull requests all the way to customer-facing animations.",
    "tag": "Tools",
    "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-14",
-   "title": "The free Gemini Agent begins rolling out in Gemini app today",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-   "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-   "tag": "Products",
-   "lab": "Google",
    "impact": 1
   }
  ],
