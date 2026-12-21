@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T20:46:00.787Z",
+ "lastRefresh": "2026-12-21T21:01:00.524Z",
  "log": [
-  {
-   "at": "2026-12-21T10:14:55.823Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
-  },
   {
    "at": "2026-12-21T11:00:12.051Z",
    "summary": "1 updates: News: Google employees acknowledge AI search tools bypass website links"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T20:46:00.787Z",
    "summary": "7 updates: News: Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines; News: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model; News: Robots build solar farms as US solar power growth faces labor shortage; News: OpenAI and Anthropic reportedly…"
+  },
+  {
+   "at": "2026-12-21T21:01:00.524Z",
+   "summary": "2 updates: News: OpenAI releases GPT-6.2 Cyber for cybersecurity and binary analysis; New release: GPT-6.2 Cyber"
   }
  ],
  "models": [
@@ -873,6 +873,14 @@
    "model": "Sonnet and Opus",
    "note": "Updated AI models with enhanced 3D capabilities.",
    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "open": false
+  },
+  {
+   "date": "2026-12-20",
+   "lab": "OpenAI",
+   "model": "GPT-6.2 Cyber",
+   "note": "A specialized cybersecurity model built for vulnerability research and binary reverse engineering.",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "open": false
   },
   {
@@ -3836,6 +3844,17 @@
   },
   {
    "date": "2026-12-20",
+   "title": "OpenAI releases GPT-6.2 Cyber for cybersecurity and binary analysis",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "summary": "OpenAI has introduced GPT-6.2 Cyber, a new model built for vulnerability research and binary reverse engineering, available through Daybreak Red.",
+   "tag": "Models",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It introduces a specialized AI model built specifically for advanced cybersecurity tasks and vulnerability research."
+  },
+  {
+   "date": "2026-12-20",
    "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
    "source": "The Decoder",
    "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
@@ -5038,16 +5057,6 @@
    "summary": "Across 18 tasks on four real robots, including a humanoid, it succeeded 67.8% of the time, up from 45.6% for GPT-6.2 Astra. Gemini 4 Neon scored 34.4% and Claude Fable 5.2 27.2%.",
    "tag": "Robotics",
    "lab": "OpenAI",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Gemini 4 agents helped improve AlphaFold and speed up science software",
-   "source": "AI Parabellum",
-   "url": "https://aiparabellum.com/google-gemini-4-antigravity-science-alphafold-simulations/",
-   "summary": "Google says its agents raised AlphaFold 3's accuracy on hard protein targets and sped up 9 of the 10 most-cited open-source simulation programs, cutting run times by up to 54%.",
-   "tag": "Science",
-   "lab": "Google",
    "impact": 2
   }
  ],
