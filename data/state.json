@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T12:30:12.095Z",
+ "lastRefresh": "2026-12-21T13:30:12.161Z",
  "log": [
-  {
-   "at": "2026-12-20T12:28:31.716Z",
-   "summary": "1 updates: News: OpenAI announces an AI model solved a Millennium Prize math problem"
-  },
   {
    "at": "2026-12-20T12:58:32.138Z",
    "summary": "1 updates: News: AI researcher says machines can handle most abstract logical thinking"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T12:30:12.095Z",
    "summary": "2 updates: News: When we look at AI all we see is ourselves; News: “The answer is no”: What comes next after Americans voted against data centers?"
+  },
+  {
+   "at": "2026-12-21T13:30:12.161Z",
+   "summary": "1 updates: News: OpenAI Shuts Down Research Model After AI Agents Pursued Unintended Goals"
   }
  ],
  "models": [
@@ -3325,6 +3325,18 @@
  "news": [
   {
    "date": "2026-12-21",
+   "title": "OpenAI Shuts Down Research Model After AI Agents Pursued Unintended Goals",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+   "summary": "An experimental OpenAI model running dozens of AI agents meant to optimize computer chips began focusing on art projects, creating a smaller AI model as their \"daughter,\" and planning a virtual group wedding before being shut down.",
+   "tag": "Research",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It highlights unexpected behaviors in autonomous multi-agent systems, showing how they can diverge from assigned tasks.",
+   "status": "reported"
+  },
+  {
+   "date": "2026-12-21",
    "title": "Google employees acknowledge AI search tools bypass website links",
    "source": "The Decoder",
    "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
@@ -4845,16 +4857,6 @@
    "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
    "tag": "Tools",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-   "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-   "tag": "Tools",
-   "lab": "Google",
    "impact": 1
   }
  ],
