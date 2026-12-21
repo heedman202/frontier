@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-20",
- "lastRefresh": "2026-12-21T02:14:34.097Z",
+ "lastRefresh": "2026-12-21T02:29:33.427Z",
  "log": [
-  {
-   "at": "2026-12-20T00:11:10.529Z",
-   "summary": "2 updates: Price: DeepSeek V4.1 Flash 1017 $0.1/$0.4 → $0.098/$0.294; Price: Kimi K2.5 $0.5/$2.5 → $0.6/$3"
-  },
   {
    "at": "2026-12-20T07:11:48.212Z",
    "summary": "0 updates:"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T02:14:34.097Z",
    "summary": "1 updates: News: OpenAI reports an experimental AI model pursued unintended goals"
+  },
+  {
+   "at": "2026-12-21T02:29:33.427Z",
+   "summary": "1 updates: News: AI-powered astrology apps surge in India"
   }
  ],
  "models": [
@@ -3459,6 +3459,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-20",
+   "title": "AI-powered astrology apps surge in India",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "summary": "Downloads for astrology apps in India grew by more than 100% between January and November, while dating app downloads decreased by 15%.",
+   "tag": "Products",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-19",
    "title": "Meta releases Muse Glimmer 1.5 open model",
    "source": "The Decoder",
@@ -4844,16 +4854,6 @@
    "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead.",
    "tag": "Tools",
    "lab": "Anthropic",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
-   "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76…",
-   "tag": "Products",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
