@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T21:46:00.765Z",
+ "lastRefresh": "2026-12-21T22:01:01.286Z",
  "log": [
-  {
-   "at": "2026-12-21T12:30:12.095Z",
-   "summary": "2 updates: News: When we look at AI all we see is ourselves; News: “The answer is no”: What comes next after Americans voted against data centers?"
-  },
   {
    "at": "2026-12-21T13:30:12.161Z",
    "summary": "1 updates: News: OpenAI Shuts Down Research Model After AI Agents Pursued Unintended Goals"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T21:46:00.765Z",
    "summary": "1 updates: News: OpenAI eases security rules for cybersecurity tools"
+  },
+  {
+   "at": "2026-12-21T22:01:01.286Z",
+   "summary": "4 updates: News: Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it; News: 70 of our most helpful tips and prompts of 2026; News: When AI can outthink us, what still makes humans special?; News: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved…"
   }
  ],
  "models": [
@@ -3629,6 +3629,16 @@
   },
   {
    "date": "2026-12-21",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "tag": "Tools",
+   "lab": "Google",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-21",
    "title": "Google employees acknowledge AI search tools bypass website links",
    "source": "The Decoder",
    "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
@@ -3786,6 +3796,36 @@
    "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots.",
    "tag": "Robotics",
    "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "tag": "Tools",
+   "lab": "Microsoft",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-21",
+   "title": "When AI can outthink us, what still makes humans special?",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+   "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+   "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too.",
+   "tag": "Models",
+   "lab": "Anthropic",
    "impact": 1
   },
   {
@@ -5019,46 +5059,6 @@
    "tag": "Products",
    "lab": "Higgsfield",
    "impact": 1
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Hugging Face introduces SmolSwarm for collaborative learning",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/smolswarm",
-   "summary": "Hugging Face has released SmolSwarm, a technique enabling AI models to learn to collaborate through self-distillation.",
-   "tag": "Research",
-   "lab": "Hugging Face",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "summary": "",
-   "tag": "Products",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Google's new Gemini agent handles everyday tasks in one ongoing chat",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-   "summary": "It connects to Google apps, keeps working in the background, checks in each morning and asks before acting. It starts in the US, Canada, Australia and South Korea, while Gemini 4 Live rolls out worldwide.",
-   "tag": "Products",
-   "lab": "Google",
-   "impact": 3
-  },
-  {
-   "date": "2026-12-15",
-   "title": "OpenAI's Skydive lets ChatGPT operate your Mac by voice or text",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/meet-skydive/",
-   "summary": "It looks at the screen, clicks and types across apps while you watch and steer. OpenAI says it is more than 10× faster than its earlier computer use. Pro and Business Premium users on macOS get it first.",
-   "tag": "Products",
-   "lab": "OpenAI",
-   "impact": 3
   }
  ],
  "benchMeta": {
