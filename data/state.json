@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T10:14:55.823Z",
+ "lastRefresh": "2026-12-21T11:00:12.051Z",
  "log": [
-  {
-   "at": "2026-12-20T11:13:31.592Z",
-   "summary": "1 updates: Price: Kimi K2.5 $0.6/$3 → $0.5/$2.5"
-  },
   {
    "at": "2026-12-20T11:28:31.702Z",
    "summary": "1 updates: News: OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T10:14:55.823Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
+  },
+  {
+   "at": "2026-12-21T11:00:12.051Z",
+   "summary": "1 updates: News: Google employees acknowledge AI search tools bypass website links"
   }
  ],
  "models": [
@@ -3324,6 +3324,17 @@
  ],
  "news": [
   {
+   "date": "2026-12-21",
+   "title": "Google employees acknowledge AI search tools bypass website links",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+   "summary": "Two Google Cloud employees stated in a deleted post that AI answer engines pull content directly from websites instead of linking to them.",
+   "tag": "Products",
+   "lab": "Google",
+   "impact": 1,
+   "status": "reported"
+  },
+  {
    "date": "2026-12-20",
    "title": "Simple AI agents beat traditional tools at finding software bugs",
    "source": "The Decoder",
@@ -4844,16 +4855,6 @@
    "summary": "Three open-source text-to-speech models ranging from 12 MB to 22 MB have been released under the Phonon project.",
    "tag": "Open models",
    "lab": "Hugging Face",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
-   "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead.",
-   "tag": "Tools",
-   "lab": "Anthropic",
    "impact": 1
   }
  ],
