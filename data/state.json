@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T17:30:40.364Z",
+ "lastRefresh": "2026-12-21T17:45:40.810Z",
  "log": [
-  {
-   "at": "2026-12-20T23:29:16.446Z",
-   "summary": "1 updates: News: ‘Dune’ director says ‘there’s no AI in the film’"
-  },
   {
    "at": "2026-12-21T00:14:16.788Z",
    "summary": "1 updates: Price: Kimi K2.5 $0.5/$2.5 → $0.6/$3"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T17:30:40.364Z",
    "summary": "3 updates: News: Earendil launches Pi Roam operating system; New release: Pi Roam; News: Controlling a simulated robot duck with natural language"
+  },
+  {
+   "at": "2026-12-21T17:45:40.810Z",
+   "summary": "1 updates: News: Proton launches privacy-focused AI translation tool"
   }
  ],
  "models": [
@@ -3432,6 +3432,16 @@
    "summary": "Researchers have demonstrated using natural language prompts to control a Microduck robot within Nvidia's Isaac Sim environment using a Jetson Orin Nano.",
    "tag": "Robotics",
    "lab": "Nvidia",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Proton launches privacy-focused AI translation tool",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "summary": "Proton has released an AI-powered translation service that supports 75 languages across text, images, and documents without saving user data or using it for training.",
+   "tag": "Products",
+   "lab": "Proton",
    "impact": 1
   },
   {
