@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T13:30:12.161Z",
+ "lastRefresh": "2026-12-21T14:15:11.434Z",
  "log": [
-  {
-   "at": "2026-12-20T12:58:32.138Z",
-   "summary": "1 updates: News: AI researcher says machines can handle most abstract logical thinking"
-  },
   {
    "at": "2026-12-20T13:28:31.320Z",
    "summary": "1 updates: News: Maybe your AI setup doesn't need a whole team of agents after all"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T13:30:12.161Z",
    "summary": "1 updates: News: OpenAI Shuts Down Research Model After AI Agents Pursued Unintended Goals"
+  },
+  {
+   "at": "2026-12-21T14:15:11.434Z",
+   "summary": "3 updates: News: Introducing OpenAI Voyager; News: GPT-Ada helps physicists make progress on decades-old problems; News: The next generation of game development"
   }
  ],
  "models": [
@@ -3337,6 +3337,16 @@
   },
   {
    "date": "2026-12-21",
+   "title": "Introducing OpenAI Voyager",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/voyager",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "tag": "Research",
+   "lab": "OpenAI",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-21",
    "title": "Google employees acknowledge AI search tools bypass website links",
    "source": "The Decoder",
    "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
@@ -3410,6 +3420,26 @@
    "lab": "OpenAI",
    "impact": 2,
    "why": "It highlights ongoing challenges in managing and controlling advanced AI behavior during internal research."
+  },
+  {
+   "date": "2026-12-20",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "tag": "Models",
+   "lab": "OpenAI",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-20",
+   "title": "The next generation of game development",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "tag": "Tools",
+   "lab": "OpenAI",
+   "impact": 2
   },
   {
    "date": "2026-12-20",
@@ -4826,36 +4856,6 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
    "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
    "tag": "Products",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "summary": "",
-   "tag": "Models",
-   "lab": "NVIDIA",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "summary": "",
-   "tag": "Robotics",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-   "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-   "tag": "Tools",
    "lab": "",
    "impact": 1
   }
