@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T15:00:11.755Z",
+ "lastRefresh": "2026-12-21T15:15:12.219Z",
  "log": [
-  {
-   "at": "2026-12-20T15:58:59.069Z",
-   "summary": "1 updates: News: Tech companies are using terms of service to block independent AI tests"
-  },
   {
    "at": "2026-12-20T17:13:58.785Z",
    "summary": "2 updates: News: a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld; News: Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense"
@@ -80,6 +76,10 @@
   },
   {
    "at": "2026-12-21T15:00:11.755Z",
+   "summary": "1 updates: News: AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out"
+  },
+  {
+   "at": "2026-12-21T15:15:12.219Z",
    "summary": "1 updates: News: AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out"
   }
  ],
@@ -3404,8 +3404,7 @@
    "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
    "tag": "Tools",
    "lab": "Amazon",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-20",
