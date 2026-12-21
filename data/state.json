@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T14:15:11.434Z",
+ "lastRefresh": "2026-12-21T14:30:11.661Z",
  "log": [
-  {
-   "at": "2026-12-20T13:28:31.320Z",
-   "summary": "1 updates: News: Maybe your AI setup doesn't need a whole team of agents after all"
-  },
   {
    "at": "2026-12-20T13:43:32.005Z",
    "summary": "1 updates: News: Meta turns your Muse AI chats into personalized Instagram and Facebook ads"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T14:15:11.434Z",
    "summary": "3 updates: News: Introducing OpenAI Voyager; News: GPT-Ada helps physicists make progress on decades-old problems; News: The next generation of game development"
+  },
+  {
+   "at": "2026-12-21T14:30:11.661Z",
+   "summary": "1 updates: News: Instinct AI agent gains official access to Amazon product listings"
   }
  ],
  "models": [
@@ -3377,6 +3377,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-21",
+   "title": "Instinct AI agent gains official access to Amazon product listings",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "summary": "Instinct is now the first third-party AI assistant with approved access to include Amazon listings in its product recommendations.",
+   "tag": "Products",
+   "lab": "Instinct",
+   "impact": 1
+  },
+  {
    "date": "2026-12-20",
    "title": "Simple AI agents beat traditional tools at finding software bugs",
    "source": "The Decoder",
@@ -4847,16 +4857,6 @@
    "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
    "tag": "Science",
    "lab": "Google",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "3 things we learned from 60 million AI interactions",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
-   "tag": "Products",
-   "lab": "",
    "impact": 1
   }
  ],
