@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T11:00:12.051Z",
+ "lastRefresh": "2026-12-21T12:30:12.095Z",
  "log": [
-  {
-   "at": "2026-12-20T11:28:31.702Z",
-   "summary": "1 updates: News: OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics"
-  },
   {
    "at": "2026-12-20T12:28:31.716Z",
    "summary": "1 updates: News: OpenAI announces an AI model solved a Millennium Prize math problem"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T11:00:12.051Z",
    "summary": "1 updates: News: Google employees acknowledge AI search tools bypass website links"
+  },
+  {
+   "at": "2026-12-21T12:30:12.095Z",
+   "summary": "2 updates: News: When we look at AI all we see is ourselves; News: “The answer is no”: What comes next after Americans voted against data centers?"
   }
  ],
  "models": [
@@ -3335,6 +3335,26 @@
    "status": "reported"
   },
   {
+   "date": "2026-12-21",
+   "title": "When we look at AI all we see is ourselves",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen…",
+   "tag": "Tools",
+   "lab": "NVIDIA",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-21",
+   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+   "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-20",
    "title": "Simple AI agents beat traditional tools at finding software bugs",
    "source": "The Decoder",
@@ -4835,26 +4855,6 @@
    "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
    "tag": "Tools",
    "lab": "Google",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Hugging Face releases new tabular foundation models",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "summary": "Hugging Face published research and models focused on building robust, domain-adapted foundation models for tabular data.",
-   "tag": "Research",
-   "lab": "Hugging Face",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Hugging Face open-sources smaller Phonon text-to-speech models",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/phonon-small",
-   "summary": "Three open-source text-to-speech models ranging from 12 MB to 22 MB have been released under the Phonon project.",
-   "tag": "Open models",
-   "lab": "Hugging Face",
    "impact": 1
   }
  ],
