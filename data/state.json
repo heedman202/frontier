@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T15:15:12.219Z",
+ "lastRefresh": "2026-12-21T17:00:39.992Z",
  "log": [
-  {
-   "at": "2026-12-20T17:13:58.785Z",
-   "summary": "2 updates: News: a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld; News: Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense"
-  },
   {
    "at": "2026-12-20T17:28:58.541Z",
    "summary": "0 updates:"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T15:15:12.219Z",
    "summary": "1 updates: News: AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out"
+  },
+  {
+   "at": "2026-12-21T17:00:39.992Z",
+   "summary": "2 updates: News: Earendil releases Pi Roam, an open-source agentic operating system; News: OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence."
   }
  ],
  "models": [
@@ -3407,6 +3407,28 @@
    "impact": 1
   },
   {
+   "date": "2026-12-21",
+   "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+   "tag": "Open models",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+   "tag": "Tools",
+   "lab": "OpenAI",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-20",
    "title": "Simple AI agents beat traditional tools at finding software bugs",
    "source": "The Decoder",
@@ -4837,26 +4859,6 @@
    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
    "tag": "Tools",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
-   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-   "tag": "Tools",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-   "tag": "Tools",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
