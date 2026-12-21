@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T18:30:40.975Z",
+ "lastRefresh": "2026-12-21T18:45:40.843Z",
  "log": [
-  {
-   "at": "2026-12-21T02:14:34.097Z",
-   "summary": "1 updates: News: OpenAI reports an experimental AI model pursued unintended goals"
-  },
   {
    "at": "2026-12-21T02:29:33.427Z",
    "summary": "1 updates: News: AI-powered astrology apps surge in India"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T18:30:40.975Z",
    "summary": "24 updates: New score: GPT-Ada 177.4; New score: Mistral 5 Nano Preview 157.2; New score: Muse Glimmer 1.5 156.3; New score: Muse Glimmer 1.5 INT4 154.7"
+  },
+  {
+   "at": "2026-12-21T18:45:40.843Z",
+   "summary": "1 updates: News: LFM3 drafter speeds up model performance on laptops and phones"
   }
  ],
  "models": [
@@ -519,6 +519,15 @@
    "lab": "OpenAI",
    "date": "2026-12-21",
    "eci": 177.4
+  },
+  {
+   "name": "Mistral 5 Nano Preview",
+   "lab": "Mistral",
+   "date": "2026-12-17",
+   "eci": 157.2,
+   "open": true,
+   "priceIn": 0.042,
+   "priceOut": 0.12
   }
  ],
  "benchmarks": {
@@ -1518,7 +1527,9 @@
    "lab": "Baichuan",
    "model": "Baichuan1-7B",
    "eci": 69.9,
-   "open": true
+   "open": true,
+   "lo": 52.9,
+   "hi": 83.7
   },
   {
    "date": "2023-06-07",
@@ -1695,7 +1706,9 @@
    "lab": "01.AI",
    "model": "Yi-34B",
    "eci": 110.3,
-   "open": true
+   "open": true,
+   "lo": 104.3,
+   "hi": 115.5
   },
   {
    "date": "2023-11-04",
@@ -1715,7 +1728,9 @@
    "date": "2023-11-21",
    "lab": "Anthropic",
    "model": "Claude 2.1",
-   "eci": 116.6
+   "eci": 116.6,
+   "lo": 111.6,
+   "hi": 121
   },
   {
    "date": "2023-11-22",
@@ -1763,7 +1778,9 @@
    "date": "2023-12-13",
    "lab": "Google",
    "model": "Gemini 1.0 Pro",
-   "eci": 114.6
+   "eci": 114.6,
+   "lo": 109.3,
+   "hi": 119.2
   },
   {
    "date": "2024-01-25",
@@ -2051,7 +2068,9 @@
    "lab": "Alibaba",
    "model": "Qwen2.5-7B",
    "eci": 116.4,
-   "open": true
+   "open": true,
+   "lo": 111.3,
+   "hi": 120.8
   },
   {
    "date": "2024-09-24",
@@ -2085,7 +2104,9 @@
    "lab": "Mistral",
    "model": "Mistral Large 2 (Nov 2024)",
    "eci": 127.8,
-   "open": true
+   "open": true,
+   "lo": 124.6,
+   "hi": 130.6
   },
   {
    "date": "2024-11-20",
@@ -2229,14 +2250,18 @@
    "lab": "Google",
    "model": "Gemma 3 12B",
    "eci": 120.6,
-   "open": true
+   "open": true,
+   "lo": 116.1,
+   "hi": 124.7
   },
   {
    "date": "2025-03-17",
    "lab": "Mistral",
    "model": "Mistral Small 3.1",
    "eci": 126.4,
-   "open": true
+   "open": true,
+   "lo": 123.1,
+   "hi": 129.5
   },
   {
    "date": "2025-03-24",
@@ -2653,7 +2678,9 @@
    "lab": "MiniMax",
    "model": "MiniMax-M2.5",
    "eci": 145.7,
-   "open": true
+   "open": true,
+   "lo": 143.6,
+   "hi": 147.7
   },
   {
    "date": "2026-02-13",
@@ -2668,7 +2695,9 @@
    "date": "2026-02-14",
    "lab": "ByteDance",
    "model": "Doubao-Seed-2.0 Pro",
-   "eci": 149.9
+   "eci": 149.9,
+   "lo": 146.7,
+   "hi": 153.5
   },
   {
    "date": "2026-02-16",
@@ -2872,7 +2901,9 @@
    "date": "2026-04-28",
    "lab": "ByteDance",
    "model": "Doubao Seed 2.0 Lite (Apr 2026)",
-   "eci": 149.2
+   "eci": 149.2,
+   "lo": 146,
+   "hi": 152.8
   },
   {
    "date": "2026-05-19",
@@ -3033,7 +3064,9 @@
    "date": "2026-07-27",
    "lab": "Alibaba",
    "model": "Qwen3.7 Flash",
-   "eci": 144.5
+   "eci": 144.5,
+   "lo": 142.1,
+   "hi": 146.7
   },
   {
    "date": "2026-07-31",
@@ -3427,27 +3460,35 @@
    "lab": "Mistral",
    "model": "Mistral 5 Nano Preview",
    "eci": 157.2,
-   "open": true
+   "open": true,
+   "lo": 154.7,
+   "hi": 159.9
   },
   {
    "date": "2026-12-18",
    "lab": "Meta",
    "model": "Muse Glimmer 1.5",
    "eci": 156.3,
-   "open": true
+   "open": true,
+   "lo": 154.1,
+   "hi": 158.7
   },
   {
    "date": "2026-12-18",
    "lab": "Meta",
    "model": "Muse Glimmer 1.5 INT4",
    "eci": 154.7,
-   "open": true
+   "open": true,
+   "lo": 152.6,
+   "hi": 157
   },
   {
    "date": "2026-12-21",
    "lab": "OpenAI",
    "model": "GPT-Ada",
-   "eci": 177.4
+   "eci": 177.4,
+   "lo": 172.7,
+   "hi": 182.8
   }
  ],
  "news": [
@@ -3495,6 +3536,17 @@
    "lab": "OpenAI",
    "impact": 2,
    "why": "It introduces a new specialized model capable of rapidly generating complete 3D environments and interactive game worlds."
+  },
+  {
+   "date": "2026-12-21",
+   "title": "LFM3 drafter speeds up model performance on laptops and phones",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "summary": "A new update for LFM3 drafters delivers up to 4.5 times faster execution speeds on laptops and mobile devices.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 2,
+   "why": "Improving execution speed on everyday devices makes advanced AI models more practical for daily use."
   },
   {
    "date": "2026-12-21",
@@ -4978,16 +5030,6 @@
    "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
    "tag": "Open models",
    "lab": "NVIDIA",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "A new kind of cyberattack is targeting coding agents",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-   "tag": "Tools",
-   "lab": "",
    "impact": 1
   }
  ],
