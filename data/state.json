@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T18:45:40.843Z",
+ "lastRefresh": "2026-12-21T19:15:40.745Z",
  "log": [
-  {
-   "at": "2026-12-21T02:29:33.427Z",
-   "summary": "1 updates: News: AI-powered astrology apps surge in India"
-  },
   {
    "at": "2026-12-21T04:14:33.748Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T18:45:40.843Z",
    "summary": "1 updates: News: LFM3 drafter speeds up model performance on laptops and phones"
+  },
+  {
+   "at": "2026-12-21T19:15:40.745Z",
+   "summary": "2 updates: News: Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6; New release: Claude Opus 5.6 / Sonnet 5.6"
   }
  ],
  "models": [
@@ -857,6 +857,14 @@
    "model": "GPT-Ada",
    "note": "An experimental AI model designed to speed up the development of playable 3D worlds.",
    "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+   "open": false
+  },
+  {
+   "date": "2026-12-21",
+   "lab": "Anthropic",
+   "model": "Claude Opus 5.6 / Sonnet 5.6",
+   "note": "Anthropic's new models designed for everyday coding and professional work.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
    "open": false
   },
   {
@@ -3550,6 +3558,17 @@
   },
   {
    "date": "2026-12-21",
+   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "summary": "Anthropic has introduced Claude Opus 5.6 and Claude Sonnet 5.6, describing them as smarter models for everyday coding and professional tasks.",
+   "tag": "Models",
+   "lab": "Anthropic",
+   "impact": 2,
+   "why": "Anthropic introduced new flagship models for professional work and coding."
+  },
+  {
+   "date": "2026-12-21",
    "title": "Google employees acknowledge AI search tools bypass website links",
    "source": "The Decoder",
    "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
@@ -5020,16 +5039,6 @@
    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
    "tag": "Tools",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-   "tag": "Open models",
-   "lab": "NVIDIA",
    "impact": 1
   }
  ],
