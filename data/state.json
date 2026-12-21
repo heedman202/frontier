@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T20:00:41.298Z",
+ "lastRefresh": "2026-12-21T20:46:00.787Z",
  "log": [
-  {
-   "at": "2026-12-21T07:14:55.850Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-21T10:14:55.823Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T20:00:41.298Z",
    "summary": "1 updates: News: Anthropic releases hundreds of AI-generated scientific conjectures"
+  },
+  {
+   "at": "2026-12-21T20:46:00.787Z",
+   "summary": "7 updates: News: Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines; News: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model; News: Robots build solar farms as US solar power growth faces labor shortage; News: OpenAI and Anthropic reportedly…"
   }
  ],
  "models": [
@@ -3700,6 +3700,76 @@
    "impact": 1
   },
   {
+   "date": "2026-12-21",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "tag": "Tools",
+   "lab": "Google",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-21",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "tag": "Models",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Robots build solar farms as US solar power growth faces labor shortage",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+   "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+   "tag": "Robotics",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-21",
+   "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+   "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI.",
+   "tag": "Products",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-21",
+   "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+   "summary": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users.",
+   "tag": "Science",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-21",
+   "title": "New York requires AI developers to disclose what data they train their models on",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+   "summary": "New York Gov. Kathy Hochul signed two AI bills into law.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-21",
+   "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+   "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots.",
+   "tag": "Robotics",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
    "date": "2026-12-20",
    "title": "Simple AI agents beat traditional tools at finding software bugs",
    "source": "The Decoder",
@@ -4979,78 +5049,6 @@
    "tag": "Science",
    "lab": "Google",
    "impact": 2
-  },
-  {
-   "date": "2026-12-15",
-   "title": "OpenAI tests GPT-6 Cyber on NGINX HTTP/2 vulnerabilities",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to evaluate security flaws in an NGINX HTTP/2 vulnerability.",
-   "tag": "Research",
-   "lab": "OpenAI",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Diffusers.js brings local browser-based generation to Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/diffusersjs",
-   "summary": "Hugging Face introduced Diffusers.js, enabling local image, video, and music generation directly within web browsers.",
-   "tag": "Tools",
-   "lab": "Hugging Face",
-   "impact": 2,
-   "why": "It makes generative AI tools more accessible by running client-side without requiring cloud infrastructure."
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Google DeepMind announces Lyria 4 music generation model",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "summary": "Google DeepMind has announced Lyria 4, a new music generation model designed to evolve music creation into a co-production process between humans and AI.",
-   "tag": "Models",
-   "lab": "Google",
-   "impact": 2,
-   "why": "It introduces a new capability for collaborative AI music production."
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "summary": "",
-   "tag": "Models",
-   "lab": "Google",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "summary": "",
-   "tag": "Science",
-   "lab": "Google",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Gemini’s computer use is now free on Mac",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-   "tag": "Products",
-   "lab": "Google",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.",
-   "tag": "Tools",
-   "lab": "Google",
-   "impact": 1
   }
  ],
  "benchMeta": {
