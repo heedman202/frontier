@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-20",
- "lastRefresh": "2026-12-20T23:29:16.446Z",
+ "lastRefresh": "2026-12-21T00:14:16.788Z",
  "log": [
-  {
-   "at": "2026-12-19T18:55:54.346Z",
-   "summary": "1 updates: News: OpenAI AI agents make significantly more research decisions independently"
-  },
   {
    "at": "2026-12-19T20:10:54.804Z",
    "summary": "1 updates: News: Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-20T23:29:16.446Z",
    "summary": "1 updates: News: ‘Dune’ director says ‘there’s no AI in the film’"
+  },
+  {
+   "at": "2026-12-21T00:14:16.788Z",
+   "summary": "1 updates: Price: Kimi K2.5 $0.5/$2.5 → $0.6/$3"
   }
  ],
  "models": [
@@ -445,8 +445,8 @@
    "date": "2026-01-27",
    "eci": 148.8,
    "open": true,
-   "priceIn": 0.5,
-   "priceOut": 2.5
+   "priceIn": 0.6,
+   "priceOut": 3
   },
   {
    "name": "Inkling 2 Small",
