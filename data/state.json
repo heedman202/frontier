@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T19:15:40.745Z",
+ "lastRefresh": "2026-12-21T19:30:41.155Z",
  "log": [
-  {
-   "at": "2026-12-21T04:14:33.748Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
-  },
   {
    "at": "2026-12-21T06:14:55.560Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T19:15:40.745Z",
    "summary": "2 updates: News: Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6; New release: Claude Opus 5.6 / Sonnet 5.6"
+  },
+  {
+   "at": "2026-12-21T19:30:41.155Z",
+   "summary": "3 updates: News: Anthropic releases updated Sonnet and Opus models with enhanced 3D capabilities; New release: Sonnet and Opus; News: OpenAI's GPT-Ada solves a long-standing research problem and builds a poker bot"
   }
  ],
  "models": [
@@ -865,6 +865,14 @@
    "model": "Claude Opus 5.6 / Sonnet 5.6",
    "note": "Anthropic's new models designed for everyday coding and professional work.",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "open": false
+  },
+  {
+   "date": "2026-12-21",
+   "lab": "Anthropic",
+   "model": "Sonnet and Opus",
+   "note": "Updated AI models with enhanced 3D capabilities.",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
    "open": false
   },
   {
@@ -3569,6 +3577,28 @@
   },
   {
    "date": "2026-12-21",
+   "title": "Anthropic releases updated Sonnet and Opus models with enhanced 3D capabilities",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "summary": "Anthropic has released new versions of its Sonnet and Opus AI models that feature improved 3D skill sets, while keeping pricing the same.",
+   "tag": "Models",
+   "lab": "Anthropic",
+   "impact": 2,
+   "why": "It introduces upgraded versions of major AI models with expanded capabilities for working with 3D environments."
+  },
+  {
+   "date": "2026-12-21",
+   "title": "OpenAI's GPT-Ada solves a long-standing research problem and builds a poker bot",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+   "summary": "OpenAI researcher Noam Brown revealed that the unreleased GPT-Ada model independently built a top-tier heads-up no-limit Texas Hold'em poker bot in 48 hours and solved a complex optimization problem that previously stumped him for years.",
+   "tag": "Science",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It demonstrates an AI model successfully solving a complex multi-year human research problem and independently building advanced game-playing software."
+  },
+  {
+   "date": "2026-12-21",
    "title": "Google employees acknowledge AI search tools bypass website links",
    "source": "The Decoder",
    "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
@@ -5018,26 +5048,6 @@
    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
    "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety…",
    "tag": "Research",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "AI taught robots to think. Now they need to learn to move.",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-   "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.",
-   "tag": "Robotics",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-   "tag": "Tools",
    "lab": "",
    "impact": 1
   }
