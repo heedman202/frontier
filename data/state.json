@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T17:00:39.992Z",
+ "lastRefresh": "2026-12-21T17:15:39.917Z",
  "log": [
-  {
-   "at": "2026-12-20T17:28:58.541Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-20T17:43:58.450Z",
    "summary": "3 updates: News: Timothée Chalamet closes SNL with a plea for AI guardrails; News: a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld; News: Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T17:00:39.992Z",
    "summary": "2 updates: News: Earendil releases Pi Roam, an open-source agentic operating system; News: OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence."
+  },
+  {
+   "at": "2026-12-21T17:15:39.917Z",
+   "summary": "4 updates: News: Earendil releases Pi Roam, an open-source agentic operating system; News: OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.; News: From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano; News: OpenAI unveils…"
   }
  ],
  "models": [
@@ -3429,6 +3429,28 @@
    "rough": true
   },
   {
+   "date": "2026-12-21",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "summary": "",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-21",
+   "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+   "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access through OpenAI Voyager, a new early…",
+   "tag": "Models",
+   "lab": "OpenAI",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-20",
    "title": "Simple AI agents beat traditional tools at finding software bugs",
    "source": "The Decoder",
@@ -4838,26 +4860,6 @@
    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
    "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
    "tag": "Robotics",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "AI agents are running into a busywork problem",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-   "tag": "Tools",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "The judgement bubble",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "tag": "Tools",
    "lab": "",
    "impact": 1
   }
