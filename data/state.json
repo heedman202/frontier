@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T21:01:00.524Z",
+ "lastRefresh": "2026-12-21T21:46:00.765Z",
  "log": [
-  {
-   "at": "2026-12-21T11:00:12.051Z",
-   "summary": "1 updates: News: Google employees acknowledge AI search tools bypass website links"
-  },
   {
    "at": "2026-12-21T12:30:12.095Z",
    "summary": "2 updates: News: When we look at AI all we see is ourselves; News: “The answer is no”: What comes next after Americans voted against data centers?"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T21:01:00.524Z",
    "summary": "2 updates: News: OpenAI releases GPT-6.2 Cyber for cybersecurity and binary analysis; New release: GPT-6.2 Cyber"
+  },
+  {
+   "at": "2026-12-21T21:46:00.765Z",
+   "summary": "1 updates: News: OpenAI eases security rules for cybersecurity tools"
   }
  ],
  "models": [
@@ -3618,6 +3618,17 @@
   },
   {
    "date": "2026-12-21",
+   "title": "OpenAI eases security rules for cybersecurity tools",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "summary": "OpenAI has loosened restrictions on its models to help cybersecurity professionals patch system vulnerabilities faster.",
+   "tag": "Tools",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It allows developers and security experts to use AI more effectively for defensive software patching."
+  },
+  {
+   "date": "2026-12-21",
    "title": "Google employees acknowledge AI search tools bypass website links",
    "source": "The Decoder",
    "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
@@ -5048,16 +5059,6 @@
    "tag": "Products",
    "lab": "OpenAI",
    "impact": 3
-  },
-  {
-   "date": "2026-12-15",
-   "title": "GPT-6.3 Astra pulls ahead in the first real-robot tests",
-   "source": "Humanoids Daily",
-   "url": "https://www.humanoidsdaily.com/news/gpt-6-3-astra-robotics-currentdojo-humanoid-dexterous-hands",
-   "summary": "Across 18 tasks on four real robots, including a humanoid, it succeeded 67.8% of the time, up from 45.6% for GPT-6.2 Astra. Gemini 4 Neon scored 34.4% and Claude Fable 5.2 27.2%.",
-   "tag": "Robotics",
-   "lab": "OpenAI",
-   "impact": 2
   }
  ],
  "benchMeta": {
