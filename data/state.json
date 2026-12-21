@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T07:14:55.850Z",
+ "lastRefresh": "2026-12-21T10:14:55.823Z",
  "log": [
-  {
-   "at": "2026-12-20T10:26:47.812Z",
-   "summary": "1 updates: News: Simple AI agents beat traditional tools at finding software bugs"
-  },
   {
    "at": "2026-12-20T11:13:31.592Z",
    "summary": "1 updates: Price: Kimi K2.5 $0.6/$3 → $0.5/$2.5"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T07:14:55.850Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-21T10:14:55.823Z",
+   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
   }
  ],
  "models": [
@@ -296,8 +296,8 @@
    "date": "2026-08-13",
    "eci": 155.9,
    "open": true,
-   "priceIn": 1.32,
-   "priceOut": 3.96
+   "priceIn": 0.66,
+   "priceOut": 1.98
   },
   {
    "name": "DeepSeek V4.1 Flash",
