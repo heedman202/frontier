@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T14:45:12.126Z",
+ "lastRefresh": "2026-12-21T15:00:11.755Z",
  "log": [
-  {
-   "at": "2026-12-20T14:13:31.649Z",
-   "summary": "1 updates: News: OpenAI models write optimized chip code without prior training"
-  },
   {
    "at": "2026-12-20T15:58:59.069Z",
    "summary": "1 updates: News: Tech companies are using terms of service to block independent AI tests"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T14:45:12.126Z",
    "summary": "1 updates: News: OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots"
+  },
+  {
+   "at": "2026-12-21T15:00:11.755Z",
+   "summary": "1 updates: News: AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out"
   }
  ],
  "models": [
@@ -3397,6 +3397,17 @@
    "impact": 1
   },
   {
+   "date": "2026-12-21",
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+   "tag": "Tools",
+   "lab": "Amazon",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-20",
    "title": "Simple AI agents beat traditional tools at finding software bugs",
    "source": "The Decoder",
@@ -4847,16 +4858,6 @@
    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
    "tag": "Tools",
    "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-15",
-   "title": "A more helpful creative agent in Google Flow",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-   "tag": "Tools",
-   "lab": "Google",
    "impact": 1
   }
  ],
