@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-22T12:47:21.048Z",
+ "lastRefresh": "2026-12-22T14:17:20.898Z",
  "log": [
-  {
-   "at": "2026-12-21T19:30:41.155Z",
-   "summary": "3 updates: News: Anthropic releases updated Sonnet and Opus models with enhanced 3D capabilities; New release: Sonnet and Opus; News: OpenAI's GPT-Ada solves a long-standing research problem and builds a poker bot"
-  },
   {
    "at": "2026-12-21T20:00:41.298Z",
    "summary": "1 updates: News: Anthropic releases hundreds of AI-generated scientific conjectures"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T12:47:21.048Z",
    "summary": "1 updates: News: Anthropic shares prompting guidelines for Claude Opus 5.6"
+  },
+  {
+   "at": "2026-12-22T14:17:20.898Z",
+   "summary": "4 updates: News: Google admits AI search is making ‘far fewer people’ visit websites; News: Bringing real-time security oversight to AI agents; News: Amazon opens its product catalog to AI assistant Instinct; News: Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more…"
   }
  ],
  "models": [
@@ -3518,6 +3518,17 @@
  "news": [
   {
    "date": "2026-12-22",
+   "title": "Bringing real-time security oversight to AI agents",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "tag": "Tools",
+   "lab": "Google",
+   "impact": 2,
+   "rough": true
+  },
+  {
+   "date": "2026-12-22",
    "title": "Meta introduces Muse Network for agent-to-agent communication",
    "source": "The Decoder",
    "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
@@ -3575,6 +3586,39 @@
    "tag": "Tools",
    "lab": "Anthropic",
    "impact": 1
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and…",
+   "tag": "Products",
+   "lab": "Google",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Amazon opens its product catalog to AI assistant Instinct",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+   "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads.",
+   "tag": "Tools",
+   "lab": "Amazon",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+   "summary": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage.",
+   "tag": "Models",
+   "lab": "Moonshot",
+   "impact": 1,
+   "rough": true
   },
   {
    "date": "2026-12-21",
@@ -5019,46 +5063,6 @@
    "summary": "Midcentury's RoboDeploy-0 put 20 models through industrial tasks on real robots. GPT-6.2 Astra did best; 11 of 12 robot-specific models finished nothing, and no model passed every task type.",
    "tag": "Robotics",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Hugging Face releases tokenizers v1.0.0",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/tokenizers-v1-release",
-   "summary": "Hugging Face has released version 1.0.0 of its tokenizers library, focusing on speed and correctness.",
-   "tag": "Tools",
-   "lab": "Hugging Face",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-   "tag": "Models",
-   "lab": "Google",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-16",
-   "title": "You can talk to Muse on Meta’s AI smart glasses now",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
-   "tag": "Products",
-   "lab": "Meta",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-16",
-   "title": "OpenAI thinks AI agents need to get simpler",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks.…",
-   "tag": "Tools",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
