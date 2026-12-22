@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-22T19:17:52.004Z",
+ "lastRefresh": "2026-12-22T19:32:51.910Z",
  "log": [
-  {
-   "at": "2026-12-22T00:16:00.796Z",
-   "summary": "1 updates: Price: GLM-5.3-Flash $0.042/$0.184 → $0.11/$0.6"
-  },
   {
    "at": "2026-12-22T01:16:32.143Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T19:17:52.004Z",
    "summary": "2 updates: News: OpenAI introduces GPT-6.3 Astra for financial services; News: OpenAI's new cyber model automatically cracks router firmware"
+  },
+  {
+   "at": "2026-12-22T19:32:51.910Z",
+   "summary": "1 updates: News: Anthropic says AI agents now handle roughly half of its AI research work"
   }
  ],
  "models": [
@@ -3677,6 +3677,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-22",
+   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+   "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold.",
+   "tag": "Research",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-21",
    "title": "OpenAI Shuts Down Research Model After AI Agents Pursued Unintended Goals",
    "source": "The Decoder",
@@ -5055,16 +5065,6 @@
    "summary": "Lyria 4 allows users to edit individual song sections, lyrics, and stems using text prompts, and accepts user recordings like guitar riffs as a starting point.",
    "tag": "Models",
    "lab": "Google",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Cloudflare report shows automated bots outnumber humans online",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "summary": "Data from Cloudflare's annual review indicates that automated internet traffic and bots now outnumber human users for the first time.",
-   "tag": "Research",
-   "lab": "",
    "impact": 2
   }
  ],
