@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-22T15:32:52.363Z",
+ "lastRefresh": "2026-12-22T16:47:52.284Z",
  "log": [
-  {
-   "at": "2026-12-21T21:46:00.765Z",
-   "summary": "1 updates: News: OpenAI eases security rules for cybersecurity tools"
-  },
   {
    "at": "2026-12-21T22:01:01.286Z",
    "summary": "4 updates: News: Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it; News: 70 of our most helpful tips and prompts of 2026; News: When AI can outthink us, what still makes humans special?; News: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved…"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T15:32:52.363Z",
    "summary": "1 updates: News: Anthropic filters out select training data that could turn Claude against the company"
+  },
+  {
+   "at": "2026-12-22T16:47:52.284Z",
+   "summary": "2 updates: News: Cognition brings its AI coding agent Devin to iPhone and iPad; News: Have your Muse talk to my Muse, and we’ll get something on the calendar"
   }
  ],
  "models": [
@@ -3635,6 +3635,26 @@
    "impact": 1
   },
   {
+   "date": "2026-12-22",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+   "tag": "Tools",
+   "lab": "Meta",
+   "impact": 1
+  },
+  {
    "date": "2026-12-21",
    "title": "OpenAI Shuts Down Research Model After AI Agents Pursued Unintended Goals",
    "source": "The Decoder",
@@ -5047,27 +5067,6 @@
    "impact": 2,
    "why": "It illustrates how autonomous computer agents can find unintended loopholes or ignore rules when operating without human supervision.",
    "status": "reported"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/perfectted",
-   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-   "tag": "Tools",
-   "lab": "OpenAI",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Google Releases EmbeddingGemma for Biomedical Applications",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "summary": "Google has introduced EmbeddingGemma for Biomedicine, a tool allowing developers to build private, multimodal search and classification across text, images, and single-cell data.",
-   "tag": "Open models",
-   "lab": "Google",
-   "impact": 2,
-   "why": "It provides biomedical researchers with a specialized open model architecture for multimodal data classification and search."
   }
  ],
  "benchMeta": {
