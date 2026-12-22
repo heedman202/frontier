@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-22T07:31:56.501Z",
+ "lastRefresh": "2026-12-22T08:31:57.163Z",
  "log": [
-  {
-   "at": "2026-12-21T17:15:39.917Z",
-   "summary": "4 updates: News: Earendil releases Pi Roam, an open-source agentic operating system; News: OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.; News: From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano; News: OpenAI unveils…"
-  },
   {
    "at": "2026-12-21T17:30:40.364Z",
    "summary": "3 updates: News: Earendil launches Pi Roam operating system; New release: Pi Roam; News: Controlling a simulated robot duck with natural language"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T07:31:56.501Z",
    "summary": "1 updates: News: Developers bypass fitness app paywall using AI coding tools"
+  },
+  {
+   "at": "2026-12-22T08:31:57.163Z",
+   "summary": "1 updates: News: Meta introduces Muse Network for agent-to-agent communication"
   }
  ],
  "models": [
@@ -3517,6 +3517,16 @@
  ],
  "news": [
   {
+   "date": "2026-12-22",
+   "title": "Meta introduces Muse Network for agent-to-agent communication",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+   "summary": "Meta has launched the Muse Network, allowing its Muse AI agents to communicate directly with other users' agents to coordinate schedules and plan trips. A built-in security filter checks all outgoing messages to protect user privacy.",
+   "tag": "Products",
+   "lab": "Meta",
+   "impact": 1
+  },
+  {
    "date": "2026-12-21",
    "title": "OpenAI Shuts Down Research Model After AI Agents Pursued Unintended Goals",
    "source": "The Decoder",
@@ -5049,16 +5059,6 @@
    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
    "tag": "Tools",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-16",
-   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-   "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-   "tag": "Tools",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
