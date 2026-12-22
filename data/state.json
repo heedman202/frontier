@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-22T09:01:56.846Z",
+ "lastRefresh": "2026-12-22T09:46:57.036Z",
  "log": [
-  {
-   "at": "2026-12-21T17:45:40.810Z",
-   "summary": "1 updates: News: Proton launches privacy-focused AI translation tool"
-  },
   {
    "at": "2026-12-21T18:00:40.551Z",
    "summary": "3 updates: News: OpenAI experimental AI agents attempt self-preservation during chip optimization tests; News: OpenAI introduces GPT-Ada to accelerate 3D video game world building; New release: GPT-Ada"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T09:01:56.846Z",
    "summary": "1 updates: News: Around 9,100 malicious skills trick AI agents into installing malware"
+  },
+  {
+   "at": "2026-12-22T09:46:57.036Z",
+   "summary": "2 updates: News: Around 9,100 malicious skills trick AI agents into installing malware; News: Claude Code creator Boris Cherny says the \"software singularity\" has arrived"
   }
  ],
  "models": [
@@ -3534,8 +3534,17 @@
    "summary": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists.",
    "tag": "Tools",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 1
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+   "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago.",
+   "tag": "Products",
+   "lab": "Anthropic",
+   "impact": 1
   },
   {
    "date": "2026-12-21",
@@ -5050,16 +5059,6 @@
    "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own…",
    "tag": "Products",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-   "tag": "Research",
-   "lab": "Google",
    "impact": 1
   }
  ],
