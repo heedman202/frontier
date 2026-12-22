@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-22T00:16:00.796Z",
+ "lastRefresh": "2026-12-22T01:16:32.143Z",
  "log": [
-  {
-   "at": "2026-12-21T14:15:11.434Z",
-   "summary": "3 updates: News: Introducing OpenAI Voyager; News: GPT-Ada helps physicists make progress on decades-old problems; News: The next generation of game development"
-  },
   {
    "at": "2026-12-21T14:30:11.661Z",
    "summary": "1 updates: News: Instinct AI agent gains official access to Amazon product listings"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T00:16:00.796Z",
    "summary": "1 updates: Price: GLM-5.3-Flash $0.042/$0.184 → $0.11/$0.6"
+  },
+  {
+   "at": "2026-12-22T01:16:32.143Z",
+   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
   }
  ],
  "models": [
@@ -296,8 +296,8 @@
    "date": "2026-08-13",
    "eci": 155.7,
    "open": true,
-   "priceIn": 0.66,
-   "priceOut": 1.98
+   "priceIn": 1.32,
+   "priceOut": 3.96
   },
   {
    "name": "DeepSeek V4.1 Flash",
