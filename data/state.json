@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-22T07:01:57.205Z",
+ "lastRefresh": "2026-12-22T07:31:56.501Z",
  "log": [
-  {
-   "at": "2026-12-21T17:00:39.992Z",
-   "summary": "2 updates: News: Earendil releases Pi Roam, an open-source agentic operating system; News: OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence."
-  },
   {
    "at": "2026-12-21T17:15:39.917Z",
    "summary": "4 updates: News: Earendil releases Pi Roam, an open-source agentic operating system; News: OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.; News: From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano; News: OpenAI unveils…"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T07:01:57.205Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-22T07:31:56.501Z",
+   "summary": "1 updates: News: Developers bypass fitness app paywall using AI coding tools"
   }
  ],
  "models": [
@@ -3829,6 +3829,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-21",
+   "title": "Developers bypass fitness app paywall using AI coding tools",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+   "summary": "Developers are turning free data export into shareable cards.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-20",
    "title": "Simple AI agents beat traditional tools at finding software bugs",
    "source": "The Decoder",
@@ -5047,16 +5057,6 @@
    "source": "Ars Technica",
    "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
    "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-   "tag": "Tools",
-   "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Brex tests OpenAI Daybreak for application security reviews",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "summary": "Financial services company Brex is testing OpenAI's Daybreak to help security engineers prioritize and review application security alerts.",
    "tag": "Tools",
    "lab": "OpenAI",
    "impact": 1
