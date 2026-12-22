@@ -1,11 +1,7 @@
 {
- "asOf": "2026-12-21",
- "lastRefresh": "2026-12-22T06:16:56.248Z",
+ "asOf": "2026-12-22",
+ "lastRefresh": "2026-12-22T07:01:57.205Z",
  "log": [
-  {
-   "at": "2026-12-21T15:15:12.219Z",
-   "summary": "1 updates: News: AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out"
-  },
   {
    "at": "2026-12-21T17:00:39.992Z",
    "summary": "2 updates: News: Earendil releases Pi Roam, an open-source agentic operating system; News: OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence."
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T06:16:56.248Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
+  },
+  {
+   "at": "2026-12-22T07:01:57.205Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -5066,27 +5066,27 @@
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   }
  },
  "metr": [
