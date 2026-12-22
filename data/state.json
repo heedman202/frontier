@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-22T14:47:21.101Z",
+ "lastRefresh": "2026-12-22T15:32:52.363Z",
  "log": [
-  {
-   "at": "2026-12-21T21:01:00.524Z",
-   "summary": "2 updates: News: OpenAI releases GPT-6.2 Cyber for cybersecurity and binary analysis; New release: GPT-6.2 Cyber"
-  },
   {
    "at": "2026-12-21T21:46:00.765Z",
    "summary": "1 updates: News: OpenAI eases security rules for cybersecurity tools"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T14:47:21.101Z",
    "summary": "3 updates: News: Google admits AI search is making ‘far fewer people’ visit websites; News: Amazon opens its product catalog to AI assistant Instinct; News: Opening an OpenAI Office in Canada"
+  },
+  {
+   "at": "2026-12-22T15:32:52.363Z",
+   "summary": "1 updates: News: Anthropic filters out select training data that could turn Claude against the company"
   }
  ],
  "models": [
@@ -3625,6 +3625,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-22",
+   "title": "Anthropic filters out select training data that could turn Claude against the company",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+   "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate…",
+   "tag": "Research",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-21",
    "title": "OpenAI Shuts Down Research Model After AI Agents Pursued Unintended Goals",
    "source": "The Decoder",
@@ -5058,16 +5068,6 @@
    "lab": "Google",
    "impact": 2,
    "why": "It provides biomedical researchers with a specialized open model architecture for multimodal data classification and search."
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-   "tag": "Products",
-   "lab": "Meta",
-   "impact": 1
   }
  ],
  "benchMeta": {
