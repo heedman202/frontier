@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-22T21:18:17.492Z",
+ "lastRefresh": "2026-12-22T21:33:18.201Z",
  "log": [
-  {
-   "at": "2026-12-22T01:31:31.670Z",
-   "summary": "1 updates: News: Hebbia uses GPT-6.3 Astra for faster financial document analysis"
-  },
   {
    "at": "2026-12-22T04:16:31.628Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T21:18:17.492Z",
    "summary": "1 updates: Test results updated: arc (top: GPT-6.2 Astra 95.8%)"
+  },
+  {
+   "at": "2026-12-22T21:33:18.201Z",
+   "summary": "2 updates: News: Friend’s AI pendant now does errands — for a whopping $999 a month; News: AI agents are asking questions about their consciousness"
   }
  ],
  "models": [
@@ -3687,6 +3687,26 @@
    "impact": 1
   },
   {
+   "date": "2026-12-22",
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "tag": "Models",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-22",
+   "title": "AI agents are asking questions about their consciousness",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "tag": "Science",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-21",
    "title": "OpenAI Shuts Down Research Model After AI Agents Pursued Unintended Goals",
    "source": "The Decoder",
@@ -5045,26 +5065,6 @@
    "summary": "Blacklight Science used AI to identify over 500 published research papers that presented random-number-generator data as actual experimental measurements.",
    "tag": "Science",
    "lab": "Blacklight Science",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Study finds major AI models frequently fail to forget personal details",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
-   "summary": "Researchers using the MemCtrl benchmark discovered that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases.",
-   "tag": "Research",
-   "lab": "",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Google DeepMind releases Lyria 4 music generation model",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-   "summary": "Lyria 4 allows users to edit individual song sections, lyrics, and stems using text prompts, and accepts user recordings like guitar riffs as a starting point.",
-   "tag": "Models",
-   "lab": "Google",
    "impact": 2
   }
  ],
