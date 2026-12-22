@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-22T14:32:20.622Z",
+ "lastRefresh": "2026-12-22T14:47:21.101Z",
  "log": [
-  {
-   "at": "2026-12-21T20:46:00.787Z",
-   "summary": "7 updates: News: Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines; News: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model; News: Robots build solar farms as US solar power growth faces labor shortage; News: OpenAI and Anthropic reportedly…"
-  },
   {
    "at": "2026-12-21T21:01:00.524Z",
    "summary": "2 updates: News: OpenAI releases GPT-6.2 Cyber for cybersecurity and binary analysis; New release: GPT-6.2 Cyber"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T14:32:20.622Z",
    "summary": "3 updates: News: Google DeepMind previews security oversight agent; News: Moonshot releases Kimi K3.2 Flash AI model; New release: Kimi K3.2 Flash"
+  },
+  {
+   "at": "2026-12-22T14:47:21.101Z",
+   "summary": "3 updates: News: Google admits AI search is making ‘far fewer people’ visit websites; News: Amazon opens its product catalog to AI assistant Instinct; News: Opening an OpenAI Office in Canada"
   }
  ],
  "models": [
@@ -3605,6 +3605,26 @@
    "impact": 1
   },
   {
+   "date": "2026-12-22",
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and…",
+   "tag": "Products",
+   "lab": "Google",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Amazon opens its product catalog to AI assistant Instinct",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+   "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads.",
+   "tag": "Tools",
+   "lab": "Amazon",
+   "impact": 1
+  },
+  {
    "date": "2026-12-21",
    "title": "OpenAI Shuts Down Research Model After AI Agents Pursued Unintended Goals",
    "source": "The Decoder",
@@ -3723,6 +3743,16 @@
    "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
    "tag": "Tools",
    "lab": "Google",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Opening an OpenAI Office in Canada",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "tag": "Tools",
+   "lab": "OpenAI",
    "impact": 2
   },
   {
@@ -5037,16 +5067,6 @@
    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
    "tag": "Products",
    "lab": "Meta",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-16",
-   "title": "The best AI finished only 48% of tasks in a new factory-robot test",
-   "source": "Koodla",
-   "url": "https://koodla.co/en/feed/robodeploy-0-robot-ai-benchmark",
-   "summary": "Midcentury's RoboDeploy-0 put 20 models through industrial tasks on real robots. GPT-6.2 Astra did best; 11 of 12 robot-specific models finished nothing, and no model passed every task type.",
-   "tag": "Robotics",
-   "lab": "",
    "impact": 1
   }
  ],
