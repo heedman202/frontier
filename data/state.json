@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-22T10:31:57.083Z",
+ "lastRefresh": "2026-12-22T11:17:20.364Z",
  "log": [
-  {
-   "at": "2026-12-21T18:45:40.843Z",
-   "summary": "1 updates: News: LFM3 drafter speeds up model performance on laptops and phones"
-  },
   {
    "at": "2026-12-21T19:15:40.745Z",
    "summary": "2 updates: News: Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6; New release: Claude Opus 5.6 / Sonnet 5.6"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T10:31:57.083Z",
    "summary": "1 updates: News: AI in science: 5 existential questions, answered"
+  },
+  {
+   "at": "2026-12-22T11:17:20.364Z",
+   "summary": "1 updates: News: Meta Muses can now talk to each other"
   }
  ],
  "models": [
@@ -3557,6 +3557,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-22",
+   "title": "Meta Muses can now talk to each other",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange…",
+   "tag": "Tools",
+   "lab": "Meta",
+   "impact": 1
+  },
+  {
    "date": "2026-12-21",
    "title": "OpenAI Shuts Down Research Model After AI Agents Pursued Unintended Goals",
    "source": "The Decoder",
@@ -5049,16 +5059,6 @@
    "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to…",
    "tag": "Products",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-16",
-   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-   "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance.",
-   "tag": "Tools",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
