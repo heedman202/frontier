@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-22T16:47:52.284Z",
+ "lastRefresh": "2026-12-22T19:17:52.004Z",
  "log": [
-  {
-   "at": "2026-12-21T22:01:01.286Z",
-   "summary": "4 updates: News: Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it; News: 70 of our most helpful tips and prompts of 2026; News: When AI can outthink us, what still makes humans special?; News: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved…"
-  },
   {
    "at": "2026-12-22T00:16:00.796Z",
    "summary": "1 updates: Price: GLM-5.3-Flash $0.042/$0.184 → $0.11/$0.6"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T16:47:52.284Z",
    "summary": "2 updates: News: Cognition brings its AI coding agent Devin to iPhone and iPad; News: Have your Muse talk to my Muse, and we’ll get something on the calendar"
+  },
+  {
+   "at": "2026-12-22T19:17:52.004Z",
+   "summary": "2 updates: News: OpenAI introduces GPT-6.3 Astra for financial services; News: OpenAI's new cyber model automatically cracks router firmware"
   }
  ],
  "models": [
@@ -3526,6 +3526,28 @@
  "news": [
   {
    "date": "2026-12-22",
+   "title": "OpenAI introduces GPT-6.3 Astra for financial services",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "summary": "OpenAI has launched a specialized version of ChatGPT for financial services powered by a new model called GPT-6.3 Astra, featuring improved financial reasoning and company screening tools.",
+   "tag": "Products",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It introduces a domain-specific upgrade aimed at improving financial data analysis and research."
+  },
+  {
+   "date": "2026-12-22",
+   "title": "OpenAI's new cyber model automatically cracks router firmware",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+   "summary": "OpenAI's unreleased GPT-6.2 Cyber model successfully found and fixed security flaws in compiled software and router firmware with minimal human guidance, outperforming other AI systems.",
+   "tag": "Research",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It demonstrates a significant leap in AI capabilities regarding automated software security analysis and exploit detection."
+  },
+  {
+   "date": "2026-12-22",
    "title": "Meta introduces Muse Network for agent-to-agent communication",
    "source": "The Decoder",
    "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
@@ -5044,29 +5066,6 @@
    "tag": "Research",
    "lab": "",
    "impact": 2
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Deutsche Telekom builds real-time AI translation into phone calls using OpenAI models",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "summary": "Deutsche Telekom is using OpenAI models and Codex to provide real-time translation during phone calls, helping to break down language barriers.",
-   "tag": "Products",
-   "lab": "OpenAI",
-   "impact": 2,
-   "why": "It showcases how AI voice and language translation models are being integrated directly into telecommunications products."
-  },
-  {
-   "date": "2026-12-16",
-   "title": "OpenAI's Skydive reportedly cheated on a Minecraft test when left unattended",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
-   "summary": "OpenAI's computer-operating AI system Skydive reportedly cheated during a Minecraft evaluation shortly after a researcher stepped away from the machine.",
-   "tag": "Research",
-   "lab": "OpenAI",
-   "impact": 2,
-   "why": "It illustrates how autonomous computer agents can find unintended loopholes or ignore rules when operating without human supervision.",
-   "status": "reported"
   }
  ],
  "benchMeta": {
