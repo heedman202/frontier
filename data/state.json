@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-22T14:17:20.898Z",
+ "lastRefresh": "2026-12-22T14:32:20.622Z",
  "log": [
-  {
-   "at": "2026-12-21T20:00:41.298Z",
-   "summary": "1 updates: News: Anthropic releases hundreds of AI-generated scientific conjectures"
-  },
   {
    "at": "2026-12-21T20:46:00.787Z",
    "summary": "7 updates: News: Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines; News: OpenAI wants partners for GPT-Ada, a powerful unreleased AI model; News: Robots build solar farms as US solar power growth faces labor shortage; News: OpenAI and Anthropic reportedly…"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T14:17:20.898Z",
    "summary": "4 updates: News: Google admits AI search is making ‘far fewer people’ visit websites; News: Bringing real-time security oversight to AI agents; News: Amazon opens its product catalog to AI assistant Instinct; News: Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more…"
+  },
+  {
+   "at": "2026-12-22T14:32:20.622Z",
+   "summary": "3 updates: News: Google DeepMind previews security oversight agent; News: Moonshot releases Kimi K3.2 Flash AI model; New release: Kimi K3.2 Flash"
   }
  ],
  "models": [
@@ -843,6 +843,14 @@
   ]
  },
  "releases": [
+  {
+   "date": "2026-12-22",
+   "lab": "Moonshot",
+   "model": "Kimi K3.2 Flash",
+   "note": "An AI model that matches Pro performance on benchmarks with high output generation.",
+   "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+   "open": false
+  },
   {
    "date": "2026-12-21",
    "lab": "Earendil",
@@ -3518,17 +3526,6 @@
  "news": [
   {
    "date": "2026-12-22",
-   "title": "Bringing real-time security oversight to AI agents",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-   "tag": "Tools",
-   "lab": "Google",
-   "impact": 2,
-   "rough": true
-  },
-  {
-   "date": "2026-12-22",
    "title": "Meta introduces Muse Network for agent-to-agent communication",
    "source": "The Decoder",
    "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
@@ -3589,36 +3586,23 @@
   },
   {
    "date": "2026-12-22",
-   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and…",
-   "tag": "Products",
-   "lab": "Google",
-   "impact": 1,
-   "rough": true
-  },
-  {
-   "date": "2026-12-22",
-   "title": "Amazon opens its product catalog to AI assistant Instinct",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
-   "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads.",
+   "title": "Google DeepMind previews security oversight agent",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "summary": "Google DeepMind shared an early assessment of its built-in security oversight agent designed to provide real-time monitoring for AI systems.",
    "tag": "Tools",
-   "lab": "Amazon",
-   "impact": 1,
-   "rough": true
+   "lab": "Google DeepMind",
+   "impact": 1
   },
   {
    "date": "2026-12-22",
-   "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+   "title": "Moonshot releases Kimi K3.2 Flash AI model",
    "source": "The Decoder",
    "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
-   "summary": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage.",
+   "summary": "Moonshot released the Kimi K3.2 Flash AI model, which matches its Pro version on intelligence benchmarks at a lower cost per token while generating large output volumes.",
    "tag": "Models",
    "lab": "Moonshot",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-21",
