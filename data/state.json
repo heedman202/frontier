@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-21",
- "lastRefresh": "2026-12-21T22:01:01.286Z",
+ "lastRefresh": "2026-12-22T00:16:00.796Z",
  "log": [
-  {
-   "at": "2026-12-21T13:30:12.161Z",
-   "summary": "1 updates: News: OpenAI Shuts Down Research Model After AI Agents Pursued Unintended Goals"
-  },
   {
    "at": "2026-12-21T14:15:11.434Z",
    "summary": "3 updates: News: Introducing OpenAI Voyager; News: GPT-Ada helps physicists make progress on decades-old problems; News: The next generation of game development"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-21T22:01:01.286Z",
    "summary": "4 updates: News: Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it; News: 70 of our most helpful tips and prompts of 2026; News: When AI can outthink us, what still makes humans special?; News: Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved…"
+  },
+  {
+   "at": "2026-12-22T00:16:00.796Z",
+   "summary": "1 updates: Price: GLM-5.3-Flash $0.042/$0.184 → $0.11/$0.6"
   }
  ],
  "models": [
@@ -511,8 +511,8 @@
    "date": "2026-08-20",
    "eci": 153.5,
    "open": true,
-   "priceIn": 0.042,
-   "priceOut": 0.184
+   "priceIn": 0.11,
+   "priceOut": 0.6
   },
   {
    "name": "GPT-Ada",
