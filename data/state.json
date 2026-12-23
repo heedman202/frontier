@@ -1,11 +1,7 @@
 {
- "asOf": "2026-12-22",
- "lastRefresh": "2026-12-23T06:19:09.117Z",
+ "asOf": "2026-12-23",
+ "lastRefresh": "2026-12-23T07:04:09.191Z",
  "log": [
-  {
-   "at": "2026-12-22T09:46:57.036Z",
-   "summary": "2 updates: News: Around 9,100 malicious skills trick AI agents into installing malware; News: Claude Code creator Boris Cherny says the \"software singularity\" has arrived"
-  },
   {
    "at": "2026-12-22T10:16:57.056Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T06:19:09.117Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
+  },
+  {
+   "at": "2026-12-23T07:04:09.191Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -5072,27 +5072,27 @@
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2026-12-22"
+   "checked": "2026-12-23"
   }
  },
  "metr": [
