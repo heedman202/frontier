@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-23T04:03:42.269Z",
+ "lastRefresh": "2026-12-23T05:18:41.761Z",
  "log": [
-  {
-   "at": "2026-12-22T08:31:57.163Z",
-   "summary": "1 updates: News: Meta introduces Muse Network for agent-to-agent communication"
-  },
   {
    "at": "2026-12-22T09:01:56.846Z",
    "summary": "1 updates: News: Around 9,100 malicious skills trick AI agents into installing malware"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T04:03:42.269Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
+  },
+  {
+   "at": "2026-12-23T05:18:41.761Z",
+   "summary": "1 updates: Price: Kimi K3.1 Pro $1.35/$6.75 → $1.41/$7.087"
   }
  ],
  "models": [
@@ -350,8 +350,8 @@
    "date": "2026-10-23",
    "eci": 161.1,
    "open": true,
-   "priceIn": 1.35,
-   "priceOut": 6.75
+   "priceIn": 1.41,
+   "priceOut": 7.087
   },
   {
    "name": "GLM-5.4",
