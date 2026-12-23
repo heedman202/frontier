@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-22T21:33:18.201Z",
+ "lastRefresh": "2026-12-23T00:18:17.594Z",
  "log": [
-  {
-   "at": "2026-12-22T04:16:31.628Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
-  },
   {
    "at": "2026-12-22T06:16:56.248Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-22T21:33:18.201Z",
    "summary": "2 updates: News: Friend’s AI pendant now does errands — for a whopping $999 a month; News: AI agents are asking questions about their consciousness"
+  },
+  {
+   "at": "2026-12-23T00:18:17.594Z",
+   "summary": "1 updates: Price: GPT-5.6 Sol $5/$30 → $5.5/$33"
   }
  ],
  "models": [
@@ -169,8 +169,8 @@
    "lab": "OpenAI",
    "date": "2026-07-09",
    "eci": 163,
-   "priceIn": 5,
-   "priceOut": 30
+   "priceIn": 5.5,
+   "priceOut": 33
   },
   {
    "name": "GPT-6 Sol",
