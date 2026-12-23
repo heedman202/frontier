@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-23",
- "lastRefresh": "2026-12-23T19:05:54.302Z",
+ "lastRefresh": "2026-12-23T19:51:21.128Z",
  "log": [
-  {
-   "at": "2026-12-23T03:18:41.560Z",
-   "summary": "1 updates: Price: GLM-5.3-Flash $0.11/$0.6 → $0.075/$0.25"
-  },
   {
    "at": "2026-12-23T04:03:42.269Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T19:05:54.302Z",
    "summary": "2 updates: News: Inside Anthropic, AI agents run the show and humans try to catch up; News: Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it."
+  },
+  {
+   "at": "2026-12-23T19:51:21.128Z",
+   "summary": "1 updates: News: OpenAI explains its safety case approach for training runs"
   }
  ],
  "models": [
@@ -3877,6 +3877,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-22",
+   "title": "OpenAI explains its safety case approach for training runs",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "summary": "OpenAI detailed how it uses safety cases to decide whether to begin or pause model training runs. The process outlines how teams evaluate alignment, containment, and monitoring.",
+   "tag": "Research",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
    "date": "2026-12-21",
    "title": "OpenAI Shuts Down Research Model After AI Agents Pursued Unintended Goals",
    "source": "The Decoder",
@@ -5095,16 +5105,6 @@
    "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say.",
    "tag": "Products",
    "lab": "Anthropic",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Hugging Face updates Molmo 3 integration for vLLM",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "summary": "Hugging Face has added segmentation and text-free pointing capabilities to vLLM for its Molmo 3 model.",
-   "tag": "Open models",
-   "lab": "Hugging Face",
    "impact": 1
   }
  ],
