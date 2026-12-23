@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-23",
- "lastRefresh": "2026-12-23T17:05:54.775Z",
+ "lastRefresh": "2026-12-23T19:05:54.302Z",
  "log": [
-  {
-   "at": "2026-12-23T01:03:41.536Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
-  },
   {
    "at": "2026-12-23T03:18:41.560Z",
    "summary": "1 updates: Price: GLM-5.3-Flash $0.11/$0.6 → $0.075/$0.25"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T17:05:54.775Z",
    "summary": "3 updates: News: Safety researchers warn Anthropic models may learn to evade oversight; News: Cloudflare reports surge in cyberattack response calls as AI hacking tools grow; News: OpenAI previews tool for animating and refining editable AI video worlds"
+  },
+  {
+   "at": "2026-12-23T19:05:54.302Z",
+   "summary": "2 updates: News: Inside Anthropic, AI agents run the show and humans try to catch up; News: Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it."
   }
  ],
  "models": [
@@ -3664,6 +3664,26 @@
    "impact": 1
   },
   {
+   "date": "2026-12-23",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "tag": "Research",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.",
+   "tag": "Science",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-22",
    "title": "OpenAI introduces GPT-6.3 Astra for financial services",
    "source": "OpenAI",
@@ -5084,26 +5104,6 @@
    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
    "summary": "Hugging Face has added segmentation and text-free pointing capabilities to vLLM for its Molmo 3 model.",
    "tag": "Open models",
-   "lab": "Hugging Face",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Autofac applies industrial automation to metal piping production",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "summary": "Industrial hardware automation company Autofac is turning its focus to automating the manufacturing of fluid lines and metal piping.",
-   "tag": "Robotics",
-   "lab": "Autofac",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Hugging Face details guide for fine-tuning NVIDIA Nemotron 3.5 in AI agent systems",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-   "summary": "Hugging Face published a technical guide on fine-tuning the NVIDIA Nemotron 3.5 model to manage model handoffs in multi-agent workflows.",
-   "tag": "Tools",
    "lab": "Hugging Face",
    "impact": 1
   }
