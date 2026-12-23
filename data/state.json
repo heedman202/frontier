@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-23",
- "lastRefresh": "2026-12-23T10:49:54.411Z",
+ "lastRefresh": "2026-12-23T11:34:54.354Z",
  "log": [
-  {
-   "at": "2026-12-22T15:32:52.363Z",
-   "summary": "1 updates: News: Anthropic filters out select training data that could turn Claude against the company"
-  },
   {
    "at": "2026-12-22T16:47:52.284Z",
    "summary": "2 updates: News: Cognition brings its AI coding agent Devin to iPhone and iPad; News: Have your Muse talk to my Muse, and we’ll get something on the calendar"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T10:49:54.411Z",
    "summary": "1 updates: News: Immortal Protocols launches $99 phone with AI-customizable operating system"
+  },
+  {
+   "at": "2026-12-23T11:34:54.354Z",
+   "summary": "1 updates: News: Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not"
   }
  ],
  "models": [
@@ -3579,6 +3579,16 @@
    "why": "It introduces a new hardware approach for using AI to build and modify mobile software directly."
   },
   {
+   "date": "2026-12-23",
+   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+   "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions.",
+   "tag": "Tools",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-22",
    "title": "OpenAI introduces GPT-6.3 Astra for financial services",
    "source": "OpenAI",
@@ -5089,16 +5099,6 @@
    "summary": "Google DeepMind has introduced new updates to Gemini Live to advance natural conversational capabilities.",
    "tag": "Models",
    "lab": "Google",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Meta adds Muse AI to smart glasses in the United States",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-   "summary": "Wearers of Meta AI smart glasses in the US can now access Muse to use connected apps, maintain conversations across devices, and utilize a custom wake word.",
-   "tag": "Products",
-   "lab": "Meta",
    "impact": 2
   }
  ],
