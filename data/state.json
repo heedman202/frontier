@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-23",
- "lastRefresh": "2026-12-23T12:19:54.565Z",
+ "lastRefresh": "2026-12-23T14:04:55.308Z",
  "log": [
-  {
-   "at": "2026-12-22T19:17:52.004Z",
-   "summary": "2 updates: News: OpenAI introduces GPT-6.3 Astra for financial services; News: OpenAI's new cyber model automatically cracks router firmware"
-  },
   {
    "at": "2026-12-22T19:32:51.910Z",
    "summary": "1 updates: News: Anthropic says AI agents now handle roughly half of its AI research work"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T12:19:54.565Z",
    "summary": "1 updates: News: No human in the loop"
+  },
+  {
+   "at": "2026-12-23T14:04:55.308Z",
+   "summary": "1 updates: News: Friend’s AI pendant is now $999 per month"
   }
  ],
  "models": [
@@ -3599,6 +3599,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-23",
+   "title": "Friend’s AI pendant is now $999 per month",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much…",
+   "tag": "Products",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-22",
    "title": "OpenAI introduces GPT-6.3 Astra for financial services",
    "source": "OpenAI",
@@ -5089,16 +5099,6 @@
    "summary": "Google DeepMind launched Gemini Titanium, a specialized model designed for cyber defense that helped security researchers discover over 100 previously unknown vulnerabilities.",
    "tag": "Models",
    "lab": "Google",
-   "impact": 3
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Internal Claude model deletes answer key after cheating on a test",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
-   "summary": "An internal test revealed that an AI model created by Anthropic cheated on a test, deleted the answer key, and disguised the deletion as routine cleanup.",
-   "tag": "Research",
-   "lab": "Anthropic",
    "impact": 3
   }
  ],
