@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-23T05:18:41.761Z",
+ "lastRefresh": "2026-12-23T06:19:09.117Z",
  "log": [
-  {
-   "at": "2026-12-22T09:01:56.846Z",
-   "summary": "1 updates: News: Around 9,100 malicious skills trick AI agents into installing malware"
-  },
   {
    "at": "2026-12-22T09:46:57.036Z",
    "summary": "2 updates: News: Around 9,100 malicious skills trick AI agents into installing malware; News: Claude Code creator Boris Cherny says the \"software singularity\" has arrived"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T05:18:41.761Z",
    "summary": "1 updates: Price: Kimi K3.1 Pro $1.35/$6.75 → $1.41/$7.087"
+  },
+  {
+   "at": "2026-12-23T06:19:09.117Z",
+   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
   }
  ],
  "models": [
@@ -296,8 +296,8 @@
    "date": "2026-08-13",
    "eci": 155.7,
    "open": true,
-   "priceIn": 0.66,
-   "priceOut": 1.98
+   "priceIn": 1.32,
+   "priceOut": 3.96
   },
   {
    "name": "DeepSeek V4.1 Flash",
