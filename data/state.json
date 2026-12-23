@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-22",
- "lastRefresh": "2026-12-23T01:03:41.536Z",
+ "lastRefresh": "2026-12-23T03:18:41.560Z",
  "log": [
-  {
-   "at": "2026-12-22T07:01:57.205Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-22T07:31:56.501Z",
    "summary": "1 updates: News: Developers bypass fitness app paywall using AI coding tools"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T01:03:41.536Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
+  },
+  {
+   "at": "2026-12-23T03:18:41.560Z",
+   "summary": "1 updates: Price: GLM-5.3-Flash $0.11/$0.6 → $0.075/$0.25"
   }
  ],
  "models": [
@@ -511,8 +511,8 @@
    "date": "2026-08-20",
    "eci": 153.5,
    "open": true,
-   "priceIn": 0.11,
-   "priceOut": 0.6
+   "priceIn": 0.075,
+   "priceOut": 0.25
   },
   {
    "name": "GPT-Ada",
