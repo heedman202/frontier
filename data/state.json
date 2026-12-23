@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-23",
- "lastRefresh": "2026-12-23T14:04:55.308Z",
+ "lastRefresh": "2026-12-23T15:20:54.695Z",
  "log": [
-  {
-   "at": "2026-12-22T19:32:51.910Z",
-   "summary": "1 updates: News: Anthropic says AI agents now handle roughly half of its AI research work"
-  },
   {
    "at": "2026-12-22T21:18:17.492Z",
    "summary": "1 updates: Test results updated: arc (top: GPT-6.2 Astra 95.8%)"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T14:04:55.308Z",
    "summary": "1 updates: News: Friend’s AI pendant is now $999 per month"
+  },
+  {
+   "at": "2026-12-23T15:20:54.695Z",
+   "summary": "2 updates: News: Claude is refusing to do a ton of math now; News: Coding agents can pause their own work to rewrite the software that runs them"
   }
  ],
  "models": [
@@ -3609,6 +3609,28 @@
    "impact": 1
   },
   {
+   "date": "2026-12-23",
+   "title": "Claude is refusing to do a ton of math now",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them.",
+   "tag": "Science",
+   "lab": "Anthropic",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Coding agents can pause their own work to rewrite the software that runs them",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+   "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives.",
+   "tag": "Research",
+   "lab": "Microsoft",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-22",
    "title": "OpenAI introduces GPT-6.3 Astra for financial services",
    "source": "OpenAI",
@@ -5080,26 +5102,6 @@
    "tag": "Products",
    "lab": "Google",
    "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/qodo",
-   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "tag": "Models",
-   "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Google unveils Gemini Titanium for cybersecurity defense",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "summary": "Google DeepMind launched Gemini Titanium, a specialized model designed for cyber defense that helped security researchers discover over 100 previously unknown vulnerabilities.",
-   "tag": "Models",
-   "lab": "Google",
-   "impact": 3
   }
  ],
  "benchMeta": {
