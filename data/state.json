@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-23",
- "lastRefresh": "2026-12-23T20:36:20.432Z",
+ "lastRefresh": "2026-12-23T23:36:20.357Z",
  "log": [
-  {
-   "at": "2026-12-23T05:18:41.761Z",
-   "summary": "1 updates: Price: Kimi K3.1 Pro $1.35/$6.75 → $1.41/$7.087"
-  },
   {
    "at": "2026-12-23T06:19:09.117Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T20:36:20.432Z",
    "summary": "1 updates: News: Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get"
+  },
+  {
+   "at": "2026-12-23T23:36:20.357Z",
+   "summary": "1 updates: Test results updated: hle (top: Claude Fable 5.2 72.8%)"
   }
  ],
  "models": [
@@ -543,7 +543,7 @@
    {
     "model": "Claude Fable 5.2",
     "lab": "Anthropic",
-    "score": 72.4
+    "score": 72.8
    },
    {
     "model": "Claude Opus 5.6",
@@ -573,20 +573,20 @@
    {
     "model": "GPT-6.1 Sol",
     "lab": "OpenAI",
-    "score": 53.6
+    "score": 54.3
    },
    {
     "model": "Claude Opus 5.5",
-    "lab": "Anthropic",
-    "score": 53.2
-   },
-   {
-    "model": "Gemini 4 Argon",
-    "lab": "Google",
-    "score": 53.2
+    "lab": "",
+    "score": 54.3
    },
    {
     "model": "Gemini 4 Hydrogen",
+    "lab": "Google",
+    "score": 53.7
+   },
+   {
+    "model": "Gemini 4 Argon",
     "lab": "Google",
     "score": 53.2
    },
