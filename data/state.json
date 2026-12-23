@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-23",
- "lastRefresh": "2026-12-23T15:50:54.906Z",
+ "lastRefresh": "2026-12-23T16:05:54.617Z",
  "log": [
-  {
-   "at": "2026-12-22T21:33:18.201Z",
-   "summary": "2 updates: News: Friend’s AI pendant now does errands — for a whopping $999 a month; News: AI agents are asking questions about their consciousness"
-  },
   {
    "at": "2026-12-23T00:18:17.594Z",
    "summary": "1 updates: Price: GPT-5.6 Sol $5/$30 → $5.5/$33"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T15:50:54.906Z",
    "summary": "2 updates: News: Microsoft researchers give AI coding agent ability to rewrite its own software harness; News: Google Creative Lab releases open-source music skills for AI agents"
+  },
+  {
+   "at": "2026-12-23T16:05:54.617Z",
+   "summary": "1 updates: News: Anthropic throttles new Claude models"
   }
  ],
  "models": [
@@ -3631,6 +3631,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-23",
+   "title": "Anthropic throttles new Claude models",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "summary": "Anthropic has implemented conservative safeguards and blocked its new Claude Opus 5.6 and Sonnet 5.6 models from helping pretrain new AI systems.",
+   "tag": "Models",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-22",
    "title": "OpenAI introduces GPT-6.3 Astra for financial services",
    "source": "OpenAI",
@@ -5091,16 +5101,6 @@
    "summary": "OpenAI launched a new marketing tool for ChatGPT that turns customer research into campaign briefs, on-brand emails, ads, and videos.",
    "tag": "Products",
    "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "What artists taught us about creative tools in 2026",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-   "summary": "Google shares four takeaways from filmmakers, musicians, and designers on what they need from creative AI tools in 2026.",
-   "tag": "Products",
-   "lab": "Google",
    "impact": 1
   }
  ],
