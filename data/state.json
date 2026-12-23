@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-23",
- "lastRefresh": "2026-12-23T19:51:21.128Z",
+ "lastRefresh": "2026-12-23T20:36:20.432Z",
  "log": [
-  {
-   "at": "2026-12-23T04:03:42.269Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
-  },
   {
    "at": "2026-12-23T05:18:41.761Z",
    "summary": "1 updates: Price: Kimi K3.1 Pro $1.35/$6.75 → $1.41/$7.087"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T19:51:21.128Z",
    "summary": "1 updates: News: OpenAI explains its safety case approach for training runs"
+  },
+  {
+   "at": "2026-12-23T20:36:20.432Z",
+   "summary": "1 updates: News: Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get"
   }
  ],
  "models": [
@@ -3684,6 +3684,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-23",
+   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work.",
+   "tag": "Tools",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-22",
    "title": "OpenAI introduces GPT-6.3 Astra for financial services",
    "source": "OpenAI",
@@ -5095,16 +5105,6 @@
    "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
    "tag": "Tools",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
-   "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say.",
-   "tag": "Products",
-   "lab": "Anthropic",
    "impact": 1
   }
  ],
