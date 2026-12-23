@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-23",
- "lastRefresh": "2026-12-23T11:34:54.354Z",
+ "lastRefresh": "2026-12-23T12:19:54.565Z",
  "log": [
-  {
-   "at": "2026-12-22T16:47:52.284Z",
-   "summary": "2 updates: News: Cognition brings its AI coding agent Devin to iPhone and iPad; News: Have your Muse talk to my Muse, and we’ll get something on the calendar"
-  },
   {
    "at": "2026-12-22T19:17:52.004Z",
    "summary": "2 updates: News: OpenAI introduces GPT-6.3 Astra for financial services; News: OpenAI's new cyber model automatically cracks router firmware"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T11:34:54.354Z",
    "summary": "1 updates: News: Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not"
+  },
+  {
+   "at": "2026-12-23T12:19:54.565Z",
+   "summary": "1 updates: News: No human in the loop"
   }
  ],
  "models": [
@@ -3589,6 +3589,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-23",
+   "title": "No human in the loop",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete.…",
+   "tag": "Models",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-22",
    "title": "OpenAI introduces GPT-6.3 Astra for financial services",
    "source": "OpenAI",
@@ -5090,16 +5100,6 @@
    "tag": "Research",
    "lab": "Anthropic",
    "impact": 3
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Google announces Gemini Live 1 and Gemini Live Duplex 1",
-   "source": "Google DeepMind",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "summary": "Google DeepMind has introduced new updates to Gemini Live to advance natural conversational capabilities.",
-   "tag": "Models",
-   "lab": "Google",
-   "impact": 2
   }
  ],
  "benchMeta": {
