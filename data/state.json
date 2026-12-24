@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-24",
- "lastRefresh": "2026-12-24T08:52:07.178Z",
+ "lastRefresh": "2026-12-24T10:07:07.232Z",
  "log": [
-  {
-   "at": "2026-12-23T10:49:54.411Z",
-   "summary": "1 updates: News: Immortal Protocols launches $99 phone with AI-customizable operating system"
-  },
   {
    "at": "2026-12-23T11:34:54.354Z",
    "summary": "1 updates: News: Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T08:52:07.178Z",
    "summary": "1 updates: News: OpenAI updates ChatGPT and Codex to generate layered stereo audio"
+  },
+  {
+   "at": "2026-12-24T10:07:07.232Z",
+   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
   }
  ],
  "models": [
@@ -296,8 +296,8 @@
    "date": "2026-08-13",
    "eci": 155.7,
    "open": true,
-   "priceIn": 1.32,
-   "priceOut": 3.96
+   "priceIn": 0.66,
+   "priceOut": 1.98
   },
   {
    "name": "DeepSeek V4.1 Flash",
