@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-24",
- "lastRefresh": "2026-12-24T07:07:07.079Z",
+ "lastRefresh": "2026-12-24T08:52:07.178Z",
  "log": [
-  {
-   "at": "2026-12-23T10:34:55.095Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-23T10:49:54.411Z",
    "summary": "1 updates: News: Immortal Protocols launches $99 phone with AI-customizable operating system"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T07:07:07.079Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-24T08:52:07.178Z",
+   "summary": "1 updates: News: OpenAI updates ChatGPT and Codex to generate layered stereo audio"
   }
  ],
  "models": [
@@ -3557,6 +3557,17 @@
  ],
  "news": [
   {
+   "date": "2026-12-24",
+   "title": "OpenAI updates ChatGPT and Codex to generate layered stereo audio",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+   "summary": "ChatGPT and Codex can now generate stereo audio tracks containing sound effects, ambient sounds, instruments, and synthetic speech based on text prompts. Users can control timing and volume directly in prompts, though singing and voice cloning remain unavailable.",
+   "tag": "Products",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It expands generative AI capabilities into multi-layered audio production for videos and games."
+  },
+  {
    "date": "2026-12-23",
    "title": "Stanford researcher formally verifies AI-generated scientific conjectures",
    "source": "The Decoder",
@@ -5097,16 +5108,6 @@
    "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
    "tag": "Products",
    "lab": "Anthropic",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "tag": "Products",
-   "lab": "Google",
    "impact": 1
   }
  ],
