@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-24",
- "lastRefresh": "2026-12-24T18:22:51.860Z",
+ "lastRefresh": "2026-12-24T22:53:13.841Z",
  "log": [
-  {
-   "at": "2026-12-24T01:06:39.938Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
-  },
   {
    "at": "2026-12-24T02:06:39.550Z",
    "summary": "1 updates: News: Mathematicians question OpenAI and Anthropic's complex math claims"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T18:22:51.860Z",
    "summary": "1 updates: News: Why tech made us feel insane this year"
+  },
+  {
+   "at": "2026-12-24T22:53:13.841Z",
+   "summary": "1 updates: News: In defense of OpenAI’s anti-capitalist poet AI agents"
   }
  ],
  "models": [
@@ -3684,6 +3684,17 @@
    "impact": 1
   },
   {
+   "date": "2026-12-24",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "tag": "Tools",
+   "lab": "OpenAI",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-23",
    "title": "Stanford researcher formally verifies AI-generated scientific conjectures",
    "source": "The Decoder",
@@ -5114,16 +5125,6 @@
    "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it.",
    "tag": "Science",
    "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives,…",
-   "tag": "Tools",
-   "lab": "",
    "impact": 1
   }
  ],
