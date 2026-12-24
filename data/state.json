@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-24",
- "lastRefresh": "2026-12-24T18:07:52.231Z",
+ "lastRefresh": "2026-12-24T18:22:51.860Z",
  "log": [
-  {
-   "at": "2026-12-23T23:36:20.357Z",
-   "summary": "1 updates: Test results updated: hle (top: Claude Fable 5.2 72.8%)"
-  },
   {
    "at": "2026-12-24T01:06:39.938Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T18:07:52.231Z",
    "summary": "1 updates: News: Rabbit R1 gets a major software update with a new AI agent system"
+  },
+  {
+   "at": "2026-12-24T18:22:51.860Z",
+   "summary": "1 updates: News: Why tech made us feel insane this year"
   }
  ],
  "models": [
@@ -3674,6 +3674,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-24",
+   "title": "Why tech made us feel insane this year",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-23",
    "title": "Stanford researcher formally verifies AI-generated scientific conjectures",
    "source": "The Decoder",
@@ -5113,16 +5123,6 @@
    "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives,…",
    "tag": "Tools",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group.",
-   "tag": "Research",
    "lab": "",
    "impact": 1
   }
