@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-24",
- "lastRefresh": "2026-12-24T15:07:51.587Z",
+ "lastRefresh": "2026-12-24T15:37:52.182Z",
  "log": [
-  {
-   "at": "2026-12-23T19:05:54.302Z",
-   "summary": "2 updates: News: Inside Anthropic, AI agents run the show and humans try to catch up; News: Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it."
-  },
   {
    "at": "2026-12-23T19:51:21.128Z",
    "summary": "1 updates: News: OpenAI explains its safety case approach for training runs"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T15:07:51.587Z",
    "summary": "1 updates: News: Anthropic Creator Details How He Uses Autonomous Coding Sessions for Daily Work"
+  },
+  {
+   "at": "2026-12-24T15:37:52.182Z",
+   "summary": "1 updates: News: Things task manager integrates with ChatGPT and Claude"
   }
  ],
  "models": [
@@ -3643,6 +3643,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-24",
+   "title": "Things task manager integrates with ChatGPT and Claude",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "summary": "Popular to-do app Things has added integrations for ChatGPT and Claude, letting users manage tasks, organize projects, and schedule routines using AI assistants.",
+   "tag": "Products",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-23",
    "title": "Stanford researcher formally verifies AI-generated scientific conjectures",
    "source": "The Decoder",
@@ -5112,16 +5122,6 @@
    "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
    "tag": "Science",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-   "tag": "Products",
    "lab": "",
    "impact": 1
   }
