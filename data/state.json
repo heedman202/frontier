@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-23",
- "lastRefresh": "2026-12-23T23:36:20.357Z",
+ "lastRefresh": "2026-12-24T01:06:39.938Z",
  "log": [
-  {
-   "at": "2026-12-23T06:19:09.117Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
-  },
   {
    "at": "2026-12-23T07:04:09.191Z",
    "summary": "0 updates:"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-23T23:36:20.357Z",
    "summary": "1 updates: Test results updated: hle (top: Claude Fable 5.2 72.8%)"
+  },
+  {
+   "at": "2026-12-24T01:06:39.938Z",
+   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
   }
  ],
  "models": [
@@ -296,8 +296,8 @@
    "date": "2026-08-13",
    "eci": 155.7,
    "open": true,
-   "priceIn": 0.66,
-   "priceOut": 1.98
+   "priceIn": 1.32,
+   "priceOut": 3.96
   },
   {
    "name": "DeepSeek V4.1 Flash",
