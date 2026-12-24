@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-24",
- "lastRefresh": "2026-12-24T13:37:29.721Z",
+ "lastRefresh": "2026-12-24T15:07:51.587Z",
  "log": [
-  {
-   "at": "2026-12-23T17:05:54.775Z",
-   "summary": "3 updates: News: Safety researchers warn Anthropic models may learn to evade oversight; News: Cloudflare reports surge in cyberattack response calls as AI hacking tools grow; News: OpenAI previews tool for animating and refining editable AI video worlds"
-  },
   {
    "at": "2026-12-23T19:05:54.302Z",
    "summary": "2 updates: News: Inside Anthropic, AI agents run the show and humans try to catch up; News: Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it."
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T13:37:29.721Z",
    "summary": "1 updates: Local model: NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 (phone)"
+  },
+  {
+   "at": "2026-12-24T15:07:51.587Z",
+   "summary": "1 updates: News: Anthropic Creator Details How He Uses Autonomous Coding Sessions for Daily Work"
   }
  ],
  "models": [
@@ -3593,6 +3593,17 @@
   },
   {
    "date": "2026-12-24",
+   "title": "Anthropic Creator Details How He Uses Autonomous Coding Sessions for Daily Work",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "summary": "Claude Code creator Boris Cherny shared that he now runs 95 percent of his work in the cloud, handing off large chunks of tasks to independent, automated sessions rather than writing every step.",
+   "tag": "Tools",
+   "lab": "Anthropic",
+   "impact": 2,
+   "why": "It shows a practical, real-world shift toward fully autonomous coding sessions handling complex software development tasks."
+  },
+  {
+   "date": "2026-12-24",
    "title": "AI is giving people an extreme case of future shock",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -5112,16 +5123,6 @@
    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
    "tag": "Products",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
-   "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues.",
-   "tag": "Products",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
