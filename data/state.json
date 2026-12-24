@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-23",
- "lastRefresh": "2026-12-24T01:06:39.938Z",
+ "lastRefresh": "2026-12-24T02:06:39.550Z",
  "log": [
-  {
-   "at": "2026-12-23T07:04:09.191Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-23T07:19:08.574Z",
    "summary": "1 updates: Test results updated: hle (top: Claude Fable 5.2 72.4%)"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T01:06:39.938Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
+  },
+  {
+   "at": "2026-12-24T02:06:39.550Z",
+   "summary": "1 updates: News: Mathematicians question OpenAI and Anthropic's complex math claims"
   }
  ],
  "models": [
@@ -3728,6 +3728,18 @@
   },
   {
    "date": "2026-12-22",
+   "title": "Mathematicians question OpenAI and Anthropic's complex math claims",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "summary": "Mathematicians are challenging OpenAI and Anthropic to provide verifiable proof and show their work for claims that their AI models have solved major mathematical problems.",
+   "tag": "Research",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It highlights the ongoing challenge of independently verifying complex scientific and mathematical claims made by frontier AI systems.",
+   "status": "reported"
+  },
+  {
+   "date": "2026-12-22",
    "title": "Meta introduces Muse Network for agent-to-agent communication",
    "source": "The Decoder",
    "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
@@ -5095,16 +5107,6 @@
    "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral…",
    "tag": "Models",
    "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-   "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-   "tag": "Tools",
-   "lab": "",
    "impact": 1
   }
  ],
