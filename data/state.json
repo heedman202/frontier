@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-24",
- "lastRefresh": "2026-12-24T12:52:29.563Z",
+ "lastRefresh": "2026-12-24T13:37:29.721Z",
  "log": [
-  {
-   "at": "2026-12-23T16:05:54.617Z",
-   "summary": "1 updates: News: Anthropic throttles new Claude models"
-  },
   {
    "at": "2026-12-23T17:05:54.775Z",
    "summary": "3 updates: News: Safety researchers warn Anthropic models may learn to evade oversight; News: Cloudflare reports surge in cyberattack response calls as AI hacking tools grow; News: OpenAI previews tool for animating and refining editable AI video worlds"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T12:52:29.563Z",
    "summary": "1 updates: News: SpaceX plans to put data centers in orbit"
+  },
+  {
+   "at": "2026-12-24T13:37:29.721Z",
+   "summary": "1 updates: Local model: NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 (phone)"
   }
  ],
  "models": [
@@ -1353,6 +1353,19 @@
     "tier": "laptop32",
     "goodAt": "A general-purpose conversational assistant model by NVIDIA for everyday chat and tasks.",
     "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+   },
+   {
+    "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "lab": "NVIDIA",
+    "date": "2026-12-20",
+    "license": "custom",
+    "params": "4B",
+    "active": "",
+    "memGB": 3.4,
+    "memEstimated": true,
+    "tier": "phone",
+    "goodAt": "A lightweight general-purpose chat model suitable for running locally on consumer hardware.",
+    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
    }
   ],
   "apps": [
