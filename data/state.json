@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-24",
- "lastRefresh": "2026-12-24T22:53:13.841Z",
+ "lastRefresh": "2026-12-24T23:08:13.576Z",
  "log": [
-  {
-   "at": "2026-12-24T02:06:39.550Z",
-   "summary": "1 updates: News: Mathematicians question OpenAI and Anthropic's complex math claims"
-  },
   {
    "at": "2026-12-24T02:51:39.965Z",
    "summary": "1 updates: News: A Sonnet for Another Machine"
@@ -80,6 +76,10 @@
   },
   {
    "at": "2026-12-24T22:53:13.841Z",
+   "summary": "1 updates: News: In defense of OpenAI’s anti-capitalist poet AI agents"
+  },
+  {
+   "at": "2026-12-24T23:08:13.576Z",
    "summary": "1 updates: News: In defense of OpenAI’s anti-capitalist poet AI agents"
   }
  ],
@@ -3691,8 +3691,7 @@
    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
    "tag": "Tools",
    "lab": "OpenAI",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-23",
