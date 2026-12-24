@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-24",
- "lastRefresh": "2026-12-24T10:07:07.232Z",
+ "lastRefresh": "2026-12-24T10:37:28.881Z",
  "log": [
-  {
-   "at": "2026-12-23T11:34:54.354Z",
-   "summary": "1 updates: News: Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not"
-  },
   {
    "at": "2026-12-23T12:19:54.565Z",
    "summary": "1 updates: News: No human in the loop"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T10:07:07.232Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
+  },
+  {
+   "at": "2026-12-24T10:37:28.881Z",
+   "summary": "1 updates: News: AI is giving people an extreme case of future shock"
   }
  ],
  "models": [
@@ -3568,6 +3568,17 @@
    "why": "It expands generative AI capabilities into multi-layered audio production for videos and games."
   },
   {
+   "date": "2026-12-24",
+   "title": "AI is giving people an extreme case of future shock",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than…",
+   "tag": "Tools",
+   "lab": "Anthropic",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-23",
    "title": "Stanford researcher formally verifies AI-generated scientific conjectures",
    "source": "The Decoder",
@@ -5097,16 +5108,6 @@
    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
    "summary": "Claude can also now live translate a conversation with another person",
    "tag": "Tools",
-   "lab": "Anthropic",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-   "tag": "Products",
    "lab": "Anthropic",
    "impact": 1
   }
