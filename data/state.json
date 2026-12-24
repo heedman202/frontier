@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-24",
- "lastRefresh": "2026-12-24T16:07:52.312Z",
+ "lastRefresh": "2026-12-24T18:07:52.231Z",
  "log": [
-  {
-   "at": "2026-12-23T20:36:20.432Z",
-   "summary": "1 updates: News: Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get"
-  },
   {
    "at": "2026-12-23T23:36:20.357Z",
    "summary": "1 updates: Test results updated: hle (top: Claude Fable 5.2 72.8%)"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T16:07:52.312Z",
    "summary": "1 updates: News: Mathematicians criticize Anthropic researcher's automated proofs"
+  },
+  {
+   "at": "2026-12-24T18:07:52.231Z",
+   "summary": "1 updates: News: Rabbit R1 gets a major software update with a new AI agent system"
   }
  ],
  "models": [
@@ -3664,6 +3664,16 @@
    "status": "reported"
   },
   {
+   "date": "2026-12-24",
+   "title": "Rabbit R1 gets a major software update with a new AI agent system",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "summary": "The Rabbit R1 hardware device has received an OS3 software update, bringing an agentic operating system to the device.",
+   "tag": "Products",
+   "lab": "Rabbit",
+   "impact": 1
+  },
+  {
    "date": "2026-12-23",
    "title": "Stanford researcher formally verifies AI-generated scientific conjectures",
    "source": "The Decoder",
@@ -5114,16 +5124,6 @@
    "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group.",
    "tag": "Research",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-   "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor.",
-   "tag": "Robotics",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
