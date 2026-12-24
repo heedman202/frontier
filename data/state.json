@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-24",
- "lastRefresh": "2026-12-24T11:52:29.541Z",
+ "lastRefresh": "2026-12-24T12:52:29.563Z",
  "log": [
-  {
-   "at": "2026-12-23T15:50:54.906Z",
-   "summary": "2 updates: News: Microsoft researchers give AI coding agent ability to rewrite its own software harness; News: Google Creative Lab releases open-source music skills for AI agents"
-  },
   {
    "at": "2026-12-23T16:05:54.617Z",
    "summary": "1 updates: News: Anthropic throttles new Claude models"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T11:52:29.541Z",
    "summary": "2 updates: News: Gemini Helium for cyber is Google's latest AI model for cyber defense; News: Anthropic requires Claude grant applicants to waive claims over similar independent research"
+  },
+  {
+   "at": "2026-12-24T12:52:29.563Z",
+   "summary": "1 updates: News: SpaceX plans to put data centers in orbit"
   }
  ],
  "models": [
@@ -3569,6 +3569,17 @@
   },
   {
    "date": "2026-12-24",
+   "title": "SpaceX plans to put data centers in orbit",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "summary": "SpaceX is planning to launch data centers into orbit to address the growing demand for compute power while avoiding the land and energy controversies surrounding ground-based facilities.",
+   "tag": "Tools",
+   "lab": "SpaceX",
+   "impact": 2,
+   "why": "It explores a radical physical infrastructure solution to the massive power and space limitations facing AI compute scaling."
+  },
+  {
+   "date": "2026-12-24",
    "title": "AI is giving people an extreme case of future shock",
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -5098,16 +5109,6 @@
    "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues.",
    "tag": "Products",
    "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-   "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network.",
-   "tag": "Robotics",
-   "lab": "Anthropic",
    "impact": 1
   }
  ],
