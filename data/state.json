@@ -1,11 +1,7 @@
 {
- "asOf": "2026-12-23",
- "lastRefresh": "2026-12-24T06:07:06.493Z",
+ "asOf": "2026-12-24",
+ "lastRefresh": "2026-12-24T07:07:07.079Z",
  "log": [
-  {
-   "at": "2026-12-23T10:19:54.768Z",
-   "summary": "5 updates: New score: Claude Opus 5.6 174.7; New score: Claude Sonnet 5.6 168.9; New score: Gemini Helium 166.7; Test results updated: arc (top: GPT-6.2 Astra 95.8%)"
-  },
   {
    "at": "2026-12-23T10:34:55.095Z",
    "summary": "0 updates:"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T06:07:06.493Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
+  },
+  {
+   "at": "2026-12-24T07:07:07.079Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -5114,27 +5114,27 @@
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   }
  },
  "metr": [
