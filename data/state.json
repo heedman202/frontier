@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-24",
- "lastRefresh": "2026-12-24T15:37:52.182Z",
+ "lastRefresh": "2026-12-24T16:07:52.312Z",
  "log": [
-  {
-   "at": "2026-12-23T19:51:21.128Z",
-   "summary": "1 updates: News: OpenAI explains its safety case approach for training runs"
-  },
   {
    "at": "2026-12-23T20:36:20.432Z",
    "summary": "1 updates: News: Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T15:37:52.182Z",
    "summary": "1 updates: News: Things task manager integrates with ChatGPT and Claude"
+  },
+  {
+   "at": "2026-12-24T16:07:52.312Z",
+   "summary": "1 updates: News: Mathematicians criticize Anthropic researcher's automated proofs"
   }
  ],
  "models": [
@@ -3653,6 +3653,17 @@
    "impact": 1
   },
   {
+   "date": "2026-12-24",
+   "title": "Mathematicians criticize Anthropic researcher's automated proofs",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+   "summary": "Mathematicians have signed an open letter criticizing an Anthropic researcher's submission of millions of lines of machine-generated code intended to prove complex mathematical conjectures.",
+   "tag": "Research",
+   "lab": "Anthropic",
+   "impact": 1,
+   "status": "reported"
+  },
+  {
    "date": "2026-12-23",
    "title": "Stanford researcher formally verifies AI-generated scientific conjectures",
    "source": "The Decoder",
@@ -5113,16 +5124,6 @@
    "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor.",
    "tag": "Robotics",
    "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-   "tag": "Science",
-   "lab": "",
    "impact": 1
   }
  ],
