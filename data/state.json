@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-25",
- "lastRefresh": "2026-12-25T07:08:57.683Z",
+ "lastRefresh": "2026-12-25T08:23:58.044Z",
  "log": [
-  {
-   "at": "2026-12-24T07:07:07.079Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-24T08:52:07.178Z",
    "summary": "1 updates: News: OpenAI updates ChatGPT and Codex to generate layered stereo audio"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-25T07:08:57.683Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-25T08:23:58.044Z",
+   "summary": "1 updates: News: Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
   }
  ],
  "models": [
@@ -3570,6 +3570,17 @@
  ],
  "news": [
   {
+   "date": "2026-12-25",
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+   "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent.",
+   "tag": "Models",
+   "lab": "OpenAI",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-24",
    "title": "OpenAI updates ChatGPT and Codex to generate layered stereo audio",
    "source": "The Decoder",
@@ -5114,16 +5125,6 @@
    "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel.",
    "tag": "Models",
    "lab": "Google",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-   "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it.",
-   "tag": "Science",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
