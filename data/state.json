@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-25",
- "lastRefresh": "2026-12-25T09:38:58.126Z",
+ "lastRefresh": "2026-12-25T09:53:58.155Z",
  "log": [
-  {
-   "at": "2026-12-24T10:37:28.881Z",
-   "summary": "1 updates: News: AI is giving people an extreme case of future shock"
-  },
   {
    "at": "2026-12-24T10:52:29.292Z",
    "summary": "1 updates: News: AI is giving people an extreme case of future shock"
@@ -80,6 +76,10 @@
   },
   {
    "at": "2026-12-25T09:38:58.126Z",
+   "summary": "1 updates: News: New text models aim to fool AI detectors into thinking a human wrote the text"
+  },
+  {
+   "at": "2026-12-25T09:53:58.155Z",
    "summary": "1 updates: News: New text models aim to fool AI detectors into thinking a human wrote the text"
   }
  ],
@@ -3585,7 +3585,7 @@
    "source": "The Decoder",
    "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
    "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human.",
-   "tag": "Products",
+   "tag": "Tools",
    "lab": "",
    "impact": 1,
    "rough": true
