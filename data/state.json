@@ -1,11 +1,7 @@
 {
- "asOf": "2026-12-24",
- "lastRefresh": "2026-12-25T05:08:38.923Z",
+ "asOf": "2026-12-25",
+ "lastRefresh": "2026-12-25T07:08:57.683Z",
  "log": [
-  {
-   "at": "2026-12-24T06:07:06.493Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
-  },
   {
    "at": "2026-12-24T07:07:07.079Z",
    "summary": "0 updates:"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-25T05:08:38.923Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
+  },
+  {
+   "at": "2026-12-25T07:08:57.683Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -5131,27 +5131,27 @@
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2026-12-24"
+   "checked": "2026-12-25"
   }
  },
  "metr": [
