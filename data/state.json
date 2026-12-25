@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-25",
- "lastRefresh": "2026-12-25T09:55:35.763Z",
+ "lastRefresh": "2026-12-25T10:55:35.450Z",
  "log": [
-  {
-   "at": "2026-12-24T11:22:29.622Z",
-   "summary": "1 updates: News: OpenAI resumes testing model that wrote poetry and held a wedding"
-  },
   {
    "at": "2026-12-24T11:52:29.541Z",
    "summary": "2 updates: News: Gemini Helium for cyber is Google's latest AI model for cyber defense; News: Anthropic requires Claude grant applicants to waive claims over similar independent research"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-25T09:55:35.763Z",
    "summary": "1 updates: News: New text models aim to fool AI detectors into thinking a human wrote the text"
+  },
+  {
+   "at": "2026-12-25T10:55:35.450Z",
+   "summary": "1 updates: News: Study finds AI agents struggle to execute multi-step file edits from meeting videos"
   }
  ],
  "models": [
@@ -3571,6 +3571,17 @@
  "news": [
   {
    "date": "2026-12-25",
+   "title": "Study finds AI agents struggle to execute multi-step file edits from meeting videos",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+   "summary": "Researchers tested AI agents' ability to watch meeting videos and autonomously make discussed file changes. They found that current models failed almost every time, highlighting limitations in executing everyday office tasks.",
+   "tag": "Research",
+   "lab": "Alibaba",
+   "impact": 2,
+   "why": "It shows the current capability limits of AI agents trying to handle complex, multi-step office workflows."
+  },
+  {
+   "date": "2026-12-25",
    "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
    "source": "The Decoder",
    "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
@@ -5114,16 +5125,6 @@
    "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder .",
    "tag": "Products",
    "lab": "Meta",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Open models had a moment this year: Here's what you need to know about them.",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-   "summary": "Experts explain why open models don’t work quite like open source software.",
-   "tag": "Open models",
-   "lab": "",
    "impact": 1
   }
  ],
