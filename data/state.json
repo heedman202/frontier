@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-24",
- "lastRefresh": "2026-12-24T23:08:13.576Z",
+ "lastRefresh": "2026-12-25T01:08:38.536Z",
  "log": [
-  {
-   "at": "2026-12-24T02:51:39.965Z",
-   "summary": "1 updates: News: A Sonnet for Another Machine"
-  },
   {
    "at": "2026-12-24T03:51:39.773Z",
    "summary": "1 updates: News: Palo Alto Networks to acquire Terra Security to tackle AI security threats"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-24T23:08:13.576Z",
    "summary": "1 updates: News: In defense of OpenAI’s anti-capitalist poet AI agents"
+  },
+  {
+   "at": "2026-12-25T01:08:38.536Z",
+   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
   }
  ],
  "models": [
@@ -296,8 +296,8 @@
    "date": "2026-08-13",
    "eci": 155.7,
    "open": true,
-   "priceIn": 0.66,
-   "priceOut": 1.98
+   "priceIn": 1.32,
+   "priceOut": 3.96
   },
   {
    "name": "DeepSeek V4.1 Flash",
