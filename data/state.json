@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-25",
- "lastRefresh": "2026-12-25T18:10:57.082Z",
+ "lastRefresh": "2026-12-25T18:55:56.615Z",
  "log": [
-  {
-   "at": "2026-12-24T15:07:51.587Z",
-   "summary": "1 updates: News: Anthropic Creator Details How He Uses Autonomous Coding Sessions for Daily Work"
-  },
   {
    "at": "2026-12-24T15:37:52.182Z",
    "summary": "1 updates: News: Things task manager integrates with ChatGPT and Claude"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-25T18:10:57.082Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.04/$0.3"
+  },
+  {
+   "at": "2026-12-25T18:55:56.615Z",
+   "summary": "1 updates: News: Nvidia's open-source nano-code2video agent turns code into editable 3D scenes"
   }
  ],
  "models": [
@@ -3611,6 +3611,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-25",
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce.",
+   "tag": "Open models",
+   "lab": "NVIDIA",
+   "impact": 1
+  },
+  {
    "date": "2026-12-24",
    "title": "OpenAI updates ChatGPT and Codex to generate layered stereo audio",
    "source": "The Decoder",
@@ -5114,16 +5124,6 @@
    "url": "https://openai.com/index/faster-inference-with-etched",
    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
    "tag": "Tools",
-   "lab": "OpenAI",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-17",
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "tag": "Research",
    "lab": "OpenAI",
    "impact": 2
   }
