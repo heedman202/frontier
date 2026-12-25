@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-25",
- "lastRefresh": "2026-12-25T10:55:35.450Z",
+ "lastRefresh": "2026-12-25T14:55:56.755Z",
  "log": [
-  {
-   "at": "2026-12-24T11:52:29.541Z",
-   "summary": "2 updates: News: Gemini Helium for cyber is Google's latest AI model for cyber defense; News: Anthropic requires Claude grant applicants to waive claims over similar independent research"
-  },
   {
    "at": "2026-12-24T12:52:29.563Z",
    "summary": "1 updates: News: SpaceX plans to put data centers in orbit"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-25T10:55:35.450Z",
    "summary": "1 updates: News: Study finds AI agents struggle to execute multi-step file edits from meeting videos"
+  },
+  {
+   "at": "2026-12-25T14:55:56.755Z",
+   "summary": "1 updates: News: OpenAI details how personal data and search history shape ChatGPT search results"
   }
  ],
  "models": [
@@ -3601,6 +3601,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-25",
+   "title": "OpenAI details how personal data and search history shape ChatGPT search results",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "summary": "OpenAI explained that user locations, previous messages, and browsing history can influence ChatGPT search results even if the memory feature is turned off. To get neutral answers, users must switch to a temporary chat session.",
+   "tag": "Products",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
    "date": "2026-12-24",
    "title": "OpenAI updates ChatGPT and Codex to generate layered stereo audio",
    "source": "The Decoder",
@@ -5116,16 +5126,6 @@
    "tag": "Research",
    "lab": "OpenAI",
    "impact": 2
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
-   "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder .",
-   "tag": "Products",
-   "lab": "Meta",
-   "impact": 1
   }
  ],
  "benchMeta": {
