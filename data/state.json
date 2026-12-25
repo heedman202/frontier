@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-25",
- "lastRefresh": "2026-12-25T14:55:56.755Z",
+ "lastRefresh": "2026-12-25T17:25:56.226Z",
  "log": [
-  {
-   "at": "2026-12-24T12:52:29.563Z",
-   "summary": "1 updates: News: SpaceX plans to put data centers in orbit"
-  },
   {
    "at": "2026-12-24T13:37:29.721Z",
    "summary": "1 updates: Local model: NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 (phone)"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-25T14:55:56.755Z",
    "summary": "1 updates: News: OpenAI details how personal data and search history shape ChatGPT search results"
+  },
+  {
+   "at": "2026-12-25T17:25:56.226Z",
+   "summary": "2 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24; Price: DeepSeek V4.1 Flash 1017 $0.098/$0.294 → $0.045/$0.25"
   }
  ],
  "models": [
@@ -305,8 +305,8 @@
    "date": "2026-09-09",
    "eci": 156.7,
    "open": true,
-   "priceIn": 0.13,
-   "priceOut": 0.59
+   "priceIn": 0.05,
+   "priceOut": 0.24
   },
   {
    "name": "DeepSeek V4.1 Flash 1017",
@@ -314,8 +314,8 @@
    "date": "2026-10-17",
    "eci": 158.9,
    "open": true,
-   "priceOut": 0.294,
-   "priceIn": 0.098
+   "priceOut": 0.25,
+   "priceIn": 0.045
   },
   {
    "name": "Qwen 3.6 Max (Preview)",
