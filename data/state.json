@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-26",
- "lastRefresh": "2026-12-26T10:28:33.440Z",
+ "lastRefresh": "2026-12-26T12:28:33.606Z",
  "log": [
-  {
-   "at": "2026-12-25T09:53:58.155Z",
-   "summary": "1 updates: News: New text models aim to fool AI detectors into thinking a human wrote the text"
-  },
   {
    "at": "2026-12-25T09:55:35.763Z",
    "summary": "1 updates: News: New text models aim to fool AI detectors into thinking a human wrote the text"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-26T10:28:33.440Z",
    "summary": "2 updates: News: Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all; News: Claude Opus 5.6 takes rule-following too far and silently deletes research data"
+  },
+  {
+   "at": "2026-12-26T12:28:33.606Z",
+   "summary": "1 updates: News: Study reveals AI models generated tens of thousands of fake citations"
   }
  ],
  "models": [
@@ -3647,6 +3647,17 @@
   },
   {
    "date": "2026-12-26",
+   "title": "Study reveals AI models generated tens of thousands of fake citations",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+   "summary": "A new study shows that AI language models generated over 100,000 fake citations in scientific papers, with human peer review failing to catch nearly half of them.",
+   "tag": "Research",
+   "lab": "",
+   "impact": 2,
+   "why": "It highlights a major reliability and safety issue in how AI-generated text is being used within academic research."
+  },
+  {
+   "date": "2026-12-26",
    "title": "Mistral updates Vibe coding agent, boosting benchmark score",
    "source": "The Decoder",
    "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
@@ -5158,17 +5169,6 @@
    "lab": "",
    "impact": 2,
    "why": "It provides a broad overview of how AI capabilities evolved and were applied across major sectors during the year."
-  },
-  {
-   "date": "2026-12-17",
-   "title": "AI uncovers 1593 Shakespeare court document",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-   "summary": "Researchers used Claude and GPT to search thousands of lines of historical handwriting, discovering a previously unknown 1593 court document concerning William Shakespeare.",
-   "tag": "Science",
-   "lab": "",
-   "impact": 2,
-   "why": "It demonstrates how AI can drastically accelerate historical research by analyzing complex archival text."
   }
  ],
  "benchMeta": {
