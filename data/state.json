@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-26",
- "lastRefresh": "2026-12-26T09:43:33.436Z",
+ "lastRefresh": "2026-12-26T09:58:33.450Z",
  "log": [
-  {
-   "at": "2026-12-25T08:38:57.555Z",
-   "summary": "1 updates: News: Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
-  },
   {
    "at": "2026-12-25T09:38:58.126Z",
    "summary": "1 updates: News: New text models aim to fool AI detectors into thinking a human wrote the text"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-26T09:43:33.436Z",
    "summary": "6 updates: Local model: GLM-5.4 (server); Local model: Hunyuan 4.1 Flash (server); News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code"
+  },
+  {
+   "at": "2026-12-26T09:58:33.450Z",
+   "summary": "5 updates: News: Researchers isolate a functional reasoning core from Alibaba's Qwen model; News: AI models tested on recreating complex software without source code; News: Mistral updates Vibe coding agent, boosting benchmark score; News: Tencent releases Hy4.1 Flash model for office and computer…"
   }
  ],
  "models": [
@@ -851,6 +851,14 @@
   ]
  },
  "releases": [
+  {
+   "date": "2026-12-26",
+   "lab": "Tencent",
+   "model": "Hy4.1 Flash",
+   "note": "An open-weight model built for office work and computer use.",
+   "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+   "open": true
+  },
   {
    "date": "2026-12-25",
    "lab": "",
@@ -3606,47 +3614,46 @@
  "news": [
   {
    "date": "2026-12-26",
-   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "title": "Researchers isolate a functional reasoning core from Alibaba's Qwen model",
    "source": "The Decoder",
    "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-   "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual…",
+   "summary": "Scientists stripped 97 percent of the neurons from Alibaba's 35-billion-parameter Qwen model without retraining it, isolating a small reasoning core that could still solve logic problems and use tools.",
    "tag": "Research",
    "lab": "Alibaba",
-   "impact": 1,
-   "rough": true
+   "impact": 2,
+   "why": "It shows that core reasoning capabilities in large AI models can be drastically downsized, which could lead to much more efficient and smaller AI systems."
   },
   {
    "date": "2026-12-26",
-   "title": "Researchers test AI agents on cloning popular open-source software without source code",
+   "title": "AI models tested on recreating complex software without source code",
    "source": "The Decoder",
    "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-   "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app.",
-   "tag": "Open models",
-   "lab": "Anthropic",
-   "impact": 1,
-   "rough": true
+   "summary": "In a new test, 11 AI models were given eight hours to recreate 37 open-source applications without access to their source code, with Claude Sonnet handling 69 percent of the use cases.",
+   "tag": "Research",
+   "lab": "",
+   "impact": 2,
+   "why": "It highlights how effectively advanced AI can reverse-engineer and rebuild complex software applications from scratch."
   },
   {
    "date": "2026-12-26",
-   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "title": "Tencent releases Hy4.1 Flash model for office and computer tasks",
    "source": "The Decoder",
-   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-   "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic.",
-   "tag": "Science",
-   "lab": "Anthropic",
-   "impact": 1,
-   "rough": true
+   "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+   "summary": "Tencent has launched Hy4.1 Flash, an open-weight model designed specifically for office work and computer use tasks.",
+   "tag": "Open models",
+   "lab": "Tencent",
+   "impact": 2,
+   "why": "It provides the developer community with a new open-weight option optimized for workplace productivity tasks."
   },
   {
    "date": "2026-12-26",
-   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+   "title": "Mistral updates Vibe coding agent, boosting benchmark score",
    "source": "The Decoder",
    "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-   "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
-   "tag": "Products",
+   "summary": "An update to Mistral's coding agent Vibe has increased the performance of the Mistral 5 Nano model on a prominent coding agent benchmark.",
+   "tag": "Tools",
    "lab": "Mistral",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-25",
