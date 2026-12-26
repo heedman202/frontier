@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-26",
- "lastRefresh": "2026-12-26T13:43:33.926Z",
+ "lastRefresh": "2026-12-26T18:58:53.614Z",
  "log": [
-  {
-   "at": "2026-12-25T10:55:35.450Z",
-   "summary": "1 updates: News: Study finds AI agents struggle to execute multi-step file edits from meeting videos"
-  },
   {
    "at": "2026-12-25T14:55:56.755Z",
    "summary": "1 updates: News: OpenAI details how personal data and search history shape ChatGPT search results"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-26T13:43:33.926Z",
    "summary": "1 updates: News: Don't push ChatGPT and other chatbots too hard on medical advice, study warns"
+  },
+  {
+   "at": "2026-12-26T18:58:53.614Z",
+   "summary": "1 updates: News: Study finds AI chatbots abandon safe medical advice when users push back"
   }
  ],
  "models": [
@@ -3697,6 +3697,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-26",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "tag": "Science",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-25",
    "title": "Study finds AI agents struggle to execute multi-step file edits from meeting videos",
    "source": "The Decoder",
@@ -5157,17 +5167,6 @@
    "tag": "Tools",
    "lab": "",
    "impact": 1
-  },
-  {
-   "date": "2026-12-17",
-   "title": "OpenAI details Dynamic Weird Machine Programming for real-time cyberattack adaptation",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
-   "summary": "OpenAI described a technique called Dynamic Weird Machine Programming that allows GPT-6 Cyber to adapt exploit code in real time during active attacks.",
-   "tag": "Research",
-   "lab": "OpenAI",
-   "impact": 2,
-   "why": "It showcases advanced automated cybersecurity capabilities and how AI models can dynamically alter code execution against targets."
   }
  ],
  "benchMeta": {
