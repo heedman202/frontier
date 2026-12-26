@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-26",
- "lastRefresh": "2026-12-26T09:41:58.040Z",
+ "lastRefresh": "2026-12-26T09:43:33.436Z",
  "log": [
-  {
-   "at": "2026-12-25T08:23:58.044Z",
-   "summary": "1 updates: News: Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
-  },
   {
    "at": "2026-12-25T08:38:57.555Z",
    "summary": "1 updates: News: Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-26T09:41:58.040Z",
    "summary": "4 updates: News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code; News: Claude Opus 5.6 takes rule-following too far and silently deletes research data;…"
+  },
+  {
+   "at": "2026-12-26T09:43:33.436Z",
+   "summary": "6 updates: Local model: GLM-5.4 (server); Local model: Hunyuan 4.1 Flash (server); News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code"
   }
  ],
  "models": [
@@ -1374,6 +1374,33 @@
     "tier": "phone",
     "goodAt": "A lightweight general-purpose chat model suitable for running locally on consumer hardware.",
     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
+   },
+   {
+    "name": "GLM-5.4",
+    "lab": "Z.ai",
+    "date": "2026-12-01",
+    "license": "custom",
+    "params": "754B",
+    "active": "",
+    "memGB": 453.4,
+    "memEstimated": true,
+    "tier": "server",
+    "goodAt": "Handling complex reasoning, knowledge retrieval, and general assistant conversation.",
+    "url": "https://huggingface.co/zai-org/GLM-5.4",
+    "eci": 157.5
+   },
+   {
+    "name": "Hunyuan 4.1 Flash",
+    "lab": "Tencent",
+    "date": "2026-12-22",
+    "license": "custom",
+    "params": "220B",
+    "active": "",
+    "memGB": 133.2,
+    "memEstimated": true,
+    "tier": "server",
+    "goodAt": "Delivering fast and responsive general-purpose conversational assistance.",
+    "url": "https://huggingface.co/tencent/Hy4.1-flash"
    }
   ],
   "apps": [
