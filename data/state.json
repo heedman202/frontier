@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-26",
- "lastRefresh": "2026-12-26T08:26:57.766Z",
+ "lastRefresh": "2026-12-26T08:41:58.147Z",
  "log": [
-  {
-   "at": "2026-12-25T05:08:38.923Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
-  },
   {
    "at": "2026-12-25T07:08:57.683Z",
    "summary": "0 updates:"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-26T08:26:57.766Z",
    "summary": "2 updates: News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code"
+  },
+  {
+   "at": "2026-12-26T08:41:58.147Z",
+   "summary": "3 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24; News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code"
   }
  ],
  "models": [
@@ -305,8 +305,8 @@
    "date": "2026-09-09",
    "eci": 156.7,
    "open": true,
-   "priceIn": 0.13,
-   "priceOut": 0.59
+   "priceIn": 0.05,
+   "priceOut": 0.24
   },
   {
    "name": "DeepSeek V4.1 Flash 1017",
@@ -3595,7 +3595,7 @@
    "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
    "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app.",
    "tag": "Open models",
-   "lab": "OpenAI",
+   "lab": "Anthropic",
    "impact": 1,
    "rough": true
   },
