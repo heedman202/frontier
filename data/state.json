@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-26",
- "lastRefresh": "2026-12-26T12:28:33.606Z",
+ "lastRefresh": "2026-12-26T13:43:33.926Z",
  "log": [
-  {
-   "at": "2026-12-25T09:55:35.763Z",
-   "summary": "1 updates: News: New text models aim to fool AI detectors into thinking a human wrote the text"
-  },
   {
    "at": "2026-12-25T10:55:35.450Z",
    "summary": "1 updates: News: Study finds AI agents struggle to execute multi-step file edits from meeting videos"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-26T12:28:33.606Z",
    "summary": "1 updates: News: Study reveals AI models generated tens of thousands of fake citations"
+  },
+  {
+   "at": "2026-12-26T13:43:33.926Z",
+   "summary": "1 updates: News: Don't push ChatGPT and other chatbots too hard on medical advice, study warns"
   }
  ],
  "models": [
@@ -3687,6 +3687,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-26",
+   "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+   "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back.",
+   "tag": "Science",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
    "date": "2026-12-25",
    "title": "Study finds AI agents struggle to execute multi-step file edits from meeting videos",
    "source": "The Decoder",
@@ -5158,17 +5168,6 @@
    "lab": "OpenAI",
    "impact": 2,
    "why": "It showcases advanced automated cybersecurity capabilities and how AI models can dynamically alter code execution against targets."
-  },
-  {
-   "date": "2026-12-17",
-   "title": "A look back at AI developments in 2026",
-   "source": "MIT Technology Review",
-   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "summary": "A retrospective highlights how AI was used throughout 2026 for major cyberattacks, solving mathematical problems, and self-improvement, while power remained concentrated among top countries and companies.",
-   "tag": "Research",
-   "lab": "",
-   "impact": 2,
-   "why": "It provides a broad overview of how AI capabilities evolved and were applied across major sectors during the year."
   }
  ],
  "benchMeta": {
