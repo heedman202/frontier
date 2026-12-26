@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-26",
- "lastRefresh": "2026-12-26T19:13:53.732Z",
+ "lastRefresh": "2026-12-26T21:44:11.978Z",
  "log": [
-  {
-   "at": "2026-12-25T17:25:56.226Z",
-   "summary": "2 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24; Price: DeepSeek V4.1 Flash 1017 $0.098/$0.294 → $0.045/$0.25"
-  },
   {
    "at": "2026-12-25T18:10:57.082Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.04/$0.3"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-26T19:13:53.732Z",
    "summary": "1 updates: News: Anthropic's internal \"Model 7\" can solve complex problems without showing its work"
+  },
+  {
+   "at": "2026-12-26T21:44:11.978Z",
+   "summary": "2 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.04/$0.3; News: North Korean crypto hacks are reportedly powered by AI and social engineering"
   }
  ],
  "models": [
@@ -314,8 +314,8 @@
    "date": "2026-10-17",
    "eci": 158.9,
    "open": true,
-   "priceOut": 0.25,
-   "priceIn": 0.045
+   "priceOut": 0.3,
+   "priceIn": 0.04
   },
   {
    "name": "Qwen 3.6 Max (Preview)",
@@ -3717,6 +3717,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-26",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-25",
    "title": "Study finds AI agents struggle to execute multi-step file edits from meeting videos",
    "source": "The Decoder",
@@ -5156,16 +5166,6 @@
    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
    "tag": "Research",
    "lab": "Anthropic",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-18",
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-   "tag": "Products",
-   "lab": "Google",
    "impact": 1
   }
  ],
