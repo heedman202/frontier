@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-26",
- "lastRefresh": "2026-12-26T09:58:33.450Z",
+ "lastRefresh": "2026-12-26T10:28:33.440Z",
  "log": [
-  {
-   "at": "2026-12-25T09:38:58.126Z",
-   "summary": "1 updates: News: New text models aim to fool AI detectors into thinking a human wrote the text"
-  },
   {
    "at": "2026-12-25T09:53:58.155Z",
    "summary": "1 updates: News: New text models aim to fool AI detectors into thinking a human wrote the text"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-26T09:58:33.450Z",
    "summary": "5 updates: News: Researchers isolate a functional reasoning core from Alibaba's Qwen model; News: AI models tested on recreating complex software without source code; News: Mistral updates Vibe coding agent, boosting benchmark score; News: Tencent releases Hy4.1 Flash model for office and computer…"
+  },
+  {
+   "at": "2026-12-26T10:28:33.440Z",
+   "summary": "2 updates: News: Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all; News: Claude Opus 5.6 takes rule-following too far and silently deletes research data"
   }
  ],
  "models": [
@@ -3656,6 +3656,26 @@
    "impact": 1
   },
   {
+   "date": "2026-12-26",
+   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+   "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
+   "tag": "Models",
+   "lab": "Alibaba",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic.",
+   "tag": "Science",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-25",
    "title": "Study finds AI agents struggle to execute multi-step file edits from meeting videos",
    "source": "The Decoder",
@@ -5149,27 +5169,6 @@
    "lab": "",
    "impact": 2,
    "why": "It demonstrates how AI can drastically accelerate historical research by analyzing complex archival text."
-  },
-  {
-   "date": "2026-12-17",
-   "title": "NVIDIA Omniverse Integrates Frontier AI Agents for 3D Simulation Workflows",
-   "source": "NVIDIA",
-   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-   "summary": "Developers are combining advanced AI models with NVIDIA Omniverse libraries to assemble assets, connect physics and rendering, and build simulation applications.",
-   "tag": "Tools",
-   "lab": "NVIDIA",
-   "impact": 2,
-   "why": "It streamlines how developers create complex 3D simulations and virtual environments using AI agents."
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-   "source": "Google",
-   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-   "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights.",
-   "tag": "Open models",
-   "lab": "Google",
-   "impact": 2
   }
  ],
  "benchMeta": {
