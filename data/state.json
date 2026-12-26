@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-25",
- "lastRefresh": "2026-12-25T19:41:13.010Z",
+ "lastRefresh": "2026-12-26T00:11:12.827Z",
  "log": [
-  {
-   "at": "2026-12-24T16:07:52.312Z",
-   "summary": "1 updates: News: Mathematicians criticize Anthropic researcher's automated proofs"
-  },
   {
    "at": "2026-12-24T18:07:52.231Z",
    "summary": "1 updates: News: Rabbit R1 gets a major software update with a new AI agent system"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-25T19:41:13.010Z",
    "summary": "2 updates: News: Researchers release open-source FlashCUA toolkit for real-time computer use by AI; New release: FlashCUA"
+  },
+  {
+   "at": "2026-12-26T00:11:12.827Z",
+   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.04/$0.3 → $0.045/$0.25"
   }
  ],
  "models": [
@@ -314,8 +314,8 @@
    "date": "2026-10-17",
    "eci": 158.9,
    "open": true,
-   "priceOut": 0.3,
-   "priceIn": 0.04
+   "priceOut": 0.25,
+   "priceIn": 0.045
   },
   {
    "name": "Qwen 3.6 Max (Preview)",
