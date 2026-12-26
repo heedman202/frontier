@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-26",
- "lastRefresh": "2026-12-26T08:41:58.147Z",
+ "lastRefresh": "2026-12-26T09:41:58.040Z",
  "log": [
-  {
-   "at": "2026-12-25T07:08:57.683Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-25T08:23:58.044Z",
    "summary": "1 updates: News: Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-26T08:41:58.147Z",
    "summary": "3 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24; News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code"
+  },
+  {
+   "at": "2026-12-26T09:41:58.040Z",
+   "summary": "4 updates: News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code; News: Claude Opus 5.6 takes rule-following too far and silently deletes research data;…"
   }
  ],
  "models": [
@@ -3600,6 +3600,28 @@
    "rough": true
   },
   {
+   "date": "2026-12-26",
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic.",
+   "tag": "Science",
+   "lab": "Anthropic",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+   "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
+   "tag": "Products",
+   "lab": "Mistral",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-25",
    "title": "Study finds AI agents struggle to execute multi-step file edits from meeting videos",
    "source": "The Decoder",
@@ -5113,26 +5135,6 @@
    "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights.",
    "tag": "Open models",
    "lab": "Google",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Hugging Face releases Granite Switch 4.1.2",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "summary": "Hugging Face has released the Granite Switch 4.1.2 model to help augment frontier AI models.",
-   "tag": "Models",
-   "lab": "Hugging Face",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Mistral releases two new open-weight AI models",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "summary": "French startup Mistral has launched two smaller open-weight AI models designed to match the efficiency and performance of competitors.",
-   "tag": "Open models",
-   "lab": "Mistral",
    "impact": 2
   }
  ],
