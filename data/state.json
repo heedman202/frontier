@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-26",
- "lastRefresh": "2026-12-26T07:11:58.169Z",
+ "lastRefresh": "2026-12-26T08:11:57.516Z",
  "log": [
-  {
-   "at": "2026-12-25T01:08:38.536Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
-  },
   {
    "at": "2026-12-25T04:08:38.708Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-26T07:11:58.169Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-26T08:11:57.516Z",
+   "summary": "1 updates: News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact"
   }
  ],
  "models": [
@@ -3578,6 +3578,17 @@
  ],
  "news": [
   {
+   "date": "2026-12-26",
+   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual…",
+   "tag": "Research",
+   "lab": "Alibaba",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-25",
    "title": "Study finds AI agents struggle to execute multi-step file edits from meeting videos",
    "source": "The Decoder",
@@ -5124,17 +5135,6 @@
    "impact": 2,
    "why": "It highlights real-world disruptions caused by sophisticated AI-driven cyber attacks on critical infrastructure.",
    "status": "reported"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Thinking Machines launches real-time AI model",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-   "summary": "Thinking Machines has released its real-time AI model in a limited preview, months after its initial announcement.",
-   "tag": "Models",
-   "lab": "Thinking Machines",
-   "impact": 2,
-   "why": "It introduces a new real-time artificial intelligence model from an emerging lab."
   }
  ],
  "benchMeta": {
