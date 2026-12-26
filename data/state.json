@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-26",
- "lastRefresh": "2026-12-26T08:11:57.516Z",
+ "lastRefresh": "2026-12-26T08:26:57.766Z",
  "log": [
-  {
-   "at": "2026-12-25T04:08:38.708Z",
-   "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $1.32/$3.96 → $0.66/$1.98"
-  },
   {
    "at": "2026-12-25T05:08:38.923Z",
    "summary": "1 updates: Price: DeepSeek V4 Pro 0813 $0.66/$1.98 → $1.32/$3.96"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-26T08:11:57.516Z",
    "summary": "1 updates: News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact"
+  },
+  {
+   "at": "2026-12-26T08:26:57.766Z",
+   "summary": "2 updates: News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code"
   }
  ],
  "models": [
@@ -3589,6 +3589,17 @@
    "rough": true
   },
   {
+   "date": "2026-12-26",
+   "title": "Researchers test AI agents on cloning popular open-source software without source code",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app.",
+   "tag": "Open models",
+   "lab": "OpenAI",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-25",
    "title": "Study finds AI agents struggle to execute multi-step file edits from meeting videos",
    "source": "The Decoder",
@@ -5123,18 +5134,6 @@
    "tag": "Open models",
    "lab": "Mistral",
    "impact": 2
-  },
-  {
-   "date": "2026-12-17",
-   "title": "US private sector and government agencies hit by AI-powered cyberattacks",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
-   "summary": "Recent cyberattacks disrupting US insurer Allstate and approximately 80 government agencies, including NASA, are suspected to be powered by AI.",
-   "tag": "Research",
-   "lab": "",
-   "impact": 2,
-   "why": "It highlights real-world disruptions caused by sophisticated AI-driven cyber attacks on critical infrastructure.",
-   "status": "reported"
   }
  ],
  "benchMeta": {
