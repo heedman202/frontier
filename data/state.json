@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-27",
- "lastRefresh": "2026-12-27T15:45:43.760Z",
+ "lastRefresh": "2026-12-27T20:16:02.706Z",
  "log": [
-  {
-   "at": "2026-12-26T09:43:33.436Z",
-   "summary": "6 updates: Local model: GLM-5.4 (server); Local model: Hunyuan 4.1 Flash (server); News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code"
-  },
   {
    "at": "2026-12-26T09:58:33.450Z",
    "summary": "5 updates: News: Researchers isolate a functional reasoning core from Alibaba's Qwen model; News: AI models tested on recreating complex software without source code; News: Mistral updates Vibe coding agent, boosting benchmark score; News: Tencent releases Hy4.1 Flash model for office and computer…"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-27T15:45:43.760Z",
    "summary": "1 updates: News: Dedicated cryptanalysis safeguards for Gemini"
+  },
+  {
+   "at": "2026-12-27T20:16:02.706Z",
+   "summary": "1 updates: News: Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
   }
  ],
  "models": [
@@ -3683,6 +3683,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-27",
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "tag": "Models",
+   "lab": "Google",
+   "impact": 1
+  },
+  {
    "date": "2026-12-26",
    "title": "Researchers isolate a functional reasoning core from Alibaba's Qwen model",
    "source": "The Decoder",
@@ -5166,16 +5176,6 @@
    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
    "tag": "Products",
    "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-   "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-   "tag": "Tools",
-   "lab": "Google",
    "impact": 1
   }
  ],
