@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-27",
- "lastRefresh": "2026-12-27T11:30:23.367Z",
+ "lastRefresh": "2026-12-27T11:45:23.452Z",
  "log": [
-  {
-   "at": "2026-12-26T08:11:57.516Z",
-   "summary": "1 updates: News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact"
-  },
   {
    "at": "2026-12-26T08:26:57.766Z",
    "summary": "2 updates: News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-27T11:30:23.367Z",
    "summary": "1 updates: News: Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"
+  },
+  {
+   "at": "2026-12-27T11:45:23.452Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -3641,17 +3641,6 @@
    "lab": "Tencent",
    "impact": 2,
    "why": "It gives users an easy way to create and modify immersive 3D environments using simple text or images."
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
-   "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing.",
-   "tag": "Products",
-   "lab": "OpenAI",
-   "impact": 1,
-   "rough": true
   },
   {
    "date": "2026-12-26",
