@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-27",
- "lastRefresh": "2026-12-27T14:30:43.745Z",
+ "lastRefresh": "2026-12-27T15:15:43.557Z",
  "log": [
-  {
-   "at": "2026-12-26T08:41:58.147Z",
-   "summary": "3 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24; News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code"
-  },
   {
    "at": "2026-12-26T09:41:58.040Z",
    "summary": "4 updates: News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code; News: Claude Opus 5.6 takes rule-following too far and silently deletes research data;…"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-27T14:30:43.745Z",
    "summary": "2 updates: News: \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts; News: Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"
+  },
+  {
+   "at": "2026-12-27T15:15:43.557Z",
+   "summary": "1 updates: News: AI models struggle to match human humor in cartoon caption contest"
   }
  ],
  "models": [
@@ -3663,6 +3663,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-27",
+   "title": "AI models struggle to match human humor in cartoon caption contest",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+   "summary": "In a recent test, an AI model lost to human finalists in a cartoon caption contest most of the time because it fell short on brevity and clarity, though AI judges tended to favor AI-written humor.",
+   "tag": "Research",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-26",
    "title": "Researchers isolate a functional reasoning core from Alibaba's Qwen model",
    "source": "The Decoder",
@@ -5166,16 +5176,6 @@
    "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices.",
    "tag": "Models",
    "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-   "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance.",
-   "tag": "Products",
-   "lab": "Microsoft",
    "impact": 1
   }
  ],
