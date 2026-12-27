@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-27",
- "lastRefresh": "2026-12-27T11:45:23.452Z",
+ "lastRefresh": "2026-12-27T14:30:43.745Z",
  "log": [
-  {
-   "at": "2026-12-26T08:26:57.766Z",
-   "summary": "2 updates: News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code"
-  },
   {
    "at": "2026-12-26T08:41:58.147Z",
    "summary": "3 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24; News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-27T11:45:23.452Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-27T14:30:43.745Z",
+   "summary": "2 updates: News: \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts; News: Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"
   }
  ],
  "models": [
@@ -3643,6 +3643,26 @@
    "why": "It gives users an easy way to create and modify immersive 3D environments using simple text or images."
   },
   {
+   "date": "2026-12-27",
+   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor.",
+   "tag": "Research",
+   "lab": "Meta",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+   "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing.",
+   "tag": "Products",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
    "date": "2026-12-26",
    "title": "Researchers isolate a functional reasoning core from Alibaba's Qwen model",
    "source": "The Decoder",
@@ -5156,16 +5176,6 @@
    "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance.",
    "tag": "Products",
    "lab": "Microsoft",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-18",
-   "title": "OpenAI details Intelligent UI framework for ChatGPT",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "summary": "OpenAI explained how it built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "tag": "Tools",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
