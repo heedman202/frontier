@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-27",
- "lastRefresh": "2026-12-27T15:15:43.557Z",
+ "lastRefresh": "2026-12-27T15:45:43.760Z",
  "log": [
-  {
-   "at": "2026-12-26T09:41:58.040Z",
-   "summary": "4 updates: News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code; News: Claude Opus 5.6 takes rule-following too far and silently deletes research data;…"
-  },
   {
    "at": "2026-12-26T09:43:33.436Z",
    "summary": "6 updates: Local model: GLM-5.4 (server); Local model: Hunyuan 4.1 Flash (server); News: Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact; News: Researchers test AI agents on cloning popular open-source software without source code"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-27T15:15:43.557Z",
    "summary": "1 updates: News: AI models struggle to match human humor in cartoon caption contest"
+  },
+  {
+   "at": "2026-12-27T15:45:43.760Z",
+   "summary": "1 updates: News: Dedicated cryptanalysis safeguards for Gemini"
   }
  ],
  "models": [
@@ -3644,6 +3644,16 @@
   },
   {
    "date": "2026-12-27",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "source": "Google DeepMind",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "summary": "",
+   "tag": "Tools",
+   "lab": "Google",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-27",
    "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
    "source": "The Decoder",
    "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
@@ -5166,16 +5176,6 @@
    "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
    "tag": "Tools",
    "lab": "Google",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-18",
-   "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
-   "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices.",
-   "tag": "Models",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
