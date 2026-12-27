@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-27",
- "lastRefresh": "2026-12-27T10:00:23.599Z",
+ "lastRefresh": "2026-12-27T10:45:23.359Z",
  "log": [
-  {
-   "at": "2026-12-26T02:41:33.504Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.04/$0.3"
-  },
   {
    "at": "2026-12-26T04:26:34.905Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.04/$0.3 → $0.045/$0.25"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-27T10:00:23.599Z",
    "summary": "1 updates: News: Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"
+  },
+  {
+   "at": "2026-12-27T10:45:23.359Z",
+   "summary": "2 updates: News: Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows; News: Tencent's Hy World 3 turns text or images into editable 3D worlds"
   }
  ],
  "models": [
@@ -3624,6 +3624,17 @@
    "rough": true
   },
   {
+   "date": "2026-12-27",
+   "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+   "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around.",
+   "tag": "Models",
+   "lab": "NVIDIA",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-26",
    "title": "Researchers isolate a functional reasoning core from Alibaba's Qwen model",
    "source": "The Decoder",
@@ -5157,16 +5168,6 @@
    "summary": "OpenAI is tracking how humans oversee its Codex model during experimental design and how often researchers can spot the model's choices.",
    "tag": "Research",
    "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Google highlights its 2026 research progress for the agentic era",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "summary": "Google reflects on a year of research advancements that shaped how people solve problems and create with AI.",
-   "tag": "Research",
-   "lab": "Google",
    "impact": 1
   }
  ],
