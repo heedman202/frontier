@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-28",
- "lastRefresh": "2026-12-28T11:17:07.461Z",
+ "lastRefresh": "2026-12-28T12:32:08.830Z",
  "log": [
-  {
-   "at": "2026-12-26T19:13:53.732Z",
-   "summary": "1 updates: News: Anthropic's internal \"Model 7\" can solve complex problems without showing its work"
-  },
   {
    "at": "2026-12-26T21:44:11.978Z",
    "summary": "2 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.04/$0.3; News: North Korean crypto hacks are reportedly powered by AI and social engineering"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-28T11:17:07.461Z",
    "summary": "2 updates: News: AI agents and AI-assisted reviews shape statistical methods in science; News: DeepMind researchers say AI agents still struggle with collaborative work"
+  },
+  {
+   "at": "2026-12-28T12:32:08.830Z",
+   "summary": "2 updates: News: The AI race to where?; News: Google will ban AI agents from accessing its ad manager platforms starting in January 2027"
   }
  ],
  "models": [
@@ -3643,6 +3643,26 @@
    "why": "It provides insight into the current coordination limits of AI agents compared to human teams."
   },
   {
+   "date": "2026-12-28",
+   "title": "The AI race to where?",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards…",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents.",
+   "tag": "Products",
+   "lab": "Google",
+   "impact": 1
+  },
+  {
    "date": "2026-12-27",
    "title": "OpenAI model solves advanced math conjecture",
    "source": "The Decoder",
@@ -5157,28 +5177,6 @@
    "lab": "Google",
    "impact": 2,
    "why": "It offers top-tier reasoning capabilities at a fraction of the cost, making advanced AI agents more practical to run."
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Europe purchases Greyshark drones for underwater infrastructure protection",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-   "summary": "Europe has bought Greyshark drones capable of using specialized acoustic communication to protect subsea internet cables and map naval mines.",
-   "tag": "Robotics",
-   "lab": "",
-   "impact": 2,
-   "why": "It shows advanced acoustic communication techniques being deployed for autonomous underwater defense and monitoring tasks."
-  },
-  {
-   "date": "2026-12-18",
-   "title": "OpenAI brings Skydive voice control to Windows",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "summary": "OpenAI expanded its Skydive voice control feature from macOS to the ChatGPT desktop app for Windows, while temporarily opening access to more affordable subscription tiers.",
-   "tag": "Products",
-   "lab": "OpenAI",
-   "impact": 2,
-   "why": "It brings advanced real-time voice control capabilities to a broader desktop audience."
   }
  ],
  "benchMeta": {
