@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-28",
- "lastRefresh": "2026-12-28T09:32:08.141Z",
+ "lastRefresh": "2026-12-28T10:32:07.521Z",
  "log": [
-  {
-   "at": "2026-12-26T13:43:33.926Z",
-   "summary": "1 updates: News: Don't push ChatGPT and other chatbots too hard on medical advice, study warns"
-  },
   {
    "at": "2026-12-26T18:58:53.614Z",
    "summary": "1 updates: News: Study finds AI chatbots abandon safe medical advice when users push back"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-28T09:32:08.141Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.098/$0.294 → $0.04/$0.3"
+  },
+  {
+   "at": "2026-12-28T10:32:07.521Z",
+   "summary": "1 updates: News: AI agents and AI-assisted peer reviews are standardizing statistical methods across science"
   }
  ],
  "models": [
@@ -3621,6 +3621,17 @@
  ],
  "news": [
   {
+   "date": "2026-12-28",
+   "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+   "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026.",
+   "tag": "Science",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-27",
    "title": "OpenAI model solves advanced math conjecture",
    "source": "The Decoder",
@@ -5166,16 +5177,6 @@
    "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs.",
    "tag": "Tools",
    "lab": "Google",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "tag": "Products",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
