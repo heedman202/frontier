@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-28",
- "lastRefresh": "2026-12-28T07:01:44.477Z",
+ "lastRefresh": "2026-12-28T09:32:08.141Z",
  "log": [
-  {
-   "at": "2026-12-26T12:28:33.606Z",
-   "summary": "1 updates: News: Study reveals AI models generated tens of thousands of fake citations"
-  },
   {
    "at": "2026-12-26T13:43:33.926Z",
    "summary": "1 updates: News: Don't push ChatGPT and other chatbots too hard on medical advice, study warns"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-28T07:01:44.477Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-28T09:32:08.141Z",
+   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.098/$0.294 → $0.04/$0.3"
   }
  ],
  "models": [
@@ -314,8 +314,8 @@
    "date": "2026-10-17",
    "eci": 158.9,
    "open": true,
-   "priceOut": 0.294,
-   "priceIn": 0.098
+   "priceOut": 0.3,
+   "priceIn": 0.04
   },
   {
    "name": "Qwen 3.6 Max (Preview)",
