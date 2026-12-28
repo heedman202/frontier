@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-28",
- "lastRefresh": "2026-12-28T15:17:36.794Z",
+ "lastRefresh": "2026-12-28T18:47:36.551Z",
  "log": [
-  {
-   "at": "2026-12-27T00:59:30.357Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.04/$0.3"
-  },
   {
    "at": "2026-12-27T07:14:54.424Z",
    "summary": "0 updates:"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-28T15:17:36.794Z",
    "summary": "1 updates: News: Users could be liable for what AI agents do, even when they have little control over them"
+  },
+  {
+   "at": "2026-12-28T18:47:36.551Z",
+   "summary": "3 updates: News: 6 ways to stick to your 2027 resolutions with Search; News: Vague prompts are holding your AI coding agent back, new benchmark shows; News: Anthropic faces criticism over hidden data collection in Claude apps"
   }
  ],
  "models": [
@@ -3644,6 +3644,16 @@
   },
   {
    "date": "2026-12-28",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "source": "Google",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+   "tag": "Tools",
+   "lab": "Google",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-28",
    "title": "The AI race to where?",
    "source": "The Verge",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
@@ -3690,6 +3700,26 @@
    "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests.",
    "tag": "Research",
    "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+   "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count.",
+   "tag": "Models",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+   "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading…",
+   "tag": "Products",
+   "lab": "Anthropic",
    "impact": 1
   },
   {
@@ -5141,39 +5171,6 @@
    "lab": "Meta",
    "impact": 2,
    "why": "It gives developers a new specialized component for building responsive, real-time voice applications."
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Mistral releases Mistral 5 Flash and Nano open-weight models",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-   "summary": "Mistral has launched two new open-weight models, Mistral 5 Flash and Nano, with the Flash version scoring 40 on the Artificial Analysis Intelligence Index.",
-   "tag": "Open models",
-   "lab": "Mistral",
-   "impact": 2,
-   "why": "It introduces a powerful new open model option that outperforms previous larger versions while remaining lightweight."
-  },
-  {
-   "date": "2026-12-18",
-   "title": "AI agents struggle with social awareness in new benchmark",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-   "summary": "Scale Labs introduced PSI Bench to test how AI agents manage everyday tasks across several weeks, including calendar scheduling and group chats. The highest-performing model, GPT-6.3 Astra, completed only about 52 percent of the tasks, often failing to recognize social cues or confirm actions before taking them.",
-   "tag": "Research",
-   "lab": "Scale Labs",
-   "impact": 2,
-   "why": "It highlights persistent weaknesses in how frontier AI models handle real-world tasks and social expectations over extended periods."
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Anthropic offers grants for scientists to test AI biology discoveries",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "summary": "Anthropic is offering up to $100 million in grants to encourage human scientists to test tens of thousands of potential biology discoveries generated by its Claude AI agents.",
-   "tag": "Science",
-   "lab": "Anthropic",
-   "impact": 2,
-   "why": "It bridges the gap between AI-generated scientific hypotheses and real-world laboratory validation on a massive scale."
   }
  ],
  "benchMeta": {
