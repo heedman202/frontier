@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-28",
- "lastRefresh": "2026-12-28T10:32:07.521Z",
+ "lastRefresh": "2026-12-28T11:17:07.461Z",
  "log": [
-  {
-   "at": "2026-12-26T18:58:53.614Z",
-   "summary": "1 updates: News: Study finds AI chatbots abandon safe medical advice when users push back"
-  },
   {
    "at": "2026-12-26T19:13:53.732Z",
    "summary": "1 updates: News: Anthropic's internal \"Model 7\" can solve complex problems without showing its work"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-28T10:32:07.521Z",
    "summary": "1 updates: News: AI agents and AI-assisted peer reviews are standardizing statistical methods across science"
+  },
+  {
+   "at": "2026-12-28T11:17:07.461Z",
+   "summary": "2 updates: News: AI agents and AI-assisted reviews shape statistical methods in science; News: DeepMind researchers say AI agents still struggle with collaborative work"
   }
  ],
  "models": [
@@ -3622,14 +3622,25 @@
  "news": [
   {
    "date": "2026-12-28",
-   "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+   "title": "AI agents and AI-assisted reviews shape statistical methods in science",
    "source": "The Decoder",
    "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
-   "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026.",
-   "tag": "Science",
+   "summary": "A study of 1.4 million preprints found that the use of specific statistical methods on arXiv rose significantly as AI agents and AI-assisted peer reviews influenced scientists' choices.",
+   "tag": "Research",
    "lab": "",
-   "impact": 1,
-   "rough": true
+   "impact": 2,
+   "why": "It shows how AI tools are actively shifting standard practices across scientific research."
+  },
+  {
+   "date": "2026-12-28",
+   "title": "DeepMind researchers say AI agents still struggle with collaborative work",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+   "summary": "Google DeepMind researchers found that current AI models excel at individual tasks but struggle to work together, which may explain why AI has not yet broadly impacted the economy.",
+   "tag": "Research",
+   "lab": "Google DeepMind",
+   "impact": 2,
+   "why": "It provides insight into the current coordination limits of AI agents compared to human teams."
   },
   {
    "date": "2026-12-27",
@@ -5168,16 +5179,6 @@
    "lab": "OpenAI",
    "impact": 2,
    "why": "It brings advanced real-time voice control capabilities to a broader desktop audience."
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-   "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs.",
-   "tag": "Tools",
-   "lab": "Google",
-   "impact": 1
   }
  ],
  "benchMeta": {
