@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-28",
- "lastRefresh": "2026-12-28T18:47:36.551Z",
+ "lastRefresh": "2026-12-28T20:48:04.616Z",
  "log": [
-  {
-   "at": "2026-12-27T07:14:54.424Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-27T10:00:23.599Z",
    "summary": "1 updates: News: Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-28T18:47:36.551Z",
    "summary": "3 updates: News: 6 ways to stick to your 2027 resolutions with Search; News: Vague prompts are holding your AI coding agent back, new benchmark shows; News: Anthropic faces criticism over hidden data collection in Claude apps"
+  },
+  {
+   "at": "2026-12-28T20:48:04.616Z",
+   "summary": "1 updates: News: Perplexity uses a word-guessing game to test AI models"
   }
  ],
  "models": [
@@ -3723,6 +3723,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-28",
+   "title": "Perplexity uses a word-guessing game to test AI models",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "summary": "Perplexity offers a new way to measure the capabilities of top AI models by seeing how well they can play a word-guessing game.",
+   "tag": "Research",
+   "lab": "Perplexity",
+   "impact": 1
+  },
+  {
    "date": "2026-12-27",
    "title": "OpenAI model solves advanced math conjecture",
    "source": "The Decoder",
@@ -5160,17 +5170,6 @@
    "lab": "Perplexity",
    "impact": 2,
    "why": "It gives software developers an alternative agent-based tool for writing and managing code without being locked into a single AI model."
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Meta releases Muse Realtime Voice model",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
-   "summary": "Meta has introduced Muse Realtime Voice, a new voice model designed to handle speech generation while a separate text model processes heavy tasks.",
-   "tag": "Models",
-   "lab": "Meta",
-   "impact": 2,
-   "why": "It gives developers a new specialized component for building responsive, real-time voice applications."
   }
  ],
  "benchMeta": {
