@@ -1,11 +1,7 @@
 {
- "asOf": "2026-12-27",
- "lastRefresh": "2026-12-27T22:16:02.697Z",
+ "asOf": "2026-12-28",
+ "lastRefresh": "2026-12-28T07:01:44.477Z",
  "log": [
-  {
-   "at": "2026-12-26T10:28:33.440Z",
-   "summary": "2 updates: News: Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all; News: Claude Opus 5.6 takes rule-following too far and silently deletes research data"
-  },
   {
    "at": "2026-12-26T12:28:33.606Z",
    "summary": "1 updates: News: Study reveals AI models generated tens of thousands of fake citations"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-27T22:16:02.697Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.04/$0.3 → $0.098/$0.294"
+  },
+  {
+   "at": "2026-12-28T07:01:44.477Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -5183,27 +5183,27 @@
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2026-12-27"
+   "checked": "2026-12-28"
   }
  },
  "metr": [
