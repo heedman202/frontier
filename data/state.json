@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-28",
- "lastRefresh": "2026-12-28T21:48:04.796Z",
+ "lastRefresh": "2026-12-28T22:03:04.929Z",
  "log": [
-  {
-   "at": "2026-12-27T10:45:23.359Z",
-   "summary": "2 updates: News: Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows; News: Tencent's Hy World 3 turns text or images into editable 3D worlds"
-  },
   {
    "at": "2026-12-27T11:00:23.676Z",
    "summary": "3 updates: News: Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows; News: Tencent's Hy World 3 turns text or images into editable 3D worlds; News: OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-28T21:48:04.796Z",
    "summary": "2 updates: Local model score: Qwen3.8 27B 150.8; Local model score: gpt-oss-120b 139.5"
+  },
+  {
+   "at": "2026-12-28T22:03:04.929Z",
+   "summary": "1 updates: News: When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
   }
  ],
  "models": [
@@ -3733,6 +3733,17 @@
    "impact": 1
   },
   {
+   "date": "2026-12-28",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "tag": "Tools",
+   "lab": "OpenAI",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-27",
    "title": "OpenAI model solves advanced math conjecture",
    "source": "The Decoder",
@@ -5159,17 +5170,6 @@
    "lab": "Nous Research",
    "impact": 2,
    "why": "It brings open-source AI agent capabilities, including voice interactions and multi-agent discussions, directly to mobile platforms."
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Perplexity launches coding agents for engineers",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-   "summary": "Perplexity has introduced Perplexity for Engineering, a set of coding agents designed to assist software developers. The new tool competes directly with developer-focused systems like Claude Code and OpenAI's Codex.",
-   "tag": "Tools",
-   "lab": "Perplexity",
-   "impact": 2,
-   "why": "It gives software developers an alternative agent-based tool for writing and managing code without being locked into a single AI model."
   }
  ],
  "benchMeta": {
