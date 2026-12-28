@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-28",
- "lastRefresh": "2026-12-28T13:17:09.001Z",
+ "lastRefresh": "2026-12-28T15:17:36.794Z",
  "log": [
-  {
-   "at": "2026-12-26T23:44:11.843Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.04/$0.3 → $0.045/$0.25"
-  },
   {
    "at": "2026-12-27T00:59:30.357Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.045/$0.25 → $0.04/$0.3"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-28T13:17:09.001Z",
    "summary": "2 updates: News: I’m ready to hand my inbox over to AI; News: 2026 was the year that AI changed security forever"
+  },
+  {
+   "at": "2026-12-28T15:17:36.794Z",
+   "summary": "1 updates: News: Users could be liable for what AI agents do, even when they have little control over them"
   }
  ],
  "models": [
@@ -3683,6 +3683,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-28",
+   "title": "Users could be liable for what AI agents do, even when they have little control over them",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+   "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests.",
+   "tag": "Research",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-27",
    "title": "OpenAI model solves advanced math conjecture",
    "source": "The Decoder",
@@ -5164,17 +5174,6 @@
    "lab": "Anthropic",
    "impact": 2,
    "why": "It bridges the gap between AI-generated scientific hypotheses and real-world laboratory validation on a massive scale."
-  },
-  {
-   "date": "2026-12-18",
-   "title": "OpenAI updates ChatGPT with live video chat",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "summary": "OpenAI has introduced a live video chat feature for ChatGPT, powered by a new model named GPT-Live-1.2.",
-   "tag": "Products",
-   "lab": "OpenAI",
-   "impact": 2,
-   "why": "It brings real-time visual understanding and conversational video capabilities to a widely used assistant."
   }
  ],
  "benchMeta": {
