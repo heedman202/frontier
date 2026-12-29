@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-29",
- "lastRefresh": "2026-12-29T07:03:41.681Z",
+ "lastRefresh": "2026-12-29T08:18:41.551Z",
  "log": [
-  {
-   "at": "2026-12-27T11:45:23.452Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-27T14:30:43.745Z",
    "summary": "2 updates: News: \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts; News: Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-29T07:03:41.681Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-29T08:18:41.551Z",
+   "summary": "1 updates: Price: Inkling 2 Small $0.15/$0.5 → $0.19/$1.5"
   }
  ],
  "models": [
@@ -454,8 +454,8 @@
    "date": "2026-11-05",
    "eci": 158.5,
    "open": true,
-   "priceIn": 0.15,
-   "priceOut": 0.5
+   "priceIn": 0.19,
+   "priceOut": 1.5
   },
   {
    "name": "GPT-6.3 Astra",
