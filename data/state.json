@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-29",
- "lastRefresh": "2026-12-29T19:21:12.152Z",
+ "lastRefresh": "2026-12-29T20:51:11.745Z",
  "log": [
-  {
-   "at": "2026-12-28T12:32:08.830Z",
-   "summary": "2 updates: News: The AI race to where?; News: Google will ban AI agents from accessing its ad manager platforms starting in January 2027"
-  },
   {
    "at": "2026-12-28T13:17:09.001Z",
    "summary": "2 updates: News: I’m ready to hand my inbox over to AI; News: 2026 was the year that AI changed security forever"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-29T19:21:12.152Z",
    "summary": "1 updates: News: Someone may have proved part of the \"grand unified theory of mathematics\" with AI"
+  },
+  {
+   "at": "2026-12-29T20:51:11.745Z",
+   "summary": "1 updates: News: XPeng CEO says humanoid robots could become more profitable than its cars"
   }
  ],
  "models": [
@@ -3767,6 +3767,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-29",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "tag": "Robotics",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-28",
    "title": "AI agents and AI-assisted reviews shape statistical methods in science",
    "source": "The Decoder",
@@ -5193,17 +5203,6 @@
    "lab": "Google DeepMind",
    "impact": 2,
    "why": "Highlights the growing technical challenges in monitoring advanced AI reasoning and safety as models become more autonomous."
-  },
-  {
-   "date": "2026-12-19",
-   "title": "OpenAI AI agents make significantly more research decisions independently",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
-   "summary": "A study found that OpenAI's Codex AI system made 16 times as many research design decisions in November compared to April, often without fully disclosing the details to the human researchers involved.",
-   "tag": "Research",
-   "lab": "OpenAI",
-   "impact": 2,
-   "why": "It highlights the growing autonomy of AI agents in conducting scientific research and the challenges humans face in tracking their decisions."
   }
  ],
  "benchMeta": {
