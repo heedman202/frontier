@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-29",
- "lastRefresh": "2026-12-29T10:19:03.080Z",
+ "lastRefresh": "2026-12-29T11:34:03.403Z",
  "log": [
-  {
-   "at": "2026-12-27T15:45:43.760Z",
-   "summary": "1 updates: News: Dedicated cryptanalysis safeguards for Gemini"
-  },
   {
    "at": "2026-12-27T20:16:02.706Z",
    "summary": "1 updates: News: Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-29T10:19:03.080Z",
    "summary": "2 updates: News: AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest; News: Amazon's Health AI points out potential security flaws in its own code"
+  },
+  {
+   "at": "2026-12-29T11:34:03.403Z",
+   "summary": "1 updates: News: Anthropic removes Claude feature that silently scanned your devices"
   }
  ],
  "models": [
@@ -3652,6 +3652,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-29",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable,…",
+   "tag": "Products",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-28",
    "title": "AI agents and AI-assisted reviews shape statistical methods in science",
    "source": "The Decoder",
@@ -5158,16 +5168,6 @@
    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make…",
    "tag": "Products",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-19",
-   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-   "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen.",
-   "tag": "Products",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
