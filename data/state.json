@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-29",
- "lastRefresh": "2026-12-29T16:35:20.768Z",
+ "lastRefresh": "2026-12-29T18:36:11.742Z",
  "log": [
-  {
-   "at": "2026-12-28T10:32:07.521Z",
-   "summary": "1 updates: News: AI agents and AI-assisted peer reviews are standardizing statistical methods across science"
-  },
   {
    "at": "2026-12-28T11:17:07.461Z",
    "summary": "2 updates: News: AI agents and AI-assisted reviews shape statistical methods in science; News: DeepMind researchers say AI agents still struggle with collaborative work"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-29T16:35:20.768Z",
    "summary": "2 updates: News: Nvidia’s biggest startup bets since 2023, from AI labs to robots; News: AI will get cheaper to use, and pricier to build, in 2027"
+  },
+  {
+   "at": "2026-12-29T18:36:11.742Z",
+   "summary": "3 updates: News: 60 of our biggest announcements in 2026; News: The latest AI news we announced in December 2026; News: Hacker steals code from two of Google's Gemini AI models"
   }
  ],
  "models": [
@@ -3678,6 +3678,26 @@
   },
   {
    "date": "2026-12-29",
+   "title": "60 of our biggest announcements in 2026",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "tag": "Models",
+   "lab": "Google",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-29",
+   "title": "The latest AI news we announced in December 2026",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "summary": "Here are Google’s latest AI updates from December 2026",
+   "tag": "Tools",
+   "lab": "Google",
+   "impact": 2
+  },
+  {
+   "date": "2026-12-29",
    "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
    "source": "The Decoder",
    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
@@ -3724,6 +3744,16 @@
    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
    "tag": "Tools",
    "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Hacker steals code from two of Google's Gemini AI models",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data.",
+   "tag": "Models",
+   "lab": "Google",
    "impact": 1
   },
   {
@@ -5173,36 +5203,6 @@
    "summary": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs.",
    "tag": "Models",
    "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
-   "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training.",
-   "tag": "Research",
-   "lab": "Anthropic",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-   "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay…",
-   "tag": "Research",
-   "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
-   "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day.",
-   "tag": "Research",
-   "lab": "Anthropic",
    "impact": 1
   }
  ],
