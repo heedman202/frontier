@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-28",
- "lastRefresh": "2026-12-28T22:18:04.708Z",
+ "lastRefresh": "2026-12-29T01:18:22.002Z",
  "log": [
-  {
-   "at": "2026-12-27T11:15:23.489Z",
-   "summary": "3 updates: News: Tencent releases tool to turn images and text into 3D worlds; New release: Hy World 3; News: OpenAI model solves advanced math conjecture"
-  },
   {
    "at": "2026-12-27T11:30:23.367Z",
    "summary": "1 updates: News: Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-28T22:18:04.708Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-29T01:18:22.002Z",
+   "summary": "2 updates: News: AI’s gift to workers in 2027 could be more security holes to patch; News: When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
   }
  ],
  "models": [
@@ -3733,6 +3733,26 @@
    "impact": 1
   },
   {
+   "date": "2026-12-28",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-28",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "tag": "Tools",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
    "date": "2026-12-27",
    "title": "OpenAI model solves advanced math conjecture",
    "source": "The Decoder",
@@ -5148,17 +5168,6 @@
    "tag": "Tools",
    "lab": "",
    "impact": 1
-  },
-  {
-   "date": "2026-12-18",
-   "title": "Nous Research launches Hermes agent app for mobile devices",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
-   "summary": "Nous Research released Hermes Mobile, an official app for iPhone, iPad, and Android. The app allows users to interact with the open-source Hermes agent through voice conversations, automated routines, and multi-agent group chats.",
-   "tag": "Products",
-   "lab": "Nous Research",
-   "impact": 2,
-   "why": "It brings open-source AI agent capabilities, including voice interactions and multi-agent discussions, directly to mobile platforms."
   }
  ],
  "benchMeta": {
