@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-29",
- "lastRefresh": "2026-12-29T23:06:12.074Z",
+ "lastRefresh": "2026-12-29T23:51:34.261Z",
  "log": [
-  {
-   "at": "2026-12-28T15:17:36.794Z",
-   "summary": "1 updates: News: Users could be liable for what AI agents do, even when they have little control over them"
-  },
   {
    "at": "2026-12-28T18:47:36.551Z",
    "summary": "3 updates: News: 6 ways to stick to your 2027 resolutions with Search; News: Vague prompts are holding your AI coding agent back, new benchmark shows; News: Anthropic faces criticism over hidden data collection in Claude apps"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-29T23:06:12.074Z",
    "summary": "1 updates: News: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+  },
+  {
+   "at": "2026-12-29T23:51:34.261Z",
+   "summary": "1 updates: News: We dug, we pestered, we published: our favorite scoops of 2026"
   }
  ],
  "models": [
@@ -3787,6 +3787,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-29",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-28",
    "title": "AI agents and AI-assisted reviews shape statistical methods in science",
    "source": "The Decoder",
@@ -5191,17 +5201,6 @@
    "lab": "Meta",
    "impact": 2,
    "why": "It brings top-tier AI performance to standard consumer hardware, making capable open models much cheaper and easier to run independently."
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Anthropic releases Rattle to verify code safety",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-   "summary": "Anthropic has introduced Rattle, a programming language inspired by Rust that aims to formally verify code correctness all the way down to machine code. The experimental project is designed for a future where AI models generate the majority of code and safety requires provable guarantees.",
-   "tag": "Research",
-   "lab": "Anthropic",
-   "impact": 2,
-   "why": "It explores technical foundations for proving code written by AI is safe and correct."
   }
  ],
  "benchMeta": {
