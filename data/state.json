@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-29",
- "lastRefresh": "2026-12-29T20:51:11.745Z",
+ "lastRefresh": "2026-12-29T23:06:12.074Z",
  "log": [
-  {
-   "at": "2026-12-28T13:17:09.001Z",
-   "summary": "2 updates: News: I’m ready to hand my inbox over to AI; News: 2026 was the year that AI changed security forever"
-  },
   {
    "at": "2026-12-28T15:17:36.794Z",
    "summary": "1 updates: News: Users could be liable for what AI agents do, even when they have little control over them"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-29T20:51:11.745Z",
    "summary": "1 updates: News: XPeng CEO says humanoid robots could become more profitable than its cars"
+  },
+  {
+   "at": "2026-12-29T23:06:12.074Z",
+   "summary": "1 updates: News: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
   }
  ],
  "models": [
@@ -3777,6 +3777,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-29",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports the New York Times. In a recording obtained by the paper, he said, \"We're…",
+   "tag": "Research",
+   "lab": "Meta",
+   "impact": 1
+  },
+  {
    "date": "2026-12-28",
    "title": "AI agents and AI-assisted reviews shape statistical methods in science",
    "source": "The Decoder",
@@ -5192,17 +5202,6 @@
    "lab": "Anthropic",
    "impact": 2,
    "why": "It explores technical foundations for proving code written by AI is safe and correct."
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Google DeepMind safety researcher resigns over control concerns",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
-   "summary": "Neel Nanda, head of Google DeepMind's interpretability team, has stepped down, warning that models doing reasoning internally will soon outpace current chain-of-thought monitoring methods.",
-   "tag": "Research",
-   "lab": "Google DeepMind",
-   "impact": 2,
-   "why": "Highlights the growing technical challenges in monitoring advanced AI reasoning and safety as models become more autonomous."
   }
  ],
  "benchMeta": {
