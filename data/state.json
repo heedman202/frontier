@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-29",
- "lastRefresh": "2026-12-29T18:36:11.742Z",
+ "lastRefresh": "2026-12-29T19:21:12.152Z",
  "log": [
-  {
-   "at": "2026-12-28T11:17:07.461Z",
-   "summary": "2 updates: News: AI agents and AI-assisted reviews shape statistical methods in science; News: DeepMind researchers say AI agents still struggle with collaborative work"
-  },
   {
    "at": "2026-12-28T12:32:08.830Z",
    "summary": "2 updates: News: The AI race to where?; News: Google will ban AI agents from accessing its ad manager platforms starting in January 2027"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-29T18:36:11.742Z",
    "summary": "3 updates: News: 60 of our biggest announcements in 2026; News: The latest AI news we announced in December 2026; News: Hacker steals code from two of Google's Gemini AI models"
+  },
+  {
+   "at": "2026-12-29T19:21:12.152Z",
+   "summary": "1 updates: News: Someone may have proved part of the \"grand unified theory of mathematics\" with AI"
   }
  ],
  "models": [
@@ -3757,6 +3757,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-29",
+   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data.",
+   "tag": "Science",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-28",
    "title": "AI agents and AI-assisted reviews shape statistical methods in science",
    "source": "The Decoder",
@@ -5194,16 +5204,6 @@
    "lab": "OpenAI",
    "impact": 2,
    "why": "It highlights the growing autonomy of AI agents in conducting scientific research and the challenges humans face in tracking their decisions."
-  },
-  {
-   "date": "2026-12-19",
-   "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
-   "summary": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs.",
-   "tag": "Models",
-   "lab": "OpenAI",
-   "impact": 1
   }
  ],
  "benchMeta": {
