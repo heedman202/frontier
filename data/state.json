@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-29",
- "lastRefresh": "2026-12-29T11:34:03.403Z",
+ "lastRefresh": "2026-12-29T13:19:03.253Z",
  "log": [
-  {
-   "at": "2026-12-27T20:16:02.706Z",
-   "summary": "1 updates: News: Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
-  },
   {
    "at": "2026-12-27T22:16:02.697Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.04/$0.3 → $0.098/$0.294"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-29T11:34:03.403Z",
    "summary": "1 updates: News: Anthropic removes Claude feature that silently scanned your devices"
+  },
+  {
+   "at": "2026-12-29T13:19:03.253Z",
+   "summary": "1 updates: News: Claude gains a built-in office suite for document creation"
   }
  ],
  "models": [
@@ -3633,6 +3633,17 @@
   },
   {
    "date": "2026-12-29",
+   "title": "Claude gains a built-in office suite for document creation",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "summary": "Anthropic has introduced a built-in document creation suite alongside the Claude chatbot, allowing users to build shareable documents directly within the interface.",
+   "tag": "Products",
+   "lab": "Anthropic",
+   "impact": 2,
+   "why": "It expands how users can interact with AI assistants by bringing document editing directly into the chat interface."
+  },
+  {
+   "date": "2026-12-29",
    "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
    "source": "The Decoder",
    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
@@ -5157,16 +5168,6 @@
    "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
    "summary": "A dozen US police departments are using an AI system to photograph and match bullet casings to previous cases in minutes.",
    "tag": "Tools",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Of course AI can’t make GTA VI",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make…",
-   "tag": "Products",
    "lab": "",
    "impact": 1
   }
