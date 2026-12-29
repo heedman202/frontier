@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-29",
- "lastRefresh": "2026-12-29T14:50:21.270Z",
+ "lastRefresh": "2026-12-29T15:05:21.139Z",
  "log": [
-  {
-   "at": "2026-12-28T07:01:44.477Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-28T09:32:08.141Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.098/$0.294 → $0.04/$0.3"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-29T14:50:21.270Z",
    "summary": "4 updates: New score: DeepSeek V4.1 Flash 1214 160.3; New score: MiMo-V2.6 Pro 158.2; Local model score: Qwen3.8 27B 150.7; Local model score: Qwen4-35B-A3B 150.7"
+  },
+  {
+   "at": "2026-12-29T15:05:21.139Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -3328,7 +3328,9 @@
    "lab": "Xiaomi Corp",
    "model": "MiMo-V2.6 Pro",
    "eci": 158.2,
-   "open": true
+   "open": true,
+   "lo": 155.4,
+   "hi": 161.3
   },
   {
    "date": "2026-09-22",
@@ -3578,7 +3580,9 @@
    "date": "2026-12-14",
    "lab": "DeepSeek",
    "model": "DeepSeek V4.1 Flash 1214",
-   "eci": 160.3
+   "eci": 160.3,
+   "lo": 157.5,
+   "hi": 163.6
   },
   {
    "date": "2026-12-17",
