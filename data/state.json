@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-29",
- "lastRefresh": "2026-12-29T10:04:02.639Z",
+ "lastRefresh": "2026-12-29T10:19:03.080Z",
  "log": [
-  {
-   "at": "2026-12-27T15:15:43.557Z",
-   "summary": "1 updates: News: AI models struggle to match human humor in cartoon caption contest"
-  },
   {
    "at": "2026-12-27T15:45:43.760Z",
    "summary": "1 updates: News: Dedicated cryptanalysis safeguards for Gemini"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-29T10:04:02.639Z",
    "summary": "1 updates: News: OpenAI lets users test iOS apps in the browser using Codex Cloud"
+  },
+  {
+   "at": "2026-12-29T10:19:03.080Z",
+   "summary": "2 updates: News: AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest; News: Amazon's Health AI points out potential security flaws in its own code"
   }
  ],
  "models": [
@@ -3632,6 +3632,26 @@
    "why": "It gives developers a faster way to preview mobile applications right inside their web browser."
   },
   {
+   "date": "2026-12-29",
+   "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+   "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap.",
+   "tag": "Research",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Amazon's Health AI points out potential security flaws in its own code",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+   "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.",
+   "tag": "Science",
+   "lab": "Amazon",
+   "impact": 1
+  },
+  {
    "date": "2026-12-28",
    "title": "AI agents and AI-assisted reviews shape statistical methods in science",
    "source": "The Decoder",
@@ -5148,26 +5168,6 @@
    "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen.",
    "tag": "Products",
    "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-19",
-   "title": "The year AI got better, and the backlash got worse",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
-   "tag": "Tools",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-   "tag": "Research",
-   "lab": "Anthropic",
    "impact": 1
   }
  ],
