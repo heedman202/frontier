@@ -1,11 +1,7 @@
 {
- "asOf": "2026-12-28",
- "lastRefresh": "2026-12-29T01:18:22.002Z",
+ "asOf": "2026-12-29",
+ "lastRefresh": "2026-12-29T07:03:41.681Z",
  "log": [
-  {
-   "at": "2026-12-27T11:30:23.367Z",
-   "summary": "1 updates: News: Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows"
-  },
   {
    "at": "2026-12-27T11:45:23.452Z",
    "summary": "0 updates:"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-29T01:18:22.002Z",
    "summary": "2 updates: News: AI’s gift to workers in 2027 could be more security holes to patch; News: When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+  },
+  {
+   "at": "2026-12-29T07:03:41.681Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -5174,27 +5174,27 @@
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2026-12-28"
+   "checked": "2026-12-29"
   }
  },
  "metr": [
