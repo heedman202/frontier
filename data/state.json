@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-29",
- "lastRefresh": "2026-12-29T15:05:21.139Z",
+ "lastRefresh": "2026-12-29T16:35:20.768Z",
  "log": [
-  {
-   "at": "2026-12-28T09:32:08.141Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.098/$0.294 → $0.04/$0.3"
-  },
   {
    "at": "2026-12-28T10:32:07.521Z",
    "summary": "1 updates: News: AI agents and AI-assisted peer reviews are standardizing statistical methods across science"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-29T15:05:21.139Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-29T16:35:20.768Z",
+   "summary": "2 updates: News: Nvidia’s biggest startup bets since 2023, from AI labs to robots; News: AI will get cheaper to use, and pricier to build, in 2027"
   }
  ],
  "models": [
@@ -3707,6 +3707,26 @@
    "impact": 1
   },
   {
+   "date": "2026-12-29",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "tag": "Robotics",
+   "lab": "NVIDIA",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-29",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-28",
    "title": "AI agents and AI-assisted reviews shape statistical methods in science",
    "source": "The Decoder",
@@ -5183,26 +5203,6 @@
    "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day.",
    "tag": "Research",
    "lab": "Anthropic",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Our favorite Installer things of 2026",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-   "summary": "Hi, friends! Welcome to Installer No.",
-   "tag": "Tools",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Police departments use AI to match bullet casings",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
-   "summary": "A dozen US police departments are using an AI system to photograph and match bullet casings to previous cases in minutes.",
-   "tag": "Tools",
-   "lab": "",
    "impact": 1
   }
  ],
