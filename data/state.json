@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-30T10:07:12.877Z",
+ "lastRefresh": "2026-12-30T10:22:12.448Z",
  "log": [
-  {
-   "at": "2026-12-29T10:04:02.639Z",
-   "summary": "1 updates: News: OpenAI lets users test iOS apps in the browser using Codex Cloud"
-  },
   {
    "at": "2026-12-29T10:19:03.080Z",
    "summary": "2 updates: News: AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest; News: Amazon's Health AI points out potential security flaws in its own code"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T10:07:12.877Z",
    "summary": "2 updates: Price: DeepSeek V4.1 Flash 1214 $0.3/$1.2 → $0.15/$0.6; News: Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment"
+  },
+  {
+   "at": "2026-12-30T10:22:12.448Z",
+   "summary": "1 updates: News: Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too"
   }
  ],
  "models": [
@@ -3665,6 +3665,17 @@
    "impact": 1
   },
   {
+   "date": "2026-12-30",
+   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data.",
+   "tag": "Models",
+   "lab": "Google",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-29",
    "title": "OpenAI lets users test iOS apps in the browser using Codex Cloud",
    "source": "The Decoder",
@@ -5189,16 +5200,6 @@
    "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone.",
    "tag": "Products",
    "lab": "DeepSeek",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-20",
-   "title": "‘Dune’ director says ‘there’s no AI in the film’",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-   "summary": "\"If it replaces human creativity, then there's a problem.\"",
-   "tag": "Tools",
-   "lab": "",
    "impact": 1
   }
  ],
