@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-29",
- "lastRefresh": "2026-12-30T04:36:51.863Z",
+ "lastRefresh": "2026-12-30T06:06:51.641Z",
  "log": [
-  {
-   "at": "2026-12-28T22:18:04.708Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-29T01:18:22.002Z",
    "summary": "2 updates: News: AI’s gift to workers in 2027 could be more security holes to patch; News: When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T04:36:51.863Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.015/$0.06 → $0.15/$0.6"
+  },
+  {
+   "at": "2026-12-30T06:06:51.641Z",
+   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.15/$0.6 → $0.3/$1.2"
   }
  ],
  "models": [
@@ -542,8 +542,8 @@
    "lab": "DeepSeek",
    "date": "2026-12-14",
    "eci": 160.3,
-   "priceIn": 0.15,
-   "priceOut": 0.6
+   "priceIn": 0.3,
+   "priceOut": 1.2
   },
   {
    "name": "MiMo-V2.6 Pro",
