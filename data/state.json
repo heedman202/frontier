@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-30T13:37:13.312Z",
+ "lastRefresh": "2026-12-30T14:52:54.081Z",
  "log": [
-  {
-   "at": "2026-12-29T19:21:12.152Z",
-   "summary": "1 updates: News: Someone may have proved part of the \"grand unified theory of mathematics\" with AI"
-  },
   {
    "at": "2026-12-29T20:51:11.745Z",
    "summary": "1 updates: News: XPeng CEO says humanoid robots could become more profitable than its cars"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T13:37:13.312Z",
    "summary": "1 updates: News: Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits"
+  },
+  {
+   "at": "2026-12-30T14:52:54.081Z",
+   "summary": "2 updates: News: ByteDance launches SeedWorld for generating 4D interactive worlds; New release: SeedWorld 1.0 Preview"
   }
  ],
  "models": [
@@ -868,6 +868,14 @@
   ]
  },
  "releases": [
+  {
+   "date": "2026-12-30",
+   "lab": "ByteDance",
+   "model": "SeedWorld 1.0 Preview",
+   "note": "A programmable world model that generates interactive 4D worlds with physics, memory, and sound.",
+   "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+   "open": false
+  },
   {
    "date": "2026-12-27",
    "lab": "Tencent",
@@ -3656,6 +3664,17 @@
  "news": [
   {
    "date": "2026-12-30",
+   "title": "ByteDance launches SeedWorld for generating 4D interactive worlds",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+   "summary": "ByteDance released SeedWorld 1.0 Preview, a programmable world model that generates 4D environments with physics, sound, and long-term memory controlled through mouse, keyboard, or voice.",
+   "tag": "Models",
+   "lab": "ByteDance",
+   "impact": 2,
+   "why": "It introduces a new capability for generating interactive 4D worlds that can also assist in training real-world robotics."
+  },
+  {
+   "date": "2026-12-30",
    "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
    "source": "The Decoder",
    "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
@@ -5189,16 +5208,6 @@
    "summary": "Cambridge AI researcher Neil Lawrence noted that modern AI systems are now capable of handling nearly all types of abstract deductive and logical thinking. He emphasized that the remaining major challenges are improving social intelligence and applying AI effectively to real-world fields like healthcare and education.",
    "tag": "Research",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Maybe your AI setup doesn't need a whole team of agents after all",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-   "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested.",
-   "tag": "Research",
-   "lab": "Anthropic",
    "impact": 1
   }
  ],
