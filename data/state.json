@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-30T11:37:13.168Z",
+ "lastRefresh": "2026-12-30T12:22:13.305Z",
  "log": [
-  {
-   "at": "2026-12-29T15:05:21.139Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-29T16:35:20.768Z",
    "summary": "2 updates: News: Nvidia’s biggest startup bets since 2023, from AI labs to robots; News: AI will get cheaper to use, and pricier to build, in 2027"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T11:37:13.168Z",
    "summary": "2 updates: News: Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6; News: Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too"
+  },
+  {
+   "at": "2026-12-30T12:22:13.305Z",
+   "summary": "1 updates: News: The year AI hacked it all"
   }
  ],
  "models": [
@@ -3695,6 +3695,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-30",
+   "title": "The year AI hacked it all",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2026-12-29",
    "title": "OpenAI lets users test iOS apps in the browser using Codex Cloud",
    "source": "The Decoder",
@@ -5188,16 +5198,6 @@
    "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
    "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software…",
    "tag": "Research",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-   "tag": "Tools",
    "lab": "",
    "impact": 1
   }
