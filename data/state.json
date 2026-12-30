@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-30T11:07:12.817Z",
+ "lastRefresh": "2026-12-30T11:22:12.693Z",
  "log": [
-  {
-   "at": "2026-12-29T13:19:03.253Z",
-   "summary": "1 updates: News: Claude gains a built-in office suite for document creation"
-  },
   {
    "at": "2026-12-29T14:50:21.270Z",
    "summary": "4 updates: New score: DeepSeek V4.1 Flash 1214 160.3; New score: MiMo-V2.6 Pro 158.2; Local model score: Qwen3.8 27B 150.7; Local model score: Qwen4-35B-A3B 150.7"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T11:07:12.817Z",
    "summary": "2 updates: News: Google pulls yet another Pixel AI feature that it hyped at launch; News: Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too"
+  },
+  {
+   "at": "2026-12-30T11:22:12.693Z",
+   "summary": "1 updates: News: Google removes Camera Coach feature from Pixel phones"
   }
  ],
  "models": [
@@ -3666,25 +3666,13 @@
   },
   {
    "date": "2026-12-30",
-   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "title": "Google removes Camera Coach feature from Pixel phones",
    "source": "The Verge",
    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January…",
+   "summary": "Google is automatically removing the Camera Coach photo-guidance feature from its Pixel 10 and Pixel 11 devices.",
    "tag": "Products",
    "lab": "Google",
-   "impact": 1,
-   "rough": true
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data.",
-   "tag": "Models",
-   "lab": "Google",
-   "impact": 1,
-   "rough": true
+   "impact": 1
   },
   {
    "date": "2026-12-29",
