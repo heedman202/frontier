@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-29",
- "lastRefresh": "2026-12-30T00:36:33.938Z",
+ "lastRefresh": "2026-12-30T01:06:33.777Z",
  "log": [
-  {
-   "at": "2026-12-28T20:48:04.616Z",
-   "summary": "1 updates: News: Perplexity uses a word-guessing game to test AI models"
-  },
   {
    "at": "2026-12-28T21:48:04.796Z",
    "summary": "2 updates: Local model score: Qwen3.8 27B 150.8; Local model score: gpt-oss-120b 139.5"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T00:36:33.938Z",
    "summary": "2 updates: Price: DeepSeek V4.1 Flash 1214 $0.015/$0.06 → $0.15/$0.6; News: Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+  },
+  {
+   "at": "2026-12-30T01:06:33.777Z",
+   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.15/$0.6 → $0.3/$1.2"
   }
  ],
  "models": [
@@ -542,8 +542,8 @@
    "lab": "DeepSeek",
    "date": "2026-12-14",
    "eci": 160.3,
-   "priceIn": 0.15,
-   "priceOut": 0.6
+   "priceIn": 0.3,
+   "priceOut": 1.2
   },
   {
    "name": "MiMo-V2.6 Pro",
