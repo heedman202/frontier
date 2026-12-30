@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-30T10:52:13.348Z",
+ "lastRefresh": "2026-12-30T11:07:12.817Z",
  "log": [
-  {
-   "at": "2026-12-29T11:34:03.403Z",
-   "summary": "1 updates: News: Anthropic removes Claude feature that silently scanned your devices"
-  },
   {
    "at": "2026-12-29T13:19:03.253Z",
    "summary": "1 updates: News: Claude gains a built-in office suite for document creation"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T10:52:13.348Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-30T11:07:12.817Z",
+   "summary": "2 updates: News: Google pulls yet another Pixel AI feature that it hyped at launch; News: Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too"
   }
  ],
  "models": [
@@ -3665,6 +3665,28 @@
    "impact": 1
   },
   {
+   "date": "2026-12-30",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January…",
+   "tag": "Products",
+   "lab": "Google",
+   "impact": 1,
+   "rough": true
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data.",
+   "tag": "Models",
+   "lab": "Google",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-29",
    "title": "OpenAI lets users test iOS apps in the browser using Codex Cloud",
    "source": "The Decoder",
@@ -5179,16 +5201,6 @@
    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
    "tag": "Science",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
-   "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone.",
-   "tag": "Products",
-   "lab": "DeepSeek",
    "impact": 1
   }
  ],
