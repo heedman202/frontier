@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-30T07:06:52.031Z",
+ "lastRefresh": "2026-12-30T09:52:12.726Z",
  "log": [
-  {
-   "at": "2026-12-29T07:03:41.681Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-29T08:18:41.551Z",
    "summary": "1 updates: Price: Inkling 2 Small $0.15/$0.5 → $0.19/$1.5"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T07:06:52.031Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-30T09:52:12.726Z",
+   "summary": "1 updates: News: Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment"
   }
  ],
  "models": [
@@ -3655,6 +3655,17 @@
  ],
  "news": [
   {
+   "date": "2026-12-30",
+   "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+   "summary": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy.",
+   "tag": "Tools",
+   "lab": "Meta",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-29",
    "title": "OpenAI lets users test iOS apps in the browser using Codex Cloud",
    "source": "The Decoder",
@@ -5188,16 +5199,6 @@
    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
    "summary": "\"If it replaces human creativity, then there's a problem.\"",
    "tag": "Tools",
-   "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-20",
-   "title": "AI-powered astrology apps surge in India",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-   "summary": "Downloads for astrology apps in India grew by more than 100% between January and November, while dating app downloads decreased by 15%.",
-   "tag": "Products",
    "lab": "",
    "impact": 1
   }
