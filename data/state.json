@@ -1,11 +1,7 @@
 {
- "asOf": "2026-12-29",
- "lastRefresh": "2026-12-30T06:06:51.641Z",
+ "asOf": "2026-12-30",
+ "lastRefresh": "2026-12-30T07:06:52.031Z",
  "log": [
-  {
-   "at": "2026-12-29T01:18:22.002Z",
-   "summary": "2 updates: News: AI’s gift to workers in 2027 could be more security holes to patch; News: When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
-  },
   {
    "at": "2026-12-29T07:03:41.681Z",
    "summary": "0 updates:"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T06:06:51.641Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.15/$0.6 → $0.3/$1.2"
+  },
+  {
+   "at": "2026-12-30T07:06:52.031Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -5206,27 +5206,27 @@
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2026-12-29"
+   "checked": "2026-12-30"
   }
  },
  "metr": [
