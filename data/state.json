@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-30T12:22:13.305Z",
+ "lastRefresh": "2026-12-30T13:22:12.633Z",
  "log": [
-  {
-   "at": "2026-12-29T16:35:20.768Z",
-   "summary": "2 updates: News: Nvidia’s biggest startup bets since 2023, from AI labs to robots; News: AI will get cheaper to use, and pricier to build, in 2027"
-  },
   {
    "at": "2026-12-29T18:36:11.742Z",
    "summary": "3 updates: News: 60 of our biggest announcements in 2026; News: The latest AI news we announced in December 2026; News: Hacker steals code from two of Google's Gemini AI models"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T12:22:13.305Z",
    "summary": "1 updates: News: The year AI hacked it all"
+  },
+  {
+   "at": "2026-12-30T13:22:12.633Z",
+   "summary": "1 updates: News: Nvidia funded an explosion of AI companies — now it might leave them hanging"
   }
  ],
  "models": [
@@ -3705,6 +3705,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-30",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia.",
+   "tag": "Tools",
+   "lab": "NVIDIA",
+   "impact": 1
+  },
+  {
    "date": "2026-12-29",
    "title": "OpenAI lets users test iOS apps in the browser using Codex Cloud",
    "source": "The Decoder",
@@ -5189,16 +5199,6 @@
    "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system.",
    "tag": "Products",
    "lab": "Meta",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Tech companies are using terms of service to block independent AI tests",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-   "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software…",
-   "tag": "Research",
-   "lab": "",
    "impact": 1
   }
  ],
