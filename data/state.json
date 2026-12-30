@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-30T15:52:54.153Z",
+ "lastRefresh": "2026-12-30T18:07:53.593Z",
  "log": [
-  {
-   "at": "2026-12-29T23:06:12.074Z",
-   "summary": "1 updates: News: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
-  },
   {
    "at": "2026-12-29T23:51:34.261Z",
    "summary": "1 updates: News: We dug, we pestered, we published: our favorite scoops of 2026"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T15:52:54.153Z",
    "summary": "2 updates: News: Google’s Gemini AI code breach is being investigated by the FBI; News: How to get the AI pop-ups in your Google Docs to go away"
+  },
+  {
+   "at": "2026-12-30T18:07:53.593Z",
+   "summary": "1 updates: News: Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers"
   }
  ],
  "models": [
@@ -3764,6 +3764,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-30",
+   "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers.",
+   "tag": "Tools",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-29",
    "title": "OpenAI lets users test iOS apps in the browser using Codex Cloud",
    "source": "The Decoder",
@@ -5198,17 +5208,6 @@
    "lab": "OpenAI",
    "impact": 2,
    "why": "It introduces a specialized AI model built specifically for advanced cybersecurity tasks and vulnerability research."
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Hebbia uses GPT-6.3 Astra for faster financial document analysis",
-   "source": "OpenAI",
-   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "tag": "Products",
-   "lab": "OpenAI",
-   "impact": 2,
-   "why": "It showcases how newer iterations of advanced AI models improve efficiency in specialized enterprise workflows."
   }
  ],
  "benchMeta": {
