@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-30T14:52:54.081Z",
+ "lastRefresh": "2026-12-30T15:52:54.153Z",
  "log": [
-  {
-   "at": "2026-12-29T20:51:11.745Z",
-   "summary": "1 updates: News: XPeng CEO says humanoid robots could become more profitable than its cars"
-  },
   {
    "at": "2026-12-29T23:06:12.074Z",
    "summary": "1 updates: News: Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T14:52:54.081Z",
    "summary": "2 updates: News: ByteDance launches SeedWorld for generating 4D interactive worlds; New release: SeedWorld 1.0 Preview"
+  },
+  {
+   "at": "2026-12-30T15:52:54.153Z",
+   "summary": "2 updates: News: Google’s Gemini AI code breach is being investigated by the FBI; News: How to get the AI pop-ups in your Google Docs to go away"
   }
  ],
  "models": [
@@ -3744,6 +3744,26 @@
    "impact": 1
   },
   {
+   "date": "2026-12-30",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the…",
+   "tag": "Models",
+   "lab": "Google",
+   "impact": 1
+  },
+  {
+   "date": "2026-12-30",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "tag": "Tools",
+   "lab": "Google",
+   "impact": 1
+  },
+  {
    "date": "2026-12-29",
    "title": "OpenAI lets users test iOS apps in the browser using Codex Cloud",
    "source": "The Decoder",
@@ -5189,26 +5209,6 @@
    "lab": "OpenAI",
    "impact": 2,
    "why": "It showcases how newer iterations of advanced AI models improve efficiency in specialized enterprise workflows."
-  },
-  {
-   "date": "2026-12-20",
-   "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-   "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof hasn't been…",
-   "tag": "Science",
-   "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-20",
-   "title": "AI researcher says machines can handle most abstract logical thinking",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
-   "summary": "Cambridge AI researcher Neil Lawrence noted that modern AI systems are now capable of handling nearly all types of abstract deductive and logical thinking. He emphasized that the remaining major challenges are improving social intelligence and applying AI effectively to real-world fields like healthcare and education.",
-   "tag": "Research",
-   "lab": "",
-   "impact": 1
   }
  ],
  "benchMeta": {
