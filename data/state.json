@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-30T18:07:53.593Z",
+ "lastRefresh": "2026-12-30T18:38:16.390Z",
  "log": [
-  {
-   "at": "2026-12-29T23:51:34.261Z",
-   "summary": "1 updates: News: We dug, we pestered, we published: our favorite scoops of 2026"
-  },
   {
    "at": "2026-12-30T00:36:33.938Z",
    "summary": "2 updates: Price: DeepSeek V4.1 Flash 1214 $0.015/$0.06 → $0.15/$0.6; News: Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T18:07:53.593Z",
    "summary": "1 updates: News: Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers"
+  },
+  {
+   "at": "2026-12-30T18:38:16.390Z",
+   "summary": "1 updates: News: Medical journal changes peer review rules to include AI checks"
   }
  ],
  "models": [
@@ -3774,6 +3774,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-30",
+   "title": "Medical journal changes peer review rules to include AI checks",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+   "summary": "Starting next year, NEJM AI will use AI-assisted editorial checks during peer review while reducing the number of required outside reviewers to handle a surge in submissions. Human editors will retain final decision-making authority.",
+   "tag": "Tools",
+   "lab": "NEJM AI",
+   "impact": 1
+  },
+  {
    "date": "2026-12-29",
    "title": "OpenAI lets users test iOS apps in the browser using Codex Cloud",
    "source": "The Decoder",
@@ -5197,17 +5207,6 @@
    "tag": "Tools",
    "lab": "OpenAI",
    "impact": 2
-  },
-  {
-   "date": "2026-12-20",
-   "title": "OpenAI releases GPT-6.2 Cyber for cybersecurity and binary analysis",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "summary": "OpenAI has introduced GPT-6.2 Cyber, a new model built for vulnerability research and binary reverse engineering, available through Daybreak Red.",
-   "tag": "Models",
-   "lab": "OpenAI",
-   "impact": 2,
-   "why": "It introduces a specialized AI model built specifically for advanced cybersecurity tasks and vulnerability research."
   }
  ],
  "benchMeta": {
