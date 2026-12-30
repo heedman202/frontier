@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-30T10:22:12.448Z",
+ "lastRefresh": "2026-12-30T10:52:13.348Z",
  "log": [
-  {
-   "at": "2026-12-29T10:19:03.080Z",
-   "summary": "2 updates: News: AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest; News: Amazon's Health AI points out potential security flaws in its own code"
-  },
   {
    "at": "2026-12-29T11:34:03.403Z",
    "summary": "1 updates: News: Anthropic removes Claude feature that silently scanned your devices"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T10:22:12.448Z",
    "summary": "1 updates: News: Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too"
+  },
+  {
+   "at": "2026-12-30T10:52:13.348Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -3663,17 +3663,6 @@
    "tag": "Tools",
    "lab": "Meta",
    "impact": 1
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
-   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data.",
-   "tag": "Models",
-   "lab": "Google",
-   "impact": 1,
-   "rough": true
   },
   {
    "date": "2026-12-29",
