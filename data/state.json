@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-30T13:22:12.633Z",
+ "lastRefresh": "2026-12-30T13:37:13.312Z",
  "log": [
-  {
-   "at": "2026-12-29T18:36:11.742Z",
-   "summary": "3 updates: News: 60 of our biggest announcements in 2026; News: The latest AI news we announced in December 2026; News: Hacker steals code from two of Google's Gemini AI models"
-  },
   {
    "at": "2026-12-29T19:21:12.152Z",
    "summary": "1 updates: News: Someone may have proved part of the \"grand unified theory of mathematics\" with AI"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T13:22:12.633Z",
    "summary": "1 updates: News: Nvidia funded an explosion of AI companies — now it might leave them hanging"
+  },
+  {
+   "at": "2026-12-30T13:37:13.312Z",
+   "summary": "1 updates: News: Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits"
   }
  ],
  "models": [
@@ -3715,6 +3715,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-30",
+   "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+   "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box.",
+   "tag": "Models",
+   "lab": "Alibaba",
+   "impact": 1
+  },
+  {
    "date": "2026-12-29",
    "title": "OpenAI lets users test iOS apps in the browser using Codex Cloud",
    "source": "The Decoder",
@@ -5189,16 +5199,6 @@
    "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested.",
    "tag": "Research",
    "lab": "Anthropic",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-   "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system.",
-   "tag": "Products",
-   "lab": "Meta",
    "impact": 1
   }
  ],
