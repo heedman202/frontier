@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-30T23:53:39.802Z",
+ "lastRefresh": "2026-12-31T01:08:39.249Z",
  "log": [
-  {
-   "at": "2026-12-30T02:51:34.117Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.3/$1.2 → $0.015/$0.06"
-  },
   {
    "at": "2026-12-30T04:36:51.863Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.015/$0.06 → $0.15/$0.6"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-30T23:53:39.802Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
+  },
+  {
+   "at": "2026-12-31T01:08:39.249Z",
+   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.15/$0.6 → $0.3/$1.2"
   }
  ],
  "models": [
@@ -542,8 +542,8 @@
    "lab": "DeepSeek",
    "date": "2026-12-14",
    "eci": 160.3,
-   "priceIn": 0.15,
-   "priceOut": 0.6
+   "priceIn": 0.3,
+   "priceOut": 1.2
   },
   {
    "name": "MiMo-V2.6 Pro",
