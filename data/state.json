@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-31",
- "lastRefresh": "2026-12-31T22:41:27.851Z",
+ "lastRefresh": "2026-12-31T23:41:44.684Z",
  "log": [
-  {
-   "at": "2026-12-31T10:09:44.183Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.3/$1.2 → $0.15/$0.6"
-  },
   {
    "at": "2026-12-31T11:09:43.364Z",
    "summary": "1 updates: News: Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\""
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-31T22:41:27.851Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
+  },
+  {
+   "at": "2026-12-31T23:41:44.684Z",
+   "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59"
   }
  ],
  "models": [
@@ -305,8 +305,8 @@
    "date": "2026-09-09",
    "eci": 156.7,
    "open": true,
-   "priceIn": 0.05,
-   "priceOut": 0.24
+   "priceIn": 0.13,
+   "priceOut": 0.59
   },
   {
    "name": "DeepSeek V4.1 Flash 1017",
