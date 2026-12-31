@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-31",
- "lastRefresh": "2026-12-31T18:26:28.019Z",
+ "lastRefresh": "2026-12-31T19:11:27.914Z",
  "log": [
-  {
-   "at": "2026-12-30T23:23:39.564Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59"
-  },
   {
    "at": "2026-12-30T23:53:39.802Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-31T18:26:28.019Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
+  },
+  {
+   "at": "2026-12-31T19:11:27.914Z",
+   "summary": "2 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59; News: New open tools connect AI agents to the world's open data"
   }
  ],
  "models": [
@@ -305,8 +305,8 @@
    "date": "2026-09-09",
    "eci": 156.7,
    "open": true,
-   "priceIn": 0.05,
-   "priceOut": 0.24
+   "priceIn": 0.13,
+   "priceOut": 0.59
   },
   {
    "name": "DeepSeek V4.1 Flash 1017",
@@ -3878,6 +3878,17 @@
   },
   {
    "date": "2026-12-29",
+   "title": "New open tools connect AI agents to the world's open data",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "summary": "Hugging Face has released Agentic Resource Discovery 1.0 and Banyan, designed to help AI agents discover and connect to open data sources across the internet.",
+   "tag": "Tools",
+   "lab": "Hugging Face",
+   "impact": 2,
+   "why": "It gives developers open tools to help AI agents find and use external data more effectively."
+  },
+  {
+   "date": "2026-12-29",
    "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
    "source": "The Decoder",
    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
@@ -5193,17 +5204,6 @@
    "tag": "Tools",
    "lab": "",
    "impact": 1
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Simple AI agents beat traditional tools at finding software bugs",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
-   "summary": "Anthropic researchers showed that basic AI agents powered by Claude can detect software logic errors better than specialized analysis tools. The AI discovered previously unknown vulnerabilities in major software, including macOS, the Linux kernel, and the Rust compiler.",
-   "tag": "Research",
-   "lab": "Anthropic",
-   "impact": 2,
-   "why": "This demonstrates that general-purpose AI agents can find critical security flaws in foundational software that standard automated tools miss."
   }
  ],
  "benchMeta": {
