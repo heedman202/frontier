@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-31",
- "lastRefresh": "2026-12-31T07:09:16.243Z",
+ "lastRefresh": "2026-12-31T10:09:44.183Z",
  "log": [
-  {
-   "at": "2026-12-30T10:07:12.877Z",
-   "summary": "2 updates: Price: DeepSeek V4.1 Flash 1214 $0.3/$1.2 → $0.15/$0.6; News: Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment"
-  },
   {
    "at": "2026-12-30T10:22:12.448Z",
    "summary": "1 updates: News: Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-31T07:09:16.243Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2026-12-31T10:09:44.183Z",
+   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.3/$1.2 → $0.15/$0.6"
   }
  ],
  "models": [
@@ -542,8 +542,8 @@
    "lab": "DeepSeek",
    "date": "2026-12-14",
    "eci": 160.3,
-   "priceIn": 0.3,
-   "priceOut": 1.2
+   "priceIn": 0.15,
+   "priceOut": 0.6
   },
   {
    "name": "MiMo-V2.6 Pro",
