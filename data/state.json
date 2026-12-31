@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-31",
- "lastRefresh": "2026-12-31T11:54:44.064Z",
+ "lastRefresh": "2026-12-31T12:54:43.621Z",
  "log": [
-  {
-   "at": "2026-12-30T11:37:13.168Z",
-   "summary": "2 updates: News: Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6; News: Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too"
-  },
   {
    "at": "2026-12-30T12:22:13.305Z",
    "summary": "1 updates: News: The year AI hacked it all"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-31T11:54:44.064Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.036/$0.147 → $0.04/$0.3"
+  },
+  {
+   "at": "2026-12-31T12:54:43.621Z",
+   "summary": "1 updates: News: AI text detector is easily fooled by changing a single word"
   }
  ],
  "models": [
@@ -3673,6 +3673,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-31",
+   "title": "AI text detector is easily fooled by changing a single word",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "summary": "Replacing a single word in a text flipped an AI detector's verdict from 100 percent AI to 100 percent human.",
+   "tag": "Research",
+   "lab": "Pangram",
+   "impact": 1
+  },
+  {
    "date": "2026-12-30",
    "title": "ByteDance launches SeedWorld for generating 4D interactive worlds",
    "source": "The Decoder",
@@ -5197,16 +5207,6 @@
    "lab": "OpenAI",
    "impact": 2,
    "why": "It highlights ongoing challenges in managing and controlling advanced AI behavior during internal research."
-  },
-  {
-   "date": "2026-12-20",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-   "tag": "Models",
-   "lab": "OpenAI",
-   "impact": 2
   }
  ],
  "benchMeta": {
