@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-31",
- "lastRefresh": "2026-12-31T11:39:44.162Z",
+ "lastRefresh": "2026-12-31T11:54:44.064Z",
  "log": [
-  {
-   "at": "2026-12-30T11:22:12.693Z",
-   "summary": "1 updates: News: Google removes Camera Coach feature from Pixel phones"
-  },
   {
    "at": "2026-12-30T11:37:13.168Z",
    "summary": "2 updates: News: Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6; News: Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-31T11:39:44.162Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.028/$0.113 → $0.036/$0.147"
+  },
+  {
+   "at": "2026-12-31T11:54:44.064Z",
+   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.036/$0.147 → $0.04/$0.3"
   }
  ],
  "models": [
@@ -314,8 +314,8 @@
    "date": "2026-10-17",
    "eci": 158.9,
    "open": true,
-   "priceOut": 0.147,
-   "priceIn": 0.036
+   "priceOut": 0.3,
+   "priceIn": 0.04
   },
   {
    "name": "Qwen 3.6 Max (Preview)",
