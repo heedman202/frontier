@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-31",
- "lastRefresh": "2026-12-31T16:26:05.295Z",
+ "lastRefresh": "2026-12-31T16:56:05.858Z",
  "log": [
-  {
-   "at": "2026-12-30T15:52:54.153Z",
-   "summary": "2 updates: News: Google’s Gemini AI code breach is being investigated by the FBI; News: How to get the AI pop-ups in your Google Docs to go away"
-  },
   {
    "at": "2026-12-30T18:07:53.593Z",
    "summary": "1 updates: News: Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-31T16:26:05.295Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59"
+  },
+  {
+   "at": "2026-12-31T16:56:05.858Z",
+   "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
   }
  ],
  "models": [
@@ -305,8 +305,8 @@
    "date": "2026-09-09",
    "eci": 156.7,
    "open": true,
-   "priceIn": 0.13,
-   "priceOut": 0.59
+   "priceIn": 0.05,
+   "priceOut": 0.24
   },
   {
    "name": "DeepSeek V4.1 Flash 1017",
