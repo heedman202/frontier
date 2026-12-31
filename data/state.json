@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-31",
- "lastRefresh": "2026-12-31T10:09:44.183Z",
+ "lastRefresh": "2026-12-31T11:09:43.364Z",
  "log": [
-  {
-   "at": "2026-12-30T10:22:12.448Z",
-   "summary": "1 updates: News: Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too"
-  },
   {
    "at": "2026-12-30T10:52:13.348Z",
    "summary": "0 updates:"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-31T10:09:44.183Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.3/$1.2 → $0.15/$0.6"
+  },
+  {
+   "at": "2026-12-31T11:09:43.364Z",
+   "summary": "1 updates: News: Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\""
   }
  ],
  "models": [
@@ -3663,6 +3663,16 @@
  ],
  "news": [
   {
+   "date": "2026-12-31",
+   "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priorityanthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritat-machen/",
+   "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year.",
+   "tag": "Tools",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-30",
    "title": "ByteDance launches SeedWorld for generating 4D interactive worlds",
    "source": "The Decoder",
@@ -5195,16 +5205,6 @@
    "url": "https://openai.com/index/gpt-ada-physics",
    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
    "tag": "Models",
-   "lab": "OpenAI",
-   "impact": 2
-  },
-  {
-   "date": "2026-12-20",
-   "title": "The next generation of game development",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-   "tag": "Tools",
    "lab": "OpenAI",
    "impact": 2
   }
