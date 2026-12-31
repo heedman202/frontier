@@ -1,11 +1,7 @@
 {
- "asOf": "2026-12-30",
- "lastRefresh": "2026-12-31T06:09:16.204Z",
+ "asOf": "2026-12-31",
+ "lastRefresh": "2026-12-31T07:09:16.243Z",
  "log": [
-  {
-   "at": "2026-12-30T09:52:12.726Z",
-   "summary": "1 updates: News: Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment"
-  },
   {
    "at": "2026-12-30T10:07:12.877Z",
    "summary": "2 updates: Price: DeepSeek V4.1 Flash 1214 $0.3/$1.2 → $0.15/$0.6; News: Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-31T06:09:16.204Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.15/$0.6 → $0.3/$1.2"
+  },
+  {
+   "at": "2026-12-31T07:09:16.243Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -5213,27 +5213,27 @@
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2026-12-30"
+   "checked": "2026-12-31"
   }
  },
  "metr": [
