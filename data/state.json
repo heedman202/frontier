@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-31",
- "lastRefresh": "2026-12-31T14:26:05.626Z",
+ "lastRefresh": "2026-12-31T16:26:05.295Z",
  "log": [
-  {
-   "at": "2026-12-30T14:52:54.081Z",
-   "summary": "2 updates: News: ByteDance launches SeedWorld for generating 4D interactive worlds; New release: SeedWorld 1.0 Preview"
-  },
   {
    "at": "2026-12-30T15:52:54.153Z",
    "summary": "2 updates: News: Google’s Gemini AI code breach is being investigated by the FBI; News: How to get the AI pop-ups in your Google Docs to go away"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-31T14:26:05.626Z",
    "summary": "1 updates: News: Mathematician uses AI to prove the Riemann hypothesis"
+  },
+  {
+   "at": "2026-12-31T16:26:05.295Z",
+   "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59"
   }
  ],
  "models": [
@@ -305,8 +305,8 @@
    "date": "2026-09-09",
    "eci": 156.7,
    "open": true,
-   "priceIn": 0.05,
-   "priceOut": 0.24
+   "priceIn": 0.13,
+   "priceOut": 0.59
   },
   {
    "name": "DeepSeek V4.1 Flash 1017",
