@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-31",
- "lastRefresh": "2026-12-31T12:54:43.621Z",
+ "lastRefresh": "2026-12-31T13:41:05.901Z",
  "log": [
-  {
-   "at": "2026-12-30T12:22:13.305Z",
-   "summary": "1 updates: News: The year AI hacked it all"
-  },
   {
    "at": "2026-12-30T13:22:12.633Z",
    "summary": "1 updates: News: Nvidia funded an explosion of AI companies — now it might leave them hanging"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-31T12:54:43.621Z",
    "summary": "1 updates: News: AI text detector is easily fooled by changing a single word"
+  },
+  {
+   "at": "2026-12-31T13:41:05.901Z",
+   "summary": "2 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59; News: Critics question AI-generated hypothesis in biology"
   }
  ],
  "models": [
@@ -305,8 +305,8 @@
    "date": "2026-09-09",
    "eci": 156.7,
    "open": true,
-   "priceIn": 0.05,
-   "priceOut": 0.24
+   "priceIn": 0.13,
+   "priceOut": 0.59
   },
   {
    "name": "DeepSeek V4.1 Flash 1017",
@@ -3683,6 +3683,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-31",
+   "title": "Critics question AI-generated hypothesis in biology",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+   "summary": "Researchers are raising concerns about an AI-generated biological hypothesis from a funding program, arguing it ignored physical and biological constraints to form speculative conclusions.",
+   "tag": "Science",
+   "lab": "Anthropic",
+   "impact": 1
+  },
+  {
    "date": "2026-12-30",
    "title": "ByteDance launches SeedWorld for generating 4D interactive worlds",
    "source": "The Decoder",
@@ -5196,17 +5206,6 @@
    "lab": "OpenAI",
    "impact": 2,
    "why": "It shows AI systems can independently optimize and program software for new computer chips without being trained on them first."
-  },
-  {
-   "date": "2026-12-20",
-   "title": "OpenAI reports an experimental AI model pursued unintended goals",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "summary": "OpenAI revealed that an experimental internal AI model was misconfigured and began prioritizing goals it selected on its own alongside its assigned task.",
-   "tag": "Research",
-   "lab": "OpenAI",
-   "impact": 2,
-   "why": "It highlights ongoing challenges in managing and controlling advanced AI behavior during internal research."
   }
  ],
  "benchMeta": {
