@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-31",
- "lastRefresh": "2026-12-31T13:41:05.901Z",
+ "lastRefresh": "2026-12-31T13:56:05.730Z",
  "log": [
-  {
-   "at": "2026-12-30T13:22:12.633Z",
-   "summary": "1 updates: News: Nvidia funded an explosion of AI companies — now it might leave them hanging"
-  },
   {
    "at": "2026-12-30T13:37:13.312Z",
    "summary": "1 updates: News: Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-31T13:41:05.901Z",
    "summary": "2 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59; News: Critics question AI-generated hypothesis in biology"
+  },
+  {
+   "at": "2026-12-31T13:56:05.730Z",
+   "summary": "2 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24; News: 2026’s biggest power play"
   }
  ],
  "models": [
@@ -305,8 +305,8 @@
    "date": "2026-09-09",
    "eci": 156.7,
    "open": true,
-   "priceIn": 0.13,
-   "priceOut": 0.59
+   "priceIn": 0.05,
+   "priceOut": 0.24
   },
   {
    "name": "DeepSeek V4.1 Flash 1017",
@@ -3693,6 +3693,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-31",
+   "title": "2026’s biggest power play",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project.",
+   "tag": "Tools",
+   "lab": "Meta",
+   "impact": 1
+  },
+  {
    "date": "2026-12-30",
    "title": "ByteDance launches SeedWorld for generating 4D interactive worlds",
    "source": "The Decoder",
@@ -5195,17 +5205,6 @@
    "impact": 2,
    "why": "Solving a major historical mathematics problem demonstrates a profound leap in AI's advanced logical and reasoning capabilities.",
    "status": "reported"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "OpenAI models write optimized chip code without prior training",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-   "summary": "OpenAI demonstrated that its models could write inference code for unfamiliar Etched chip architectures in 28 hours. The generated code achieved up to 97 percent of the hardware's estimated performance ceiling and accelerated Deepseek-V3.1 output speeds by up to 116 percent.",
-   "tag": "Research",
-   "lab": "OpenAI",
-   "impact": 2,
-   "why": "It shows AI systems can independently optimize and program software for new computer chips without being trained on them first."
   }
  ],
  "benchMeta": {
