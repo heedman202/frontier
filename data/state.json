@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-30",
- "lastRefresh": "2026-12-31T04:39:15.526Z",
+ "lastRefresh": "2026-12-31T06:09:16.204Z",
  "log": [
-  {
-   "at": "2026-12-30T07:06:52.031Z",
-   "summary": "0 updates:"
-  },
   {
    "at": "2026-12-30T09:52:12.726Z",
    "summary": "1 updates: News: Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-31T04:39:15.526Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
+  },
+  {
+   "at": "2026-12-31T06:09:16.204Z",
+   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.15/$0.6 → $0.3/$1.2"
   }
  ],
  "models": [
@@ -542,8 +542,8 @@
    "lab": "DeepSeek",
    "date": "2026-12-14",
    "eci": 160.3,
-   "priceIn": 0.15,
-   "priceOut": 0.6
+   "priceIn": 0.3,
+   "priceOut": 1.2
   },
   {
    "name": "MiMo-V2.6 Pro",
