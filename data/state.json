@@ -1,11 +1,7 @@
 {
  "asOf": "2026-12-31",
- "lastRefresh": "2026-12-31T19:26:27.546Z",
+ "lastRefresh": "2026-12-31T19:41:27.412Z",
  "log": [
-  {
-   "at": "2026-12-31T01:08:39.249Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.15/$0.6 → $0.3/$1.2"
-  },
   {
    "at": "2026-12-31T04:09:15.628Z",
    "summary": "2 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59; Price: DeepSeek V4.1 Flash 1214 $0.3/$1.2 → $0.15/$0.6"
@@ -81,6 +77,10 @@
   {
    "at": "2026-12-31T19:26:27.546Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
+  },
+  {
+   "at": "2026-12-31T19:41:27.412Z",
+   "summary": "1 updates: News: AI develops unfamiliar mathematical approaches"
   }
  ],
  "models": [
@@ -3675,6 +3675,18 @@
   },
   {
    "date": "2026-12-31",
+   "title": "AI develops unfamiliar mathematical approaches",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "summary": "Researchers found that AI systems are generating new mathematical ideas and approaches that experts find unusual.",
+   "tag": "Science",
+   "lab": "",
+   "impact": 2,
+   "why": "It shows AI expanding into original mathematical reasoning beyond standard human methods.",
+   "status": "reported"
+  },
+  {
+   "date": "2026-12-31",
    "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
    "source": "The Decoder",
    "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priorityanthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritat-machen/",
@@ -5193,16 +5205,6 @@
    "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too.",
    "tag": "Models",
    "lab": "Anthropic",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Developers bypass fitness app paywall using AI coding tools",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-   "summary": "Developers are turning free data export into shareable cards.",
-   "tag": "Tools",
-   "lab": "",
    "impact": 1
   }
  ],
