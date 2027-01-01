@@ -1,11 +1,7 @@
 {
  "asOf": "2027-01-01",
- "lastRefresh": "2027-01-01T13:43:42.836Z",
+ "lastRefresh": "2027-01-01T15:13:42.727Z",
  "log": [
-  {
-   "at": "2026-12-31T16:26:05.295Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59"
-  },
   {
    "at": "2026-12-31T16:56:05.858Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
@@ -81,6 +77,10 @@
   {
    "at": "2027-01-01T13:43:42.836Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59"
+  },
+  {
+   "at": "2027-01-01T15:13:42.727Z",
+   "summary": "3 updates: News: Physical AI and robotics see rapid changes; News: River AI launches River-1 model built with low-cost hardware; New release: River-1"
   }
  ],
  "models": [
@@ -875,6 +875,14 @@
    "note": "SpaceXSI's new flagship AI model for coding and knowledge work.",
    "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
    "open": false
+  },
+  {
+   "date": "2027-01-01",
+   "lab": "River AI",
+   "model": "River-1",
+   "note": "A massive 2.66-trillion-parameter model trained with unusually low hardware costs.",
+   "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "open": true
   },
   {
    "date": "2026-12-30",
@@ -3682,6 +3690,29 @@
    "why": "It introduces a new flagship AI model that narrows the performance gap with leading labs in coding and engineering."
   },
   {
+   "date": "2027-01-01",
+   "title": "Physical AI and robotics see rapid changes",
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "summary": "Physical AI trends continued to reshape work, conflict, and supply chains for robotics.",
+   "tag": "Robotics",
+   "lab": "",
+   "impact": 2,
+   "why": "It highlights the broader real-world integration and industrial impact of robotics and physical AI.",
+   "status": "reported"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "River AI launches River-1 model built with low-cost hardware",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "summary": "Startup River AI launched River-1, a 2.66-trillion-parameter model trained efficiently on a small hardware budget.",
+   "tag": "Open models",
+   "lab": "River AI",
+   "impact": 2,
+   "why": "It demonstrates a breakthrough in lowering the computational and financial barriers required to train massive AI models."
+  },
+  {
    "date": "2026-12-31",
    "title": "Mathematician uses AI to prove the Riemann hypothesis",
    "source": "The Decoder",
@@ -5194,26 +5225,6 @@
    "summary": "New York Gov. Kathy Hochul signed two AI bills into law.",
    "tag": "Tools",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-21",
-   "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
-   "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots.",
-   "tag": "Robotics",
-   "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "tag": "Tools",
-   "lab": "Microsoft",
    "impact": 1
   }
  ],
