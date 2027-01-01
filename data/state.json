@@ -1,11 +1,7 @@
 {
  "asOf": "2027-01-01",
- "lastRefresh": "2027-01-01T13:12:16.741Z",
+ "lastRefresh": "2027-01-01T13:28:43.101Z",
  "log": [
-  {
-   "at": "2026-12-31T13:56:05.730Z",
-   "summary": "2 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24; News: 2026’s biggest power play"
-  },
   {
    "at": "2026-12-31T14:26:05.626Z",
    "summary": "1 updates: News: Mathematician uses AI to prove the Riemann hypothesis"
@@ -81,6 +77,10 @@
   {
    "at": "2027-01-01T13:12:16.741Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
+  },
+  {
+   "at": "2027-01-01T13:28:43.101Z",
+   "summary": "2 updates: News: SpaceXSI launches Grok 5 in beta; New release: Grok 5"
   }
  ],
  "models": [
@@ -868,6 +868,14 @@
   ]
  },
  "releases": [
+  {
+   "date": "2027-01-01",
+   "lab": "SpaceXSI",
+   "model": "Grok 5",
+   "note": "SpaceXSI's new flagship AI model for coding and knowledge work.",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "open": false
+  },
   {
    "date": "2026-12-30",
    "lab": "ByteDance",
@@ -3663,6 +3671,17 @@
  ],
  "news": [
   {
+   "date": "2027-01-01",
+   "title": "SpaceXSI launches Grok 5 in beta",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "summary": "SpaceXSI has released Grok 5 in beta as its new flagship AI model designed for coding, engineering, and knowledge tasks.",
+   "tag": "Models",
+   "lab": "SpaceXSI",
+   "impact": 2,
+   "why": "It introduces a new flagship AI model that narrows the performance gap with leading labs in coding and engineering."
+  },
+  {
    "date": "2026-12-31",
    "title": "Mathematician uses AI to prove the Riemann hypothesis",
    "source": "The Decoder",
@@ -5195,16 +5214,6 @@
    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
    "tag": "Tools",
    "lab": "Microsoft",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-21",
-   "title": "When AI can outthink us, what still makes humans special?",
-   "source": "Ars Technica",
-   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-   "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-   "tag": "Tools",
-   "lab": "",
    "impact": 1
   }
  ],
