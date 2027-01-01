@@ -1,11 +1,7 @@
 {
  "asOf": "2027-01-01",
- "lastRefresh": "2027-01-01T08:42:16.323Z",
+ "lastRefresh": "2027-01-01T13:12:16.741Z",
  "log": [
-  {
-   "at": "2026-12-31T13:41:05.901Z",
-   "summary": "2 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59; News: Critics question AI-generated hypothesis in biology"
-  },
   {
    "at": "2026-12-31T13:56:05.730Z",
    "summary": "2 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24; News: 2026’s biggest power play"
@@ -81,6 +77,10 @@
   {
    "at": "2027-01-01T08:42:16.323Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.03/$0.12 → $0.15/$0.6"
+  },
+  {
+   "at": "2027-01-01T13:12:16.741Z",
+   "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
   }
  ],
  "models": [
@@ -305,8 +305,8 @@
    "date": "2026-09-09",
    "eci": 156.7,
    "open": true,
-   "priceIn": 0.13,
-   "priceOut": 0.59
+   "priceIn": 0.05,
+   "priceOut": 0.24
   },
   {
    "name": "DeepSeek V4.1 Flash 1017",
