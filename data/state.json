@@ -1,11 +1,7 @@
 {
  "asOf": "2027-01-01",
- "lastRefresh": "2027-01-01T18:14:02.528Z",
+ "lastRefresh": "2027-01-01T21:14:02.627Z",
  "log": [
-  {
-   "at": "2026-12-31T19:26:27.546Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
-  },
   {
    "at": "2026-12-31T19:41:27.412Z",
    "summary": "1 updates: News: AI develops unfamiliar mathematical approaches"
@@ -81,6 +77,10 @@
   {
    "at": "2027-01-01T18:14:02.528Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59"
+  },
+  {
+   "at": "2027-01-01T21:14:02.627Z",
+   "summary": "1 updates: News: Plaud says a hacker may have accessed your private recordings and conversations"
   }
  ],
  "models": [
@@ -3723,6 +3723,17 @@
    "impact": 1
   },
   {
+   "date": "2027-01-01",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+   "tag": "Tools",
+   "lab": "",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2026-12-31",
    "title": "Mathematician uses AI to prove the Riemann hypothesis",
    "source": "The Decoder",
@@ -5215,16 +5226,6 @@
    "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI.",
    "tag": "Products",
    "lab": "OpenAI",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-21",
-   "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
-   "summary": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users.",
-   "tag": "Science",
-   "lab": "",
    "impact": 1
   }
  ],
