@@ -1,11 +1,7 @@
 {
  "asOf": "2027-01-01",
- "lastRefresh": "2027-01-01T07:12:04.241Z",
+ "lastRefresh": "2027-01-01T08:12:03.895Z",
  "log": [
-  {
-   "at": "2026-12-31T11:54:44.064Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.036/$0.147 → $0.04/$0.3"
-  },
   {
    "at": "2026-12-31T12:54:43.621Z",
    "summary": "1 updates: News: AI text detector is easily fooled by changing a single word"
@@ -81,6 +77,10 @@
   {
    "at": "2027-01-01T07:12:04.241Z",
    "summary": "2 updates: Price: DeepSeek V4.1 Flash 1214 $0.15/$0.6 → $0.03/$0.12; News: The AI graveyard: a running list of projects and startups that didn’t make it"
+  },
+  {
+   "at": "2027-01-01T08:12:03.895Z",
+   "summary": "1 updates: Price: Gemini 3.8 Flash $0.825/$4.125 → $1.65/$8.25"
   }
  ],
  "models": [
@@ -217,8 +217,8 @@
    "lab": "Google",
    "date": "2026-09-02",
    "eci": 158.4,
-   "priceIn": 0.825,
-   "priceOut": 4.125
+   "priceIn": 1.65,
+   "priceOut": 8.25
   },
   {
    "name": "Gemini 4 Argon",
