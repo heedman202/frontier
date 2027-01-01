@@ -1,11 +1,7 @@
 {
- "asOf": "2026-12-31",
- "lastRefresh": "2027-01-01T03:26:44.645Z",
+ "asOf": "2027-01-01",
+ "lastRefresh": "2027-01-01T07:12:04.241Z",
  "log": [
-  {
-   "at": "2026-12-31T11:39:44.162Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.028/$0.113 → $0.036/$0.147"
-  },
   {
    "at": "2026-12-31T11:54:44.064Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1017 $0.036/$0.147 → $0.04/$0.3"
@@ -81,6 +77,10 @@
   {
    "at": "2027-01-01T03:26:44.645Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59"
+  },
+  {
+   "at": "2027-01-01T07:12:04.241Z",
+   "summary": "2 updates: Price: DeepSeek V4.1 Flash 1214 $0.15/$0.6 → $0.03/$0.12; News: The AI graveyard: a running list of projects and startups that didn’t make it"
   }
  ],
  "models": [
@@ -542,8 +542,8 @@
    "lab": "DeepSeek",
    "date": "2026-12-14",
    "eci": 160.3,
-   "priceIn": 0.15,
-   "priceOut": 0.6
+   "priceIn": 0.03,
+   "priceOut": 0.12
   },
   {
    "name": "MiMo-V2.6 Pro",
@@ -3726,6 +3726,16 @@
    "impact": 1
   },
   {
+   "date": "2026-12-31",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "tag": "Products",
+   "lab": "OpenAI",
+   "impact": 1
+  },
+  {
    "date": "2026-12-30",
    "title": "ByteDance launches SeedWorld for generating 4D interactive worlds",
    "source": "The Decoder",
@@ -5196,43 +5206,33 @@
    "tag": "Tools",
    "lab": "",
    "impact": 1
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-   "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too.",
-   "tag": "Models",
-   "lab": "Anthropic",
-   "impact": 1
   }
  ],
  "benchMeta": {
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2026-12-31"
+   "checked": "2027-01-01"
   }
  },
  "metr": [
