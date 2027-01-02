@@ -1,11 +1,7 @@
 {
  "asOf": "2027-01-02",
- "lastRefresh": "2027-01-02T14:45:08.694Z",
+ "lastRefresh": "2027-01-02T15:30:08.620Z",
  "log": [
-  {
-   "at": "2027-01-01T08:12:03.895Z",
-   "summary": "1 updates: Price: Gemini 3.8 Flash $0.825/$4.125 → $1.65/$8.25"
-  },
   {
    "at": "2027-01-01T08:42:16.323Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.03/$0.12 → $0.15/$0.6"
@@ -81,6 +77,10 @@
   {
    "at": "2027-01-02T14:45:08.694Z",
    "summary": "1 updates: News: OpenAI tests autonomous AI agents for math and science research"
+  },
+  {
+   "at": "2027-01-02T15:30:08.620Z",
+   "summary": "1 updates: News: Study suggests AI-generated research ideas may lack topical diversity"
   }
  ],
  "models": [
@@ -3712,6 +3712,16 @@
    "impact": 1
   },
   {
+   "date": "2027-01-02",
+   "title": "Study suggests AI-generated research ideas may lack topical diversity",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
+   "summary": "Researchers analyzing nearly half a million AI-generated research proposals found that models scored lower than published papers on topical diversity, raising concerns about scientific narrowing.",
+   "tag": "Research",
+   "lab": "",
+   "impact": 1
+  },
+  {
    "date": "2027-01-01",
    "title": "SpaceXSI launches Grok 5 in beta",
    "source": "The Decoder",
@@ -5218,16 +5228,6 @@
    "summary": "Proton has released an AI-powered translation service that supports 75 languages across text, images, and documents without saving user data or using it for training.",
    "tag": "Products",
    "lab": "Proton",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-   "tag": "Tools",
-   "lab": "Google",
    "impact": 1
   }
  ],
