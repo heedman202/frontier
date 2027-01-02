@@ -1,11 +1,7 @@
 {
- "asOf": "2027-01-01",
- "lastRefresh": "2027-01-02T06:14:29.952Z",
+ "asOf": "2027-01-02",
+ "lastRefresh": "2027-01-02T07:14:30.245Z",
  "log": [
-  {
-   "at": "2026-12-31T22:11:27.519Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59"
-  },
   {
    "at": "2026-12-31T22:41:27.851Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
@@ -81,6 +77,10 @@
   {
    "at": "2027-01-02T06:14:29.952Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59"
+  },
+  {
+   "at": "2027-01-02T07:14:30.245Z",
+   "summary": "0 updates:"
   }
  ],
  "models": [
@@ -5232,27 +5232,27 @@
   "arc": {
    "source": "Epoch AI (ARC Prize data)",
    "url": "https://epoch.ai/benchmarks",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "swe": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/swe-bench-verified",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "fm": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/frontiermath",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "gpqa": {
    "source": "Epoch AI",
    "url": "https://epoch.ai/benchmarks/gpqa-diamond",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   },
   "hle": {
    "source": "Scale SEAL",
    "url": "https://labs.scale.com/leaderboard/hle-diamond",
-   "checked": "2027-01-01"
+   "checked": "2027-01-02"
   }
  },
  "metr": [
