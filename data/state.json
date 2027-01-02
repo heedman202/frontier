@@ -1,11 +1,7 @@
 {
  "asOf": "2027-01-02",
- "lastRefresh": "2027-01-02T13:45:09.366Z",
+ "lastRefresh": "2027-01-02T14:30:09.139Z",
  "log": [
-  {
-   "at": "2027-01-01T03:26:44.645Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59"
-  },
   {
    "at": "2027-01-01T07:12:04.241Z",
    "summary": "2 updates: Price: DeepSeek V4.1 Flash 1214 $0.15/$0.6 → $0.03/$0.12; News: The AI graveyard: a running list of projects and startups that didn’t make it"
@@ -81,6 +77,10 @@
   {
    "at": "2027-01-02T13:45:09.366Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
+  },
+  {
+   "at": "2027-01-02T14:30:09.139Z",
+   "summary": "1 updates: News: OpenAI reportedly lets AI agents research math and computer science without fixed goals"
   }
  ],
  "models": [
@@ -3700,6 +3700,17 @@
    "impact": 1
   },
   {
+   "date": "2027-01-02",
+   "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+   "summary": "OpenAI is letting its AI agents decide which problems to tackle in math and computer science, according to The New York Times. The agents used a method called \"Tensor Geometry\" to solve both \"VP versus VNP\" and the Riemann hypothesis.",
+   "tag": "Science",
+   "lab": "OpenAI",
+   "impact": 1,
+   "rough": true
+  },
+  {
    "date": "2027-01-01",
    "title": "SpaceXSI launches Grok 5 in beta",
    "source": "The Decoder",
@@ -5216,16 +5227,6 @@
    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
    "tag": "Tools",
    "lab": "Google",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-21",
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-   "tag": "Models",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
