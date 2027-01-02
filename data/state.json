@@ -1,11 +1,7 @@
 {
  "asOf": "2027-01-02",
- "lastRefresh": "2027-01-02T07:14:30.245Z",
+ "lastRefresh": "2027-01-02T09:59:44.632Z",
  "log": [
-  {
-   "at": "2026-12-31T22:41:27.851Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
-  },
   {
    "at": "2026-12-31T23:41:44.684Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.05/$0.24 → $0.13/$0.59"
@@ -81,6 +77,10 @@
   {
    "at": "2027-01-02T07:14:30.245Z",
    "summary": "0 updates:"
+  },
+  {
+   "at": "2027-01-02T09:59:44.632Z",
+   "summary": "1 updates: News: Why AI isn't out to take over the world, according to a Google Deepmind researcher"
   }
  ],
  "models": [
@@ -3679,6 +3679,16 @@
  ],
  "news": [
   {
+   "date": "2027-01-02",
+   "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+   "summary": "Google Deepmind's Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box's \"mind,\" we could manage AI risks by applying familiar engineering principles: divide responsibilities, restrict access, and monitor…",
+   "tag": "Research",
+   "lab": "Google",
+   "impact": 1
+  },
+  {
    "date": "2027-01-01",
    "title": "SpaceXSI launches Grok 5 in beta",
    "source": "The Decoder",
@@ -5215,16 +5225,6 @@
    "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
    "tag": "Robotics",
    "lab": "",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-21",
-   "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-   "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI.",
-   "tag": "Products",
-   "lab": "OpenAI",
    "impact": 1
   }
  ],
