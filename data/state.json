@@ -1,11 +1,7 @@
 {
  "asOf": "2027-01-02",
- "lastRefresh": "2027-01-02T15:30:08.620Z",
+ "lastRefresh": "2027-01-02T19:00:37.885Z",
  "log": [
-  {
-   "at": "2027-01-01T08:42:16.323Z",
-   "summary": "1 updates: Price: DeepSeek V4.1 Flash 1214 $0.03/$0.12 → $0.15/$0.6"
-  },
   {
    "at": "2027-01-01T13:12:16.741Z",
    "summary": "1 updates: Price: DeepSeek V4.1 Flash $0.13/$0.59 → $0.05/$0.24"
@@ -81,6 +77,10 @@
   {
    "at": "2027-01-02T15:30:08.620Z",
    "summary": "1 updates: News: Study suggests AI-generated research ideas may lack topical diversity"
+  },
+  {
+   "at": "2027-01-02T19:00:37.885Z",
+   "summary": "1 updates: News: AI solves complex mathematical problem in hours"
   }
  ],
  "models": [
@@ -3703,6 +3703,17 @@
   },
   {
    "date": "2027-01-02",
+   "title": "AI solves complex mathematical problem in hours",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/",
+   "summary": "OpenAI's AI proposed a solution to a high-dimensional sphere problem in just a few hours, a task that previously took a mathematician over 3,000 hours.",
+   "tag": "Science",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It demonstrates how AI can drastically accelerate advanced scientific and mathematical problem-solving."
+  },
+  {
+   "date": "2027-01-02",
    "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
    "source": "The Decoder",
    "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
@@ -5218,16 +5229,6 @@
    "summary": "Researchers have demonstrated using natural language prompts to control a Microduck robot within Nvidia's Isaac Sim environment using a Jetson Orin Nano.",
    "tag": "Robotics",
    "lab": "Nvidia",
-   "impact": 1
-  },
-  {
-   "date": "2026-12-21",
-   "title": "Proton launches privacy-focused AI translation tool",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "summary": "Proton has released an AI-powered translation service that supports 75 languages across text, images, and documents without saving user data or using it for training.",
-   "tag": "Products",
-   "lab": "Proton",
    "impact": 1
   }
  ],
