@@ -1,11 +1,7 @@
 {
  "asOf": "2027-01-02",
- "lastRefresh": "2027-01-02T14:30:09.139Z",
+ "lastRefresh": "2027-01-02T14:45:08.694Z",
  "log": [
-  {
-   "at": "2027-01-01T07:12:04.241Z",
-   "summary": "2 updates: Price: DeepSeek V4.1 Flash 1214 $0.15/$0.6 → $0.03/$0.12; News: The AI graveyard: a running list of projects and startups that didn’t make it"
-  },
   {
    "at": "2027-01-01T08:12:03.895Z",
    "summary": "1 updates: Price: Gemini 3.8 Flash $0.825/$4.125 → $1.65/$8.25"
@@ -81,6 +77,10 @@
   {
    "at": "2027-01-02T14:30:09.139Z",
    "summary": "1 updates: News: OpenAI reportedly lets AI agents research math and computer science without fixed goals"
+  },
+  {
+   "at": "2027-01-02T14:45:08.694Z",
+   "summary": "1 updates: News: OpenAI tests autonomous AI agents for math and science research"
   }
  ],
  "models": [
@@ -3691,6 +3691,18 @@
   },
   {
    "date": "2027-01-02",
+   "title": "OpenAI tests autonomous AI agents for math and science research",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+   "summary": "OpenAI is allowing AI agents to independently choose and tackle problems in mathematics and computer science. The agents reportedly used Tensor Geometry to make progress on major mathematical challenges.",
+   "tag": "Research",
+   "lab": "OpenAI",
+   "impact": 2,
+   "why": "It shows AI agents taking autonomous steps toward solving complex mathematical and scientific problems without human intervention.",
+   "status": "reported"
+  },
+  {
+   "date": "2027-01-02",
    "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
    "source": "The Decoder",
    "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
@@ -3698,17 +3710,6 @@
    "tag": "Research",
    "lab": "Google",
    "impact": 1
-  },
-  {
-   "date": "2027-01-02",
-   "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
-   "source": "The Decoder",
-   "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
-   "summary": "OpenAI is letting its AI agents decide which problems to tackle in math and computer science, according to The New York Times. The agents used a method called \"Tensor Geometry\" to solve both \"VP versus VNP\" and the Riemann hypothesis.",
-   "tag": "Science",
-   "lab": "OpenAI",
-   "impact": 1,
-   "rough": true
   },
   {
    "date": "2027-01-01",
